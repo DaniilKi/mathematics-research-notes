@@ -1,0 +1,4 @@
+res(P^(1/15)) / h^(1/15) = (-25*c*u**2 + 196*u**6 - 336*u**4 - 28*u**2 + 168)/(50*u**2*(u - 1)**3*(u + 1)**3)
+exactness locus, including scalar c: EmptySet
+exactness locus after first repair: {(0, 21/5, -28/25, 5*c/48, -28/25, -5*c/48, c, 168/25)}
+exit 0

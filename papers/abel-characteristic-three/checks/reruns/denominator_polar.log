@@ -1,0 +1,38 @@
+Symbolic polynomial divisions 319 admissible degree checks 47284
+Many-site polynomial identities 108
+Differentiated fibre identity verified symbolically in both coefficients.
+Unrestricted fibre derivative verified with independent Dprime.
+Linear-error top terms verified over F3.
+Leading-coefficient cancellation and degree-slack identity verified.
+Boundary reconstruction and parameter count verified.
+Boundary double-root reconstruction identities verified.
+Subset-product eliminant: degree 36 and nonzero constant verified.
+Interior-strip degree identities and repeated-factor CRT checked.
+All-degree divisor and cofactor identities verified in both signs.
+Cofactor residue and exact degree checked.
+Cube-ratio derivative projection and three-fibre identity verified.
+Maximal-descent cofactor, residue and degree bound verified.
+Rational cube projections, cofactor normalization and pole-order checks passed.
+Mixed-fibre interpolation and normalized three-fibre identity verified.
+Endpoint Pell projections and cube contact degree bounds verified.
+Full trace projection, small multiplicity costs and excluded degree line verified.
+Opposite-site trace combination and both contact projections verified.
+Three-site cubic contact projections verified.
+Uniform slope proof: root-cost inequalities and all strict affine comparisons verified.
+The degree-45 contact obstruction and nonzero quadratic jet coefficient verified.
+Numerator congruence, minor degree costs and cube-ratio site costs verified.
+All-site trace contacts and ninth-power cutoff inequalities verified.
+Equality at 3d=8f+9 has precisely the two excluded necessary profiles.
+Second interpolant, local degree costs and five-halves comparisons verified.
+Two-coefficient divisibility and the 54/25 slope comparisons verified.
+Marked sign, local degree costs and cancellation for d<=2f+3 verified.
+Slope-two endpoint strict comparisons, equality sites and parity obstruction verified.
+Uniform odd-site bound: full denominator modulus and strip comparisons verified.
+Type-four local orders and weighted denominator deficit verified.
+Middle projection at double sites and bounded denominator shape verified.
+Unique cube numerator interpolation and the residual Wronskian budget verified.
+Exact cubic identity and both rational cube degree exclusions verified.
+The rational cube contradiction holds throughout the inseparable strip.
+Inseparable strip contradiction and the bound 19d<=36f+54 verified.
+Extra sign factors, cube costs and the strict endpoint for 8d<=15f+18 verified.
+Third projection identity for the order-six denominator roots verified.

@@ -1,0 +1,23 @@
+P*: order 15, polynomial coefficients, orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] max degree 50
+reflection invariance (u,D)->(-u,-D): PASS
+root tower computed to deficit 17 in 7.5s
+W^15 = P (all deficits 0..17): PASS
+k= 1 S_k: denominator u^2 L^3, numerator degree 6  ->  exact: R = rational, pole orders (0:1, +-1:2), poly deg 0; identity R'+k*ell*R=S_k checked
+k= 2 S_k: denominator u^1 L^4, numerator degree 14  ->  exact: R = rational, pole orders (0:0, +-1:3), poly deg 6; identity R'+k*ell*R=S_k checked
+k= 3 S_k: denominator u^4 L^6, numerator degree 20  ->  exact: R = rational, pole orders (0:3, +-1:5), poly deg 5; identity R'+k*ell*R=S_k checked
+k= 4 S_k: denominator u^3 L^7, numerator degree 20  ->  exact: R = rational, pole orders (0:2, +-1:6), poly deg 4; identity R'+k*ell*R=S_k checked
+k= 5 S_k: denominator u^6 L^9, numerator degree 34  ->  exact: R = rational, pole orders (0:5, +-1:8), poly deg 11; identity R'+k*ell*R=S_k checked
+k= 6 S_k: denominator u^5 L^10, numerator degree 34  ->  exact: R = rational, pole orders (0:4, +-1:9), poly deg 10; identity R'+k*ell*R=S_k checked
+k= 7 S_k: denominator u^8 L^12, numerator degree 40  ->  exact: R = rational, pole orders (0:7, +-1:11), poly deg 9; identity R'+k*ell*R=S_k checked
+k= 8 S_k: denominator u^7 L^13, numerator degree 48  ->  exact: R = rational, pole orders (0:6, +-1:12), poly deg 16; identity R'+k*ell*R=S_k checked
+k= 9 S_k: denominator u^10 L^15, numerator degree 54  ->  exact: R = rational, pole orders (0:9, +-1:14), poly deg 15; identity R'+k*ell*R=S_k checked
+k=10 S_k: denominator u^9 L^16, numerator degree 54  ->  exact: R = rational, pole orders (0:8, +-1:15), poly deg 14; identity R'+k*ell*R=S_k checked
+k=11 S_k: denominator u^12 L^18, numerator degree 68  ->  exact: R = rational, pole orders (0:11, +-1:17), poly deg 21; identity R'+k*ell*R=S_k checked
+k=12 S_k: denominator u^11 L^19, numerator degree 68  ->  exact: R = rational, pole orders (0:10, +-1:18), poly deg 20; identity R'+k*ell*R=S_k checked
+k=13 S_k: denominator u^14 L^21, numerator degree 74  ->  exact: R = rational, pole orders (0:13, +-1:20), poly deg 19; identity R'+k*ell*R=S_k checked
+k=14 S_k: denominator u^13 L^22, numerator degree 82  ->  exact: R = rational, pole orders (0:12, +-1:21), poly deg 26; identity R'+k*ell*R=S_k checked
+k=15 S_k: denominator u^0 L^0, numerator degree -1  ->  exact: R = rational, pole orders (0:0, +-1:0), poly deg 0; identity R'+k*ell*R=S_k checked
+k=16 S_k: denominator u^15 L^25, numerator degree 88  ->  NOT exact (no rational primitive in the ansatz)
+k=17 S_k: denominator u^18 L^27, numerator degree 102  ->  NOT exact (no rational primitive in the ansatz)
+PASS: all periods k=1..14 exact (k=15 residue zero as expected)
+k=16 exact? False  k=17 exact? False

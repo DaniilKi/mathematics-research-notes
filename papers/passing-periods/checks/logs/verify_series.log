@@ -1,0 +1,17 @@
+k= 1: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 2: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 3: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 4: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 5: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 6: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 7: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 8: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k= 9: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=10: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=11: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=12: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=13: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=14: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=15: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+k=16: Taylor coefficients 0..3 of S_k at u=3 agree mod 2^61-1: True
+PASS

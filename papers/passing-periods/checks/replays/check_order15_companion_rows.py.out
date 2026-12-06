@@ -1,0 +1,4 @@
+d,repair 0 0 mod 1009 energy 1 ordinary points 2..27 ranks 321 322
+d,repair 0 -3166705923/1372000 mod 1009 energy 1 ordinary points 2..27 ranks 321 322
+d,repair 1 0 mod 1013 energy 2 ordinary points 2..27 ranks 321 322
+exit 0

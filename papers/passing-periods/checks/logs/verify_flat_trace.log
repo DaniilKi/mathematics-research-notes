@@ -1,0 +1,10 @@
+T(AB)=T(B sigma(A)) on 300 random pairs: failures = 0
+sigma(P*) = P*: PASS
+T([P*,Q]) over 60 random Q: {Fraction(0, 1)}
+non-invariant control: some T([P1,Q]) nonzero: True
+T([D,u]) = 1 (D is not sigma-invariant)
+control: [u^3 D, -1/(2u^2)] = 1 (meromorphic mate exists when the lowest shift is positive): PASS
+PASS
+N = n+16: T([P,Q]) = 0 in all trials: True
+control N=3 (not flat enough): nonzero in 6 of 6 trials
+PASS

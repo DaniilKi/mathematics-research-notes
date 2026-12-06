@@ -1,0 +1,15 @@
+base computed 11.410235404968262
+number of b basis elements: 37 max degree 74
+response 0 t=22s
+response 5 t=69s
+response 10 t=130s
+response 15 t=182s
+response 20 t=232s
+response 25 t=279s
+response 30 t=322s
+response 35 t=355s
+affineness in b verified on a pair
+unknowns: 289
+matrix 508 x 290 t=369s
+solution found; b has degree 70 nullity 33
+saved pstar2.json

@@ -1,0 +1,5 @@
+P_0: S_1 = (98/25*x^6 + (-168/25)*x^4 + (-152989/274400)*x^2 + 84/25)/(u^2*L^3)  exact? False
+lambda = 168/25  exact? True  S_1 - S_1(P_0) - lambda/(15L^2) = 0 : True
+lambda = 1  exact? False  S_1 - S_1(P_0) - lambda/(15L^2) = 0 : True
+lambda = 0  exact? False  S_1 - S_1(P_0) - lambda/(15L^2) = 0 : True
+PASS

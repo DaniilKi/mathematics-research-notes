@@ -1,0 +1,50 @@
+Define Val(U,k)
+  If k<0 Or k>=len(U) Then Return 0; EndIf;
+  Return U[k+1];
+EndDefine;
+Define CoeffProd(U,V,k)
+  Return sum([U[i+1]*Val(V,k-i) | i In 0..(len(U)-1)]);
+EndDefine;
+Define Mul(U,V)
+  Return [CoeffProd(U,V,k) | k In 0..(len(U)+len(V)-2)];
+EndDefine;
+Define MonicRem(C,H)
+ X:=C;
+ For k:=len(X)-1 To len(H)-1 Step -1 Do
+   c:=Val(X,k);
+   For j:=0 To len(H)-1 Do
+     X[k-len(H)+2+j]:=X[k-len(H)+2+j]-c*Val(H,j);
+   EndFor;
+ EndFor;
+ Return X;
+EndDefine;
+Use R ::= ZZ/(3)[w,p,s,t,u,v];
+For d:=4 To 6 Do
+ B:=[t,one(R)]; H:=[s,one(R)];
+ If d=6 Then B:=[t,u,one(R)]; EndIf;
+ B2:=Mul(B,B); B3:=Mul(B2,B); bb:=len(B)-1;
+ If d=6 Then
+  A:=Mul(H,[p,zero(R),zero(R),v]);
+  D:=[Val(B3,i)+Val(A,i)|i In 0..6];
+ Else
+  Q:=[u,one(R)]; If d=5 Then Q:=[u,v,one(R)]; EndIf;
+  D:=Mul(B3,Q); D[1]:=D[1]+p*s; D[2]:=D[2]+p;
+ EndIf;
+ F3:=[w*s^3,zero(R),zero(R),w]; D2:=Mul(D,D); S:=Mul(D2,D);
+ For i:=0 To 3 Do S[6+i]:=S[6+i]+Val(F3,i); EndFor;
+ V:=concat([zero(R)],Mul(B2,D)); X:=concat(NewList(6,zero(R)),Mul(B2,F3));
+ For i:=2*bb+9-2*d To 0 Step -1 Do
+  t0:=Val(X,i+2*d)/2; V[i+1]:=V[i+1]+t0;
+  For j:=0 To 2*d Do X[i+j+1]:=X[i+j+1]-2*t0*Val(D2,j); EndFor;
+ EndFor;
+ Top:=Mul(D,Mul(V,V)); Rhs:=concat(NewList(2,zero(R)),Mul(Mul(B2,B2),S));
+ T:=[Val(Top,i)-Val(Rhs,i)|i In 0..len(Top)-1];
+ nlow:=6; nhigh:=8; If d=5 Then nhigh:=10; EndIf; If d=6 Then nlow:=8; nhigh:=13; EndIf; For n:=nlow To nhigh Do
+  tau:=3*d-2*n+1+4*bb;
+  TT:=NewList(tau+1,one(R));
+  For i:=0 To tau-1 Do TT[i+1]:=Val(T,i); EndFor;
+  rows:=[Val(T,i)-Val(TT,i)|i In tau..len(T)-1];
+  G:=GBasis(ideal(concat(rows,MonicRem(S,TT),MonicRem(V,TT))));
+  PrintLn "linear numerator d ",d," n ",n," unit ",G=[one(R)];
+ EndFor;
+EndFor;

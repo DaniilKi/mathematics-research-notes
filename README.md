@@ -17,6 +17,8 @@ Daniil Kiselev · Working manuscripts for specialist review. Historical priority
 - [A simple Noetherian domain of Gelfand–Kirillov dimension two with no Banach algebra images](papers/banach-simple-domain/banach-simple-domain.pdf) · [Text and supporting files](papers/banach-simple-domain/)
 - [Deficits of consecutive power-sum fibres](papers/power-sum-deficits/power-sum-deficits.pdf) · [Text and supporting files](papers/power-sum-deficits/)
 - [A twisted unit pair of Y-degrees (2,3) in the two-chart quantum Weyl ring, and the sharp degree three](papers/quantum-twisted-pair/quantum-twisted-pair.pdf) · [Text and supporting files](papers/quantum-twisted-pair/)
+- [The marked characteristic-three Abel problem for gcd-four order pairs: the degree bound d ≤ 2f+1, and the p-curvature of generalised Airy equations](papers/abel-characteristic-three/abel-characteristic-three.pdf) · [Text and supporting files](papers/abel-characteristic-three/)
+- [Passing every period test is not evidence of a partner: an order-15 differential operator](papers/passing-periods/passing-periods.pdf) · [Text and supporting files](papers/passing-periods/)
 
 ## Reproduce the two lead results
 

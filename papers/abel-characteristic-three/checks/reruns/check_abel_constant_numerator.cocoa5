@@ -1,0 +1,35 @@
+Define Val(U,k)
+  If k<0 Or k>=len(U) Then Return 0; EndIf;
+  Return U[k+1];
+EndDefine;
+Define CoeffProd(U,V,k)
+  Return sum([U[i+1]*Val(V,k-i) | i In 0..(len(U)-1)]);
+EndDefine;
+Define Mul(U,V)
+  Return [CoeffProd(U,V,k) | k In 0..(len(U)+len(V)-2)];
+EndDefine;
+Define MonicRem(C,H)
+ X:=C;
+ For k:=len(X)-1 To len(H)-1 Step -1 Do
+   c:=Val(X,k);
+   For j:=0 To len(H)-1 Do
+     X[k-len(H)+2+j]:=X[k-len(H)+2+j]-c*Val(H,j);
+   EndFor;
+ EndFor;
+ Return X;
+EndDefine;
+Use R ::= ZZ/(3)[w,a,p,t];
+B:=[t,one(R)]; B2:=Mul(B,B); B3:=Mul(B2,B);
+D:=Mul([p,one(R)],B3); D[1]:=D[1]+a;
+S:=Mul(D,Mul(D,D)); S[6]:=S[6]+w;
+V:=concat([w/2],Mul(B2,D));
+PV:=Mul(D,Mul(V,V));
+rhs:=concat(NewList(2,zero(R)),Mul(Mul(B2,B2),S));
+T:=[Val(PV,k)-Val(rhs,k)|k In 0..len(PV)-1];
+For n:=6 To 8 Do
+ tau:=17-2*n;
+ H:=concat([Val(T,j)|j In 0..tau-1],[one(R)]);
+ rows:=[Val(T,k)-Val(H,k)|k In tau..len(T)-1];
+ G:=GBasis(ideal(concat(rows,MonicRem(S,H),MonicRem(V,H))));
+ PrintLn "constant numerator separable ratio n ",n," unit ",G=[one(R)];
+EndFor;

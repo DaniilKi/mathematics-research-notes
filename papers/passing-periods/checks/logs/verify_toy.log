@@ -1,0 +1,20 @@
+k=1: S_k = -84/25 u^-2; rational primitive rho*u^-k with rho=21/5: True
+k=2: residue identically zero
+k=3: S_k = 404838/3125 u^-4; rational primitive rho*u^-k with rho=-67473/1250: True
+k=4: residue identically zero
+k=5: S_k = -11900 u^-6; rational primitive rho*u^-k with rho=2975: True
+k=6: residue identically zero
+k=7: S_k = 18973355861537/9765625 u^-8; rational primitive rho*u^-k with rho=-2710479408791/7812500: True
+k=8: residue identically zero
+k=9: S_k = -115154408644144128/244140625 u^-10; rational primitive rho*u^-k with rho=3198733573448448/48828125: True
+k=10: residue identically zero
+k=11: S_k = 4453461511715739298776/30517578125 u^-12; rational primitive rho*u^-k with rho=-101215034357175893154/6103515625: True
+k=12: residue identically zero
+k=13: S_k = -34578008514512976383996216/762939453125 u^-14; rational primitive rho*u^-k with rho=664961702202172622769158/152587890625: True
+k=14: residue identically zero
+k=15: residue identically zero
+k=16: residue identically zero
+k=17: S_k = 82849748613216869768035368708034052/2384185791015625 u^-18; rational primitive rho*u^-k with rho=-1218378656076718673059343657471089/476837158203125: True
+[E,P] = -12 P : PASS  =>  [P, E P^{-1}/12] = 1 in the division ring
+lowest shift -12, indicial polynomial (E)_15 with roots 0..14: F(-m) != 0 for m>=1
+PASS

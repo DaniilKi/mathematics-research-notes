@@ -19,6 +19,7 @@ Daniil Kiselev · Working manuscripts for specialist review. Historical priority
 - [A twisted unit pair of Y-degrees (2,3) in the two-chart quantum Weyl ring, and the sharp degree three](papers/quantum-twisted-pair/quantum-twisted-pair.pdf) · [Text and supporting files](papers/quantum-twisted-pair/)
 - [The marked characteristic-three Abel problem for gcd-four order pairs: the degree bound d ≤ 2f+1, and the p-curvature of generalised Airy equations](papers/abel-characteristic-three/abel-characteristic-three.pdf) · [Text and supporting files](papers/abel-characteristic-three/)
 - [Passing every period test is not evidence of a partner: an order-15 differential operator](papers/passing-periods/passing-periods.pdf) · [Text and supporting files](papers/passing-periods/)
+- [No unit-commutator pair of corrected orders (4,6), and of order gcd at most two, in the two-chart intersection algebra](papers/orders-4-6/orders-4-6.pdf) · [Text and supporting files](papers/orders-4-6/)
 
 ## Reproduce the two lead results
 

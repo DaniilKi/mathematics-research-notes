@@ -1,34 +1,95 @@
-# Two quadratic positions in a polynomial symplectic map
+# Quadratic positions in a polynomial symplectic map
 
-Daniil Kiselev · Working manuscript for specialist review · 5 December 2026
+Daniil Kiselev · Manuscript for review · 6 December 2026 (revised)
 
-**Abstract.** A complex polynomial symplectic map of affine four-space is invertible if its two position functions have total degree at most two. Its two momentum functions may have arbitrary degrees. A midpoint identity for the position map and a pair of commuting Hamiltonian derivations give a proof.
+**Abstract.** Let $F=(U_1,\dots,U_n,V_1,\dots,V_n)$ be a complex polynomial map of affine $2n$-space whose positions $U_i$ Poisson-commute and have conjugates $V_j$, $\{V_j,U_i\}=\delta_{ij}$. If every $U_i$ has total degree at most two, then $F$ is a polynomial automorphism. There is no degree restriction on the momenta $V_j$, and the brackets $\{V_i,V_j\}$ are not used. For $n=2$ this is the statement of the earlier version of this note. The proof combines a midpoint identity for the positions, which shows that the position field is relatively algebraically closed, with the locally nilpotent Hamiltonian derivations of the positions. The key lemmas and a degree-ten example are checked in Lean 4.
 
-## A polynomial symplectic frame
+## 1. Frames and the statement
 
-Use the standard Poisson bracket on complex affine four-space. A symplectic frame consists of four polynomials with the canonical brackets. The Jacobian is everywhere invertible, so the target functions are algebraically independent and the physical function field is a finite separable extension of the field they generate.
+Let $A=\mathbb C[x_1,\dots,x_n,p_1,\dots,p_n]$ with the Poisson bracket $\{f,g\}=\sum_i(\partial_{p_i}f\,\partial_{x_i}g-\partial_{x_i}f\,\partial_{p_i}g)$, so that $\{p_i,x_j\}=\delta_{ij}$. A **frame** is a polynomial map $F=(U_1,\dots,U_n,V_1,\dots,V_n)\colon\mathbb C^{2n}\to\mathbb C^{2n}$ with
+$$\{U_i,U_j\}=0,\qquad \{V_j,U_i\}=\delta_{ij}.\tag{1}$$
+The brackets $\{V_i,V_j\}=S_{ij}$ are arbitrary; for a symplectic frame $S=0$.
 
-## Why a quadratic Hamiltonian acts locally nilpotently
+**Theorem.** Let $F$ be a frame and assume $\deg U_i\le 2$ for all $i$. Then $F$ is a polynomial automorphism of $\mathbb C^{2n}$.
 
-Fix a position U and its Hamiltonian derivation D, choosing the sign so that D acts on the target field as differentiation in the conjugate momentum V. Quadratic degree makes the space of affine linear functions invariant under D. If an eigenvector w has eigenvalue c ≠ 0, take its field norm N down to the target. The logarithmic derivative of N is [E:F]c, by differentiating the product of the conjugates in a normal closure. But a nonzero rational function of V over the other three target coordinates has logarithmic derivative vanishing at infinity. Thus all eigenvalues on affine linear functions are zero. Nilpotence on this finite-dimensional space and the Leibniz rule imply local nilpotence on the polynomial ring.
+For $n=1$ the statement is that a Keller pair $(U,V)$ with $\deg U\le 2$ is an automorphism of the plane. This case is known: by Heitmann's Theorem 2.23 [6] a Keller pair that is not an automorphism has $\gcd(\deg U,\deg V)\ge16$, whereas here the gcd is at most $2$ (Wang's theorem [1] covers the case where both components have degree at most two). The point of the present statement is therefore $n\ge2$. The case $n=2$ with the symplectic condition $S=0$ is the theorem of the first version of this note. No bound on $\deg V_j$ is assumed. The example in Section 5 has momenta of degree ten, so it is not covered by Wang's theorem for maps of degree at most two.
 
-## Theorem and proof
+Notation: $E=\mathbb C(x,p)$ is the physical function field, $\mathbf F=\mathbb C(U,V)\subset E$ the target field, $K=\mathbb C(U_1,\dots,U_n)$, $P=(U_1,\dots,U_n)$.
 
+## 2. Step 0: the map is étale and $E/\mathbf F$ is finite separable
 
-Let F=(U₁,U₂,V₁,V₂) be a complex polynomial symplectic frame on affine four-space in canonical target order. If both Uᵢ have total physical degree at most two, then F is a polynomial automorphism. There is no degree restriction on either Vᵢ, no position-field hypothesis, and no condition on common factors in the leading forms.
+Let $J$ be the Jacobian matrix of $F$. The bracket matrix of the $2n$ functions $(U,V)$ is $JΩJ^{T}$, where $Ω$ is the matrix of the standard bracket on the coordinates, $\det Ω=1$. By (1) it equals $\begin{pmatrix}0&-I\\ I&S\end{pmatrix}$, whose determinant is $1$ for every $S$. Hence $(\det J)^2=1$, so $\det J=\pm1$ is constant. In particular $dF$ is invertible everywhere, $F$ is étale, hence open and dominant, and $E/\mathbf F$ is a finite separable extension. Moreover $dP(m)\colon\mathbb C^{2n}\to\mathbb C^n$ has rank $n$ for every $m$.
 
-**Midpoint and relative constants.** Put P=(U₁,U₂). The affine fibre square P(x)=P(y) in two copies of physical space has a polynomial isomorphism to the kernel bundle of dP over affine four-space. In fact use the invertible linear coordinates m=(x+y)/2, h=x−y. The defining equations are exactly dP(m)h=0 by the quadratic identity. Since P has rank two everywhere by the frame brackets, this kernel is a rank-two vector bundle. Its total space is integral. With E the physical function field and K=C(U₁,U₂), E ⊗_K E is consequently a domain by localization of the fibre-square ring. Hence K is relatively algebraically closed in E: any proper finite subextension L gives zero divisors in L ⊗_K L by separability, and that tensor injects into E ⊗_K E by flatness over fields. The bundle argument itself applies to any everywhere submersive quadratic polynomial tuple, including rectangular tuples without a symplectic structure.
+## 3. Step 1: the Hamiltonian derivations are locally nilpotent
 
-**Why this gives the full degree.** The commuting Hamiltonian derivations Dᵢ={Uᵢ,−} are locally nilpotent on the physical polynomial ring. Indeed their restrictions to affine linear functions are endomorphisms and any nonzero eigenvalue would give the forbidden constant logarithmic derivative in the target field after taking a field norm, as shown above. They are nilpotent on affine linear functions and locally nilpotent on products. Choose the signs of the conjugate coordinates so DᵢVⱼ is the Kronecker delta. Write B for the common kernel in the physical polynomial ring. Successive finite Taylor expansion along the two slices gives the ring B[V₁,V₂]; the second derivation and its slice preserve the first kernel, and the two variables are algebraically independent over B by repeated differentiation. Thus Frac(B) has transcendence degree two and contains K. It is algebraic over K, hence equals K by the midpoint argument. Adjoining V₁,V₂ gives equality of the full physical and target fields. The birational étale map is an open immersion by Zariski's main theorem. Its image misses no divisor because the pullback of an omitted prime equation would be a nonconstant unit on affine space. Across a remaining codimension-two complement the inverse coordinate functions extend by target normality, proving the asserted automorphism.
+Put $D_if=\{f,U_i\}$. Then $D_i$ is a derivation of $A$, $D_iU_j=0$, $D_iV_j=\delta_{ij}$, and by the Jacobi identity and $\{U_i,U_j\}=0$ the derivations $D_i$ commute. On the subfield $\mathbf F=\mathbb C(U,V)$ the derivation $D_i$ is $\partial/\partial V_i$.
 
-## Example with higher-degree momenta
+**Lemma 1 (no constant logarithmic derivative; Lean-checked).** Let $K'$ be a field of characteristic zero and $a,b\in K'[t]$ nonzero with $a'b-ab'=c\,ab$ for a constant $c\in K'$. Then $c=0$. Consequently, if $N\in K'(t)$ is nonzero and $N'=\lambda N$ with $\lambda\in K'$ constant, then $\lambda=0$.
 
-For an exact control take U=x+p², W=y+q², A=p+4U³W², B=q+2U⁴W with {p,x}={q,y}=1. Symbolic expansion gave degrees (2,2,10,10), the two midpoint identities, brackets {A,U}={B,W}=1 and all four cross or within-position/within-momentum brackets zero. The ten-degree momenta can be undone by subtracting the displayed polynomials in the positions, after which x and y are recovered. This checks the distinction from a degree-two bound on every output. The general proof above does not rely on this example.
+*Proof.* The coefficient of $t^{\deg a+\deg b}$ on the left is zero, because $\deg(a'b)\le\deg a+\deg b-1$ and likewise for $ab'$. On the right it is $c\,\mathrm{lc}(a)\mathrm{lc}(b)$. $\square$
 
-## Related work and scope
+**Lemma 2.** Each $D_i$ is locally nilpotent on $A$.
 
-Classical injectivity arguments treat quadratic polynomial maps; see [de Bondt and collaborators](https://arxiv.org/abs/1203.3609). Here the degree restriction concerns only the commuting positions. The research proof also records a conditional application to index-three Weyl frames. The symplectic theorem stands independently of that transfer.
+*Proof.* Let $W_1\subset A$ be the $(2n+1)$-dimensional space of polynomials of degree at most one. Since $U_i$ has degree at most two, $\{f,U_i\}$ has degree at most one for $f\in W_1$, so $D_i$ acts on $W_1$. Suppose $w\in W_1$ is an eigenvector, $D_iw=cw$, $c\ne0$. Let $L$ be a normal closure of $E$ over $\mathbf F$. The derivation $D_i$ extends uniquely to $L$ and commutes with every $\mathbf F$-embedding $\sigma\colon E\to L$ (the derivation $\sigma^{-1}D_i\sigma$ extends $D_i|_{\mathbf F}$, and the extension is unique because the extension is separable). Put $N=\prod_\sigma\sigma(w)\in\mathbf F^\times$. Then $D_iN/N=\sum_\sigma\sigma(D_iw/w)=[E:\mathbf F]\,c$, a nonzero constant. But $D_i=\partial/\partial V_i$ on $\mathbf F$, and $N$ is a rational function of $V_i$ over $\mathbb C(U,V_j:j\ne i)$, contradicting Lemma 1. So $D_i$ has only the eigenvalue $0$ on $W_1$, hence is nilpotent there. $A$ is generated by $W_1$ and $D_i^{k}(fg)=\sum\binom kl D_i^lf\,D_i^{k-l}g$ gives local nilpotence. $\square$
+
+## 4. Step 2 to Step 4: proof of the Theorem
+
+**Step 2: structure of the kernel.** Let $A_k=\bigcap_{j\le k}\ker D_j$, $A_0=A$. The $D_j$ commute, so $D_k$ is a locally nilpotent derivation of $A_{k-1}$. Since $D_jV_k=0$ for $j<k$ we have $V_k\in A_{k-1}$, and $D_kV_k=1$. By the slice theorem for locally nilpotent derivations in characteristic zero ([3], Lemma 1.2.2: if $\delta$ is locally nilpotent and $\delta u=1$ then $R=\ker\delta[u]$ with $u$ transcendental over $\ker\delta$; the proof is eight lines: subtract $\delta^n(a)u^n/n!$ from $a$ to lower the $\delta$-length, and apply $\delta$ to a minimal algebraic relation to see independence), $A_{k-1}=A_k[V_k]$ with $V_k$ transcendental over $A_k$. Hence, with $B=A_n=\bigcap_i\ker D_i$,
+$$A=B[V_1,\dots,V_n],\qquad \operatorname{trdeg}_{\mathbb C}B=n.\tag{2}$$
+Also $U_1,\dots,U_n\in B$ are algebraically independent, so $\operatorname{Frac}B$ is algebraic over $K$.
+
+**Step 3: $K$ is algebraically closed in $E$.** Let $X=\mathbb C^{2n}$ and $R=A\otimes_{\mathbb C[U]}A$, the coordinate ring of $\{(a,b)\in X\times X:P(a)=P(b)\}$. Use the linear coordinates $m=(a+b)/2$, $h=a-b$.
+
+**Lemma 3 (midpoint identity; Lean-checked).** For every polynomial $q$ of degree at most two in $N$ variables over a field of characteristic $\ne2$ one has $q(m+h/2)-q(m-h/2)=dq(m)\,h$.
+
+(Write $q=c+\sum b_ix_i+\sum A_{ij}x_ix_j$ and expand; the constant cancels, the linear part gives $\sum b_ih_i$, and the quadratic part gives $\sum A_{ij}(h_im_j+m_ih_j)$. This is the midpoint trick of the standard proof of Wang's theorem: [3], Theorem 2.1.6, differentiates $G(tR)$ at $t=1/2$ for a map of degree $\le2$.)
+
+By Lemma 3 the defining equations $U_i(a)=U_i(b)$ of the fibre square read $dU_i(m)\,h=0$. Since $dP(m)$ has rank $n$ at every $m$ (Step 0), the fibre square is the total space of the rank-$n$ vector bundle $\ker dP\subset X\times\mathbb C^{2n}$ over $X$ (the equations are linear in $h$ with $dP(m)$ surjective, so the scheme they define is reduced). It is smooth and irreducible, so $R$ is a domain.
+
+Let $S=\mathbb C[U]\setminus0$ and $A_K=S^{-1}A$, a domain with fraction field $E$. Then $S^{-1}R=A_K\otimes_KA_K$ is a localisation of a domain, hence a domain (it is nonzero). The ring $E\otimes_KE$ is the localisation of $A_K\otimes_KA_K$ at the elements $s\otimes t$ with $s,t\ne0$, which are nonzero because we tensor over a field. So $E\otimes_KE$ is a domain.
+
+Suppose $L\subset E$ is a finite extension of $K$ with $L\ne K$. In characteristic zero $L=K(\theta)\cong K[T]/(g)$ with $g$ separable of degree $>1$, and $L\otimes_KL\cong L[T]/(g)$ is a product of at least two fields because $g$ has the root $\theta$ in $L$. It injects into $E\otimes_KE$ (tensor products of injections over a field), contradicting that $E\otimes_KE$ is a domain. Hence every element of $E$ algebraic over $K$ lies in $K$.
+
+**Step 4: conclusion.** By Steps 2 and 3, $\operatorname{Frac}B\subset K$, and $K\subset\operatorname{Frac}B$, so $\operatorname{Frac}B=K$. By (2), $E=\operatorname{Frac}(A)=K(V_1,\dots,V_n)=\mathbf F$. So $F$ is birational. A birational étale morphism onto a normal variety is an open immersion by Zariski's main theorem in the form of [7], Lemma 37.43.2 (a quasi-finite separated morphism $X\to S$ is an open immersion into the normalisation $S'$ of $S$ in $X$; here $S=\mathbb C^{2n}$ is normal and $X$ is integral with the same function field, so $S'=S$). Let $\Omega=F(\mathbb C^{2n})$, open, with $F\colon\mathbb C^{2n}\xrightarrow{\ \sim\ }\Omega$. If $\mathbb C^{2n}\setminus\Omega$ had a component $Z=V(g)$ of codimension one, then $g\circ F$ would be a polynomial without zeros, hence a constant, so $g$ would be constant on the dense set $\Omega$, impossible. So the complement has codimension at least two. The coordinate functions of $F^{-1}\colon\Omega\to\mathbb C^{2n}$ are regular on $\Omega$ and extend to polynomials: a regular function on $\Omega$ lies in the local ring of $\mathbb C[y_1,\dots,y_{2n}]$ at every height-one prime, and a normal Noetherian domain is the intersection of these local rings ([8], Theorem 11.5). The resulting polynomial map $G$ satisfies $G\circ F=\mathrm{id}$, and $F\circ G=\mathrm{id}$ on the dense set $\Omega$, hence everywhere. $\blacksquare$
+
+The last implication (an étale endomorphism of a smooth variety over an algebraically closed field of characteristic zero that is birational is an automorphism) is also stated in [3], Lemma 2.2.1(1).
+
+**Remarks.** (a) Quadratic degree is used twice: in Lemma 2 (invariance of $W_1$) and in Step 3 (Lemma 3). (b) Step 3 holds for any everywhere submersive quadratic tuple $P\colon\mathbb C^N\to\mathbb C^n$, with no symplectic structure. (c) Only the commutation $\{U_i,U_j\}=0$ and $\{V_j,U_i\}=\delta_{ij}$ were used; the momenta $V_j$ may be arbitrary polynomials subject to these relations.
+
+## 5. Example with momenta of degree ten
+
+Take $n=2$, $U=x+p^2$, $W=y+q^2$, $A=p+4U^3W^2$, $B=q+2U^4W$ with $\{p,x\}=\{q,y\}=1$. Exact symbolic expansion gives total degrees $(2,2,10,10)$, $\{A,U\}=\{B,W\}=1$, and all other brackets among $U,W,A,B$ vanish; the Jacobian determinant is $1$. The momenta are undone by $p=A-4U^3W^2$, $q=B-2U^4W$ and then $x=U-p^2$, $y=W-q^2$. The example is not used in the proof; it shows that no degree bound on $V_j$ can be expected.
+
+## 6. Lean 4 checks
+
+File `lean/Note14.lean` (Lean 4 with Mathlib; compiled with the kernel; each declaration depends only on `propext`, `Classical.choice`, `Quot.sound`; no `sorry`, no `native_decide`).
+
+| Statement here | Lean declaration | What is modelled |
+|---|---|---|
+| Lemma 3 | `Note14.midpoint_identity` | quadratic polynomial function in $n$ variables given by coefficient data $(c,b,A)$, field of characteristic $\ne2$ |
+| Lemma 1 | `Note14.no_const_logderiv` | $a,b$ nonzero polynomials over a field of characteristic zero (the Lean statement is made over an arbitrary field, which includes this case), $a'b-ab'=c\,ab\Rightarrow c=0$ |
+| Section 5 | `Note14.example_UW`, `example_AU`, `example_BW`, `example_AW`, `example_BU`, `example_AB`, `pb_canonical` | all brackets of the example in `MvPolynomial (Fin 4) ℚ` (`#print axioms` is listed for each; `pb_canonical` included) |
+
+Not formalised: the Theorem itself (slice theorem, Zariski's main theorem, flatness and Hartogs are not available in Mathlib in the needed form), the degrees $(2,2,10,10)$ (checked with SymPy in `checks/check14_example.py`), and the Galois-theoretic norm argument.
+
+## References
+
+[1] S. S.-S. Wang, A Jacobian criterion for separability, *J. Algebra* 65 (1980), 453–494 (every Keller map of degree at most two is an automorphism). Original not opened; the statement and its proof by the midpoint trick are in [3], Theorem 2.1.6, which was opened.
+
+[2] H. Bass, E. H. Connell, D. Wright, The Jacobian conjecture: reduction of degree and formal expansion of the inverse, *Bull. Amer. Math. Soc.* 7 (1982), 287–330. Not opened (the AMS copy was refused); cited only as the source of the reduction to degree three, as stated in [3], Theorems 2.1.7 and 2.1.8. Nothing in the proof depends on it.
+
+[3] M. Miyanishi, *Lectures on geometry and topology of polynomials, surrounding the Jacobian conjecture*, [arXiv:1504.07179](https://arxiv.org/abs/1504.07179). Opened: Lemma 1.2.2 (slice lemma, p. 7, with proof), Theorem 2.1.6 (Wang's theorem and its proof, pp. 64–65), Lemma 2.2.1(1) (p. 69).
+
+[4] K. Adjamagbo, A. van den Essen, On the equivalence of the Jacobian, Dixmier and Poisson conjectures in any characteristic, [arXiv:math/0608009](https://arxiv.org/abs/math/0608009) (symplectic and Poisson reformulations of the Jacobian conjecture; abstract opened).
+
+[5] D. Yan, M. de Bondt, Some remarks on the Jacobian conjecture and polynomial endomorphisms, [arXiv:1203.3609](https://arxiv.org/abs/1203.3609) (abstract opened; homogeneous Keller maps and injectivity on lines; this was the reference given in the earlier version for "quadratic maps", which is not what that paper treats).
+
+[6] R. C. Heitmann, On the Jacobian conjecture, *J. Pure Appl. Algebra* 64 (1990), 35–72; Theorem 2.23 (p. 69): if $f,g\in\mathbb C[x,y]$ have unit Jacobian and $\mathbb C[f,g]\ne\mathbb C[x,y]$, then $\gcd(\deg f,\deg g)\ge16$. Opened (licensed library copy, not redistributed). See also the corrigendum, *J. Pure Appl. Algebra* 90 (1993), 199–200, which concerns only Theorem 2.5 and does not affect Theorem 2.23 as far as the corrigendum states; the proof of 2.23 was not re-read in full.
+
+[7] The Stacks Project, Lemma 37.43.2 (Tag 02LR). Opened on the web on 6 December 2026.
+
+[8] H. Matsumura, *Commutative ring theory*, Cambridge Univ. Press 1986, Theorem 11.5 (pp. 81–82): a normal Noetherian domain is the intersection of its localisations at the height-one primes. Opened (chapter 4 excerpt).
 
 ## Status and scope
 
-The theorem is a hand proof over $\mathbb C$ using a midpoint identity for the position map and two commuting locally nilpotent Hamiltonian derivations. The symbolic expansion of the example with degrees $(2,2,10,10)$ is an exact computation that illustrates but is not used in the proof. Nothing is Lean-checked. Injectivity and invertibility questions for polynomial maps of low degree have a large literature, which we have not surveyed (the paper cites de Bondt and collaborators for quadratic maps); a specialist may recognise the statement as known or as a consequence of known results, so historical priority is open. The review so far is internal: AI research agents only; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.
+The Theorem is a hand proof over $\mathbb C$ in which every step has been rebuilt line by line by a second AI agent; it imports Zariski's main theorem (Stacks Project, Lemma 37.43.2) and the intersection-of-localisations form of Hartogs' extension (Matsumura, Theorem 11.5), both opened and standard, and uses the slice lemma ([3], Lemma 1.2.2, opened; proof recalled in Step 2). The statement for general $n$ and without the condition $\{V_i,V_j\}=0$ is new relative to the earlier version (which treated $n=2$ and symplectic frames); it was obtained by checking that no step uses $n=2$ or $S=0$. The case $n=1$ is known (Heitmann's Theorem 2.23, opened). Lean 4 checks cover the midpoint identity, the absence of constant logarithmic derivatives, and the brackets of the example (Section 6); the example's degrees are an exact SymPy computation. We have searched for prior work (Wang's theorem for maps of degree at most two, the Bass–Connell–Wright reduction, symplectic and Poisson reformulations by Adjamagbo and van den Essen) and have not found the statement for $n\ge2$ in the literature, but the literature on low-degree injectivity is large, a specialist may recognise the statement as known or as a consequence of known results, and historical priority is open. The review so far is internal: AI research agents only; a separate referee agent recompiled the Lean file, rebuilt every step of the proof of the Theorem (including the generalisation to any $n$ and arbitrary $\{V_i,V_j\}$), reproduced the example, and opened arXiv:1203.3609 to confirm that the earlier citation was wrong; Wang 1980 and Bass–Connell–Wright were not opened (Wang's theorem was read in Miyanishi's lectures, which reproduce its proof; Bass–Connell–Wright is not used in the proof); no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.

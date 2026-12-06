@@ -1,0 +1,136 @@
+def wt (t : Tm ℤ) : ℤ := (t.1 : ℤ) - (t.2.1 : ℤ)
+
+/-- the part of the product `A * B` made of the pairs `(t, s)` with `wt t + wt s = w`, normalised. -/
+def pw (A B : List (Tm ℤ)) (w : ℤ) : List (Tm ℤ) :=
+  normalize (A.flatMap fun t => (B.filter fun s => decide (wt t + wt s = w)).flatMap (mulTT t))
+
+section
+variable {R : Type*} [Ring R] {u v : R}
+
+theorem sum_inner (hvu : v * u = u * v + 1) (t : Tm ℤ) (B : List (Tm ℤ)) (W : Finset ℤ)
+    (hB : ∀ s ∈ B, wt t + wt s ∈ W) :
+    ∑ w ∈ W, eval u v ((B.filter fun s => decide (wt t + wt s = w)).flatMap (mulTT t)) = evalT u v t * eval u v B := by
+  induction B with
+  | nil => simp
+  | cons s B ih =>
+    have ih' := ih (fun s' hs' => hB s' (List.mem_cons_of_mem _ hs'))
+    have hs : wt t + wt s ∈ W := hB s List.mem_cons_self
+    have h1 : ∀ w : ℤ, eval u v (((s :: B).filter fun s => decide (wt t + wt s = w)).flatMap (mulTT t))
+        = (if wt t + wt s = w then evalT u v t * evalT u v s else 0)
+          + eval u v ((B.filter fun s => decide (wt t + wt s = w)).flatMap (mulTT t)) := by
+      intro w
+      by_cases hw : wt t + wt s = w
+      · simp [List.filter_cons, hw, List.flatMap_cons, eval_append, eval_mulTT hvu]
+      · simp [List.filter_cons, hw]
+    simp only [h1]
+    rw [Finset.sum_add_distrib, ih', Finset.sum_ite_eq, if_pos hs, eval_cons, mul_add]
+
+theorem sum_pw (hvu : v * u = u * v + 1) (A B : List (Tm ℤ)) (W : Finset ℤ)
+    (hAB : ∀ t ∈ A, ∀ s ∈ B, wt t + wt s ∈ W) :
+    ∑ w ∈ W, eval u v (pw A B w) = eval u v A * eval u v B := by
+  have e : ∀ (A' : List (Tm ℤ)) (w : ℤ), eval u v (pw A' B w) =
+      (A'.map fun t => eval u v ((B.filter fun s => decide (wt t + wt s = w)).flatMap (mulTT t))).sum := by
+    intro A' w
+    unfold pw
+    rw [eval_normalize, eval_flatMap]
+  simp only [e]
+  induction A with
+  | nil => simp
+  | cons t A ih =>
+    have ih' := ih (fun t' ht' => hAB t' (List.mem_cons_of_mem _ ht'))
+    simp only [List.map_cons, List.sum_cons]
+    rw [Finset.sum_add_distrib, ih', sum_inner hvu t B W (hAB t List.mem_cons_self), eval_cons, add_mul]
+
+end
+
+theorem sum_filter_wt0 {R : Type*} [Ring R] {u v : R} (Wl : List ℤ) (h0 : (0 : ℤ) ∈ Wl) (M : List (Tm ℤ))
+    (hM : ∀ t ∈ M, wt t = 0) :
+    ∑ w ∈ Wl.toFinset, eval u v (M.filter fun t => decide (wt t = w)) = eval u v M := by
+  induction M with
+  | nil => simp
+  | cons t M ih =>
+    have hM' : ∀ s ∈ M, wt s = 0 := fun s hs => hM s (List.mem_cons_of_mem _ hs)
+    have hw0 : wt t = 0 := hM t List.mem_cons_self
+    have : ∀ w : ℤ, eval u v ((t :: M).filter fun t => decide (wt t = w))
+        = (if w = 0 then evalT u v t else 0) + eval u v (M.filter fun t => decide (wt t = w)) := by
+      intro w
+      by_cases hw : w = 0
+      · simp [hw, hw0, eval_cons]
+      · simp [hw, Ne.symm hw, hw0]
+    simp only [this]
+    rw [Finset.sum_add_distrib, ih hM', Finset.sum_ite_eq', if_pos (List.mem_toFinset.mpr h0), eval_cons]
+
+/-- grouped version: the left factor is given as a list of groups of terms; each group is normalised separately
+(keeps the kernel recursion depth small). -/
+def pwg (As : List (List (Tm ℤ))) (B : List (Tm ℤ)) (w : ℤ) : List (Tm ℤ) :=
+  normalize (As.flatMap fun A => pw A B w)
+
+theorem eval_flatten {R : Type*} [Ring R] {u v : R} (As : List (List (Tm ℤ))) :
+    eval u v As.flatten = (As.map fun A => eval u v A).sum := by
+  induction As with
+  | nil => simp
+  | cons A As ih => rw [List.flatten_cons, eval_append, ih, List.map_cons, List.sum_cons]
+
+theorem sum_pwg {R : Type*} [Ring R] {u v : R} (hvu : v * u = u * v + 1) (As : List (List (Tm ℤ))) (B : List (Tm ℤ))
+    (W : Finset ℤ) (hAB : ∀ t ∈ As.flatten, ∀ s ∈ B, wt t + wt s ∈ W) :
+    ∑ w ∈ W, eval u v (pwg As B w) = eval u v As.flatten * eval u v B := by
+  have e : ∀ w : ℤ, eval u v (pwg As B w) = (As.map fun A => eval u v (pw A B w)).sum := by
+    intro w
+    unfold pwg
+    rw [eval_normalize, eval_flatMap]
+  have key : ∀ As : List (List (Tm ℤ)), (∀ t ∈ As.flatten, ∀ s ∈ B, wt t + wt s ∈ W) →
+      ∑ w ∈ W, (As.map fun A => eval u v (pw A B w)).sum = eval u v As.flatten * eval u v B := by
+    intro As
+    induction As with
+    | nil => intro _; simp
+    | cons A As ih =>
+      intro hAB
+      have ih' := ih (fun t ht s hs => hAB t (by rw [List.flatten_cons]; exact List.mem_append_right _ ht) s hs)
+      have hA := sum_pw hvu A B W
+        (fun t ht s hs => hAB t (by rw [List.flatten_cons]; exact List.mem_append_left _ ht) s hs)
+      simp only [List.map_cons, List.sum_cons]
+      rw [Finset.sum_add_distrib, ih', hA, List.flatten_cons, eval_append, add_mul]
+  simp only [e]
+  exact key As hAB
+
+theorem comm_eq_of_check_pwg {R : Type*} [Ring R] {u v : R} (hvu : v * u = u * v + 1) (n : ℤ) (hn : (n : R) = 0)
+    (Pg Qg : List (List (Tm ℤ))) (M : List (Tm ℤ)) (Wl : List ℤ) (h0 : (0 : ℤ) ∈ Wl)
+    (hQP : ∀ t ∈ Qg.flatten, ∀ s ∈ Pg.flatten, wt t + wt s ∈ Wl)
+    (hPQ : ∀ t ∈ Pg.flatten, ∀ s ∈ Qg.flatten, wt t + wt s ∈ Wl)
+    (hM : ∀ t ∈ M, wt t = 0)
+    (h : ∀ w ∈ Wl, ∀ t ∈ normalize (pwg Qg Pg.flatten w ++ neg (pwg Pg Qg.flatten w) ++
+          neg (M.filter fun t => decide (wt t = w))), n ∣ t.2.2) :
+    eval u v Qg.flatten * eval u v Pg.flatten - eval u v Pg.flatten * eval u v Qg.flatten = eval u v M := by
+  have h1 : ∀ w ∈ Wl, eval u v (pwg Qg Pg.flatten w) - eval u v (pwg Pg Qg.flatten w)
+      - eval u v (M.filter fun t => decide (wt t = w)) = (0 : R) := by
+    intro w hw
+    have := eval_eq_zero_of_all _ (fun t ht => evalT_zero_of_dvd (u := u) (v := v) n hn t (h w hw t ht))
+    rw [eval_normalize, eval_append, eval_append, eval_neg, eval_neg] at this
+    simpa [sub_eq_add_neg, add_assoc] using this
+  have h2 : ∑ w ∈ Wl.toFinset, (eval u v (pwg Qg Pg.flatten w) - eval u v (pwg Pg Qg.flatten w)
+      - eval u v (M.filter fun t => decide (wt t = w))) = 0 :=
+    Finset.sum_eq_zero (fun w hw => h1 w (List.mem_toFinset.mp hw))
+  rw [Finset.sum_sub_distrib, Finset.sum_sub_distrib,
+    sum_pwg hvu Qg Pg.flatten Wl.toFinset (fun t ht s hs => List.mem_toFinset.mpr (hQP t ht s hs)),
+    sum_pwg hvu Pg Qg.flatten Wl.toFinset (fun t ht s hs => List.mem_toFinset.mpr (hPQ t ht s hs)),
+    sum_filter_wt0 (u := u) (v := v) Wl h0 M hM] at h2
+  exact sub_eq_zero.mp h2
+
+/-- Boolean form of the per-weight check (used to split the kernel computation into chunks of weights). -/
+def okW (n : ℤ) (Pg Qg : List (List (Tm ℤ))) (M : List (Tm ℤ)) (w : ℤ) : Bool :=
+  (normalize (pwg Qg Pg.flatten w ++ neg (pwg Pg Qg.flatten w) ++
+    neg (M.filter fun t => decide (wt t = w)))).all fun t => decide (n ∣ t.2.2)
+
+theorem okW_sound (n : ℤ) (Pg Qg : List (List (Tm ℤ))) (M : List (Tm ℤ)) (Ws : List ℤ)
+    (h : Ws.all (okW n Pg Qg M) = true) :
+    ∀ w ∈ Ws, ∀ t ∈ normalize (pwg Qg Pg.flatten w ++ neg (pwg Pg Qg.flatten w) ++
+          neg (M.filter fun t => decide (wt t = w))), n ∣ t.2.2 := by
+  intro w hw t ht
+  have h1 := (List.all_eq_true.mp h) w hw
+  unfold okW at h1
+  exact of_decide_eq_true ((List.all_eq_true.mp h1) t ht)
+
+theorem all_app {α : Type*} {f : α → Bool} {l1 l2 : List α} (h1 : l1.all f = true) (h2 : l2.all f = true) :
+    (l1 ++ l2).all f = true := by
+  rw [List.all_append, h1, h2]; rfl
+

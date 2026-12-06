@@ -1,0 +1,48 @@
+leanrun: slot slot1, free 13 GB, compiling lean/Note11B.lean
+lean/Note11B.lean:94:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+lean/Note11B.lean:142:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+lean/Note11B.lean:166:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+lean/Note11B.lean:179:13: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+lean/Note11B.lean:179:42: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, zero_sub, zero_add, hm0.ne', ne_eq] at h0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note11B.lean:179:52: warning: This simp argument is unused:
+  hm0.ne'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, zero_sub, zero_add, mul_zero, ne_eq] at h0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note11B.lean:179:61: warning: This simp argument is unused:
+  ne_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, zero_sub, zero_add, mul_zero, hm0.ne'] at h0
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note11B.lean:147:6: warning: Unused tactic linter: `push_cast at this` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Note11B.width_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note11B.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note11B.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

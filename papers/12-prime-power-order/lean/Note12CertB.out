@@ -1,0 +1,28 @@
+leanrun: slot slot2, free 16 GB, compiling lean/Note12CertB.lean
+lean/Note12CertB.lean:56:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+lean/Note12CertB.lean:53:14: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hw, List.flatMap_cons, eval_append, eval_mulTT hvu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note12CertB.lean:54:14: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hw]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note12CertB.lean:91:60: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'Note12.cert_B_117649' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12.reduction_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12.orders_B' does not depend on any axioms
+'Note12.prefix_343' does not depend on any axioms
+leanrun: exit 0

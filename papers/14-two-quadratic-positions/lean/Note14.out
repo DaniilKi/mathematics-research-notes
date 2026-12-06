@@ -1,0 +1,84 @@
+leanrun: slot slot2, free 16 GB, compiling lean/Note14.lean
+lean/Note14.lean:132:22: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, pderiv_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:135:28: warning: This simp argument is unused:
+  pd4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, U, W, pderiv_X, pd2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:135:33: warning: This simp argument is unused:
+  pd2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, U, W, pderiv_X, pd4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:135:42: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/Note14.lean:135:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/Note14.lean:138:36: warning: This simp argument is unused:
+  pd2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, A, U, W, pderiv_X, pd4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:138:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/Note14.lean:141:31: warning: This simp argument is unused:
+  pd4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, B, U, W, pderiv_X, pd2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:141:45: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/Note14.lean:141:45: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/Note14.lean:144:36: warning: This simp argument is unused:
+  pd2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, A, U, W, pderiv_X, pd4]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:144:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/Note14.lean:147:31: warning: This simp argument is unused:
+  pd4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pb, B, U, W, pderiv_X, pd2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note14.lean:147:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/Note14.lean:150:44: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Note14.midpoint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.no_const_logderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_UW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_AU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_BW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_AW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_BU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.example_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note14.pb_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

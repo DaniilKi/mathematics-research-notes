@@ -1,0 +1,33 @@
+leanrun: slot slot1, free 13 GB, compiling lean/WeylNF.lean
+lean/WeylNF.lean:150:19: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_add, smul_mul_assoc, mul_smul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/WeylNF.lean:150:34: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_add, mul_smul_comm, mul_smul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/WeylNF.lean:158:15: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalT, mul_smul_comm, smul_smul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/WeylNF.lean:158:31: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [evalT, smul_mul_assoc, smul_smul, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'WeylNF.eval_mul' depends on axioms: [propext, Quot.sound]
+'WeylNF.comm_eq_of_check_mod' depends on axioms: [propext, Quot.sound]
+'WeylNF.comm_eq_of_check' depends on axioms: [propext, Quot.sound]
+leanrun: exit 0

@@ -1,0 +1,35 @@
+/-- the reductions modulo 7 are the prescribed pair `(u, v - u^12 v^7)`. -/
+theorem reduction_A : redList 7 PA = [(1, 0, 1)] ∧ (redList 7 QA).Perm [(0, 1, 1), (12, 7, 6)] := by
+  decide +kernel
+theorem reduction_B : redList 7 PB = [(1, 0, 1)] ∧ (redList 7 QB).Perm [(0, 1, 1), (12, 7, 6)] := by
+  decide +kernel
+
+/-- orders (maximal `v`-exponent) of the reductions of the first pair: 7^3 -> (12,13), 7^4 -> (18,13), 7^5 -> (18,13). -/
+theorem orders_A :
+    (order (redList 343 PA), order (redList 343 QA)) = (12, 13) ∧
+    (order (redList 2401 PA), order (redList 2401 QA)) = (18, 13) ∧
+    (order (redList 16807 PA), order (redList 16807 QA)) = (18, 13) := by
+  decide +kernel
+
+/-- orders of the reductions of the second pair: 7^3 -> (12,13), then (18,18) at 7^4, 7^5, 7^6. -/
+theorem orders_B :
+    (order (redList 343 PB), order (redList 343 QB)) = (12, 13) ∧
+    (order (redList 2401 PB), order (redList 2401 QB)) = (18, 18) ∧
+    (order (redList 16807 PB), order (redList 16807 QB)) = (18, 18) ∧
+    (order (redList 117649 PB), order (redList 117649 QB)) = (18, 18) := by
+  decide +kernel
+
+/-- the fourth digit of the reductions of the two pairs differ, the first three coincide mod 343. -/
+theorem prefix_343 : redList 343 PA = redList 343 PB ∧ redList 343 QA = redList 343 QB := by
+  decide +kernel
+
+end Note12
+
+#print axioms Note12.cert_A_343
+#print axioms Note12.cert_A_2401
+#print axioms Note12.cert_A_16807
+#print axioms Note12.cert_B_117649
+#print axioms Note12.reduction_A
+#print axioms Note12.orders_A
+#print axioms Note12.orders_B
+#print axioms Note12.prefix_343

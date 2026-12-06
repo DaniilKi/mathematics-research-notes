@@ -1,0 +1,30 @@
+import WeylNF
+import Mathlib.Tactic.Ring
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Algebra.BigOperators.Ring.Finset
+
+/-!
+# Note 12 (sharp order jumps in prime-power lifts of a Weyl pair): the integral certificates, checked in Lean
+
+Trust boundary.  A pair `(P, Q)` is a list of integer terms `(i, j, c)` meaning `c * u^i * v^j`.  The theorems state: in
+EVERY ring `R` with elements `u v` satisfying `v * u = u * v + 1` and `(n : R) = 0`, the elements
+`P = eval u v PA` and `Q = eval u v QA` satisfy `Q * P - P * Q = 1`.  In particular this holds in the first Weyl algebra over
+`ZMod n`, which is the algebra of the paper (normal form `u^i v^j`, `v u - u v = 1`, `u` on the left).
+The reductions of the lists modulo `7` (the prescribed pair `M_7 = (u, v - u^12 v^7)`) and the maximal `v`-exponents of
+the reductions modulo `7^e` ("orders" of the paper's table) are decided on the lists.
+The checks are done by the Lean kernel (`decide +kernel`), no `native_decide`.
+Not modelled here: the lower bounds (hand proofs), membership of the pairs in the integral two-chart subalgebra,
+and the first-chart position degrees of the table (these are statements about the lists and are replayed in Python).
+-/
+
+open WeylNF
+
+namespace Note12
+
+def redList (n : ℤ) (L : List (Tm ℤ)) : List (Tm ℤ) :=
+  L.filterMap fun t => if t.2.2 % n = 0 then none else some (t.1, t.2.1, t.2.2 % n)
+
+def order (L : List (Tm ℤ)) : ℕ := (L.map fun t => t.2.1).foldl max 0
+
+def one : List (Tm ℤ) := [(0, 0, (1 : ℤ))]
+

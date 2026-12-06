@@ -1,0 +1,38 @@
+leanrun: slot slot1, free 12 GB, compiling lean/Note10.lean
+lean/Note10.lean:33:12: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, eval_cons, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note10.lean:34:12: warning: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, eval_cons, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note10.lean:132:37: warning: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_add, add_mul, mul_assoc, smul_mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Note10.lean:132:52: warning: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_add, add_mul, mul_assoc, mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Note10.sec1_unit_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.sec7_h0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.sec7_h1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.sec7_h2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.pu_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.pu_gammaP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.pu_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note10.pu_unit_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

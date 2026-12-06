@@ -1,0 +1,17 @@
+leanrun: slot slot1, free 13 GB, compiling lean/Note12Arith.lean
+lean/Note12Arith.lean:133:23: warning: Variable name `hp2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Note12Arith.vp_central' depends on axioms: [propext, Quot.sound]
+'Note12Arith.reduction_unit' depends on axioms: [propext, Quot.sound]
+'Note12Arith.chain_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.chain_h_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.chain_K_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.chain_Phi4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.h_prime_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.Phi4_ne_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note12Arith.chain_f' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

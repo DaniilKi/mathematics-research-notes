@@ -1,8 +1,8 @@
 # Sharp order jumps in prime-power lifts of a Weyl pair
 
-**Daniil Kiselev · Manuscript for review · 5 December 2026**
+**Daniil Kiselev · Manuscript for review · 6 December 2026 (revised)**
 
-**Abstract.** Fix the reduction $M_p=(u,v-u^{2p-2}v^p)$ in characteristic $p$. At $p=7$, the least possible maximum differential order of a lift with unit commutator equals 13 modulo $7^3$ and 18 modulo each of $7^4,7^5,7^6$. The lower bound allows simultaneous variation of both operators at all lift digits and arbitrary polynomial degree in the position variable. The upper bounds are integral coefficient certificates. Uniformly for primes $p$ at least seven the fourth precision requires order at least $3p-3$; at the fifth precision primes at least eleven require $3p-2$.
+**Abstract.** Fix the reduction $M_p=(u,v-u^{2p-2}v^p)$ in characteristic $p$. At $p=7$, the least possible maximum differential order of a lift with unit commutator equals 13 modulo $7^3$ and 18 modulo each of $7^4,7^5,7^6$; the lower bound 13 modulo $7^3$ is the modulo $p^2$ argument of Section 2 (rebuilt by a second agent), the lower bound 18 is a hand proof that nobody but its authors has rebuilt in full (see Status). The lower bounds allow simultaneous variation of both operators at all lift digits and arbitrary polynomial degree in the position variable. The upper bounds are integral coefficient certificates. By hand proofs (not independently rebuilt in full; see Status), uniformly for primes $p$ at least seven the fourth precision requires order at least $3p-3$, and at the fifth precision primes at least eleven require $3p-2$; the upper bounds at $p=7$ are machine-checked certificates.
 
 ## 1. The lifting problem
 
@@ -31,7 +31,7 @@ $$
 
 Its middle term has order exactly $p-2$ with leading coefficient $(p-1)x_{p-1}f'\ne0$. Its first term is scalar and its last has order at most $p-3$. Since $p\ge3$ this is impossible. At seven this forces maximum order at least thirteen modulo 49 and therefore modulo 343. The first certificate in the table attains the latter bound.
 
-## The uniform fourth-digit lower bound
+## 3. The uniform fourth-digit lower bound
 
 For every prime $p\ge7$, any lift of $M_p$ modulo $p^4$ has maximum order **at least $3p-3$**, even if only first-chart membership is required. Use the notation of Appendix A: $[v,u]=1$, $f=u^{2p-2}$, $z=v^p$, $P=u+pX+p^2U+p^3A$, and $Q=v-fv^p+pY+p^2V+p^3B$. We may work over any perfect residue field $k$ and its unramified Witt lifts. Let the order cap be $2p+r$ with $0\le r\le p-3$. Write $D=D_0+zD_1+z^2D_2$ over $k$ with the first two blocks of order $<p$ and the last of order at most $r$. The first correction equation is
 
@@ -58,7 +58,7 @@ Use the same order-zero pencil $T=u+\lambda X/z+\lambda^2 U/z^2$, $S=f-\lambda Y
 
 The first order left open is therefore $3p-3$. At seven this is 18 and the witnesses attain it. In particular for the canonical modulo-49 choice no variation of the first correction was needed to realize the jump. Within an order-18 cap the second coordinate must already have order at least 13: if $Y$ had order below $2p-1$ then $Y_2=0$ and the first equation still forces $y=-f'x\ne0$. Thus the example with second order thirteen attains this independent minimum.
 
-## Which entry must reach eighteen at the fifth digit
+## 4. Which entry must reach eighteen at the fifth digit
 
 Let $r=p-3$ and suppose a lift to $p^5$ stays in this cap. The two cases above again force $X,Y,U$ to have orders at most $p,2p,2p$ with scalar highest blocks. Keep $V$ and $A$ in the pencil:
 
@@ -86,7 +86,7 @@ $$
 The normalized representatives of the earlier $P$ digits have smaller differential order, so **the first coordinate of every such fifth-digit lift has order eighteen**. Combined with the lower bound thirteen on the second order, $(18,13)$ is componentwise minimal modulo 16807. On the canonical mod-49 branch $y=5u^{24}$, so the forced new top monomial of $P$ modulo 2401 is precisely $343u^{37}v^{18}$. The stored pairs satisfy the two coefficient identities directly.
 
 
-## Coefficient certificates
+## 5. Coefficient certificates
 
 The supplement contains the full normal coefficients as integer triples $(i,j,c)$ for the term $cu^iv^j$. Its verifier works by the identity
 
@@ -94,7 +94,7 @@ $$
 v^j u^k=\sum_{l=0}^{\min(j,k)}\binom jl (k)_l u^{k-l}v^{j-l}.
 $$
 
-For each pair it reduces the bracket modulo the stated prime power, checks both specified reductions, reconstructs the elements in the integral two-chart basis, and records orders after reduction at each lower precision. Reducing the highest-precision witness also yields a compatible chain. The calculation establishes attainability; the unrestricted lower bounds follow from the digit arguments. The minimum beyond the precisions in the table is outside the theorem.
+For each pair it reduces the bracket modulo the stated prime power, checks both specified reductions, reconstructs the elements in the integral two-chart basis, and records orders after reduction at each lower precision. Reducing the highest-precision witness also yields a compatible chain. The calculation establishes attainability; the unrestricted lower bounds follow from the digit arguments. The commutator identities for the four certificates and the orders in the table are also checked in Lean 4 (Section 6), and by a second verifier that acts on $\mathbb Z[u]$ through Newton differences instead of the displayed binomial formula (`checks/check12_certificates_indep.py`). The minimum beyond the precisions in the table is outside the theorem.
 
 ## Appendix A. The order-zero pencil at the fourth digit
 
@@ -166,14 +166,30 @@ If $b'\ne0$, evaluate pole orders in $\lambda$ at $\lambda_0=f'/b'\ne0$. The ter
 
 If $b'=0$, then $s'=f'$ and $\Phi_2$ has degree at most one in $\lambda$. The leading coefficient of $D_2$ has degree exactly two in $\lambda$. Since $T_2$ and $\Phi_1 S_2$ have degree at most two, $\Phi_2$ is again independent of $\lambda$ and equals $h$. Now $\Phi_3=h'/f'$ is independent of $\lambda$. In $T_3$ the terms with $D_1,D_2$ have degree at most two, whereas $[v^{-3}]D_3$ has degree exactly three. Hence $h'=0$ in this case too.
 
-Finally $f'= -2u^{2p-3}$ and $f''=6u^{2p-4}$ in characteristic $p$. Thus $h=\tfrac34u^{5-4p}$ and $h'=\tfrac{15}{4}u^{4-4p}\ne0$ for $p\ge7$. This contradicts both cases. At $p=5$ the derivative vanishes, consistent with the existing order-nine lift modulo 625. This supplies a sign and characteristic check; it is not used to prove the theorem.
+Finally $f'= -2u^{2p-3}$ and $f''=6u^{2p-4}$ in characteristic $p$. Thus $h=\tfrac34u^{5-4p}$ and $h'=\tfrac{15}{4}u^{4-4p}\ne0$ for $p\ge7$. This contradicts both cases. At $p=5$ the derivative vanishes, consistent with the stored 5-adic chain, whose orders modulo $5^3,5^4,5^5$ are $(8,9),(8,11),(11,11)$: modulo 625 its maximum order is 11, below $3p-3=12$ (`checks/check_order_jump.py`). This supplies a sign and characteristic check; it is not used to prove the theorem. The arithmetic of this chain ($f'=-2u^{2p-3}$, $f''=6u^{2p-4}$, $h=\tfrac34u^{5-4p}$, $h'=\tfrac{15}4u^{4-4p}$, $K'=\tfrac{15}8u^{4-4p}$, $\Phi_4=\tfrac{105}{16}u^{9-8p}$ and the thresholds $h'\ne0\iff p\ge7$, $\Phi_4\ne0\iff p\ge11$ for odd primes) is checked in Lean 4 for all primes at once (Section 6).
 
 
+
+## 6. Lean 4 checks
+
+Lean 4 with Mathlib. Every declaration depends only on `propext`, `Classical.choice`, `Quot.sound` (or on no axiom for the kernel `decide` statements); no `sorry`, no `native_decide`. Files in `lean/`. The statements are made in an arbitrary ring $R$ with elements $u,v$ such that $vu=uv+1$ (and $p^e=0$ in $R$ where indicated); the first Weyl algebra over $\mathbb Z/p^e$ is one such ring. Elements are written in the normal form $\sum c\,u^iv^j$ and the product is computed by a program whose correctness (`eval_mul`, in `WeylNF.lean`) is proved in the same generality.
+
+| Statement here | Lean declaration (file) | What is modelled |
+|---|---|---|
+| Section 1, first three rows: $[Q,P]=1$ modulo $7^3,7^4,7^5$ for the first pair | `cert_A_343`, `cert_A_2401`, `cert_A_16807` (`Note12Cert.lean`) | the integer lists `PA`, `QA` of `order_jump_pairs.json`; $[Q,P]=1$ in every ring with $vu=uv+1$ and $7^e=0$. Proof: the product is split by the weight $\deg_u-\deg_v$ (additive, and the weight-$w$ part of the commutator is checked separately by the kernel), see `comm_eq_of_check_pwg` |
+| Section 1, fourth row: $[Q,P]=1$ modulo $7^6$ for the second pair | `cert_B_117649` (`Note12CertB.lean`) | lists `PB`, `QB`, same method |
+| Section 1, orders of the table at the stated precisions | `orders_A`, `orders_B` | maximal $v$-exponents of the lists reduced modulo $7^3,\dots,7^6$: $(12,13),(18,13),(18,13)$ and $(12,13),(18,18),(18,18),(18,18)$ |
+| Section 1, prescribed reduction | `reduction_A`, `reduction_B` | the reductions modulo $7$ are $(u,\,v-u^{12}v^7)$ |
+| Section 1, common prefix | `prefix_343` | the two pairs agree modulo $343$ (term by term as lists) |
+| Section 2 (reduction) | `Note12Arith.vp_central`, `Note12Arith.reduction_unit` (`Note12Arith.lean`) | in every ring with $vu=uv+1$ and $p=0$: $v^p$ commutes with $u$ and $[v-u^nv^p,u]=1$ for all $n$ |
+| Appendix A, last paragraph and the fifth-digit threshold | `chain_f`, `chain_h`, `chain_h_prime`, `chain_K_prime`, `chain_Phi4`, `h_prime_ne_zero_iff`, `Phi4_ne_zero_iff` | monomials $cu^e$ over $\mathbb F_p$ with $f=u^{2p-2}$, the chain $\Phi_1=1/f'$, $\Phi_{i+1}=\Phi_i'/f'$, all odd primes $p$ |
+
+Not formalised: the lower bounds (all hand proofs of Sections 2 and the appendices, including the use of the numbers above), membership of the certificates in the integral two-chart subalgebra, and the first-chart position degrees of the table; these are exact Python statements (`checks/check_order_jump.py`). The statement that the *Lean* orders are lifted orders of the reduction in the paper's sense is by definition of the list (the reduction of a list drops terms divisible by the modulus).
 
 ## Reference
 
-[1] N. Lauritzen and J. F. Thomsen, *Lifts of endomorphisms of Weyl algebras modulo* $p^2$, arXiv:2601.23110 (2026). [Preprint](https://arxiv.org/abs/2601.23110).
+[1] N. Lauritzen and J. F. Thomsen, *Lifts of endomorphisms of Weyl algebras modulo* $p^2$, arXiv:2601.23110 (2026). [Preprint](https://arxiv.org/abs/2601.23110). Full text read (local library): Theorem 2.7 (p. 10): an endomorphism $\phi$ of $A_n(k)$, $k$ perfect of characteristic $p$, lifts to an endomorphism of $A_n(W_2(k))$ if and only if the induced map of the centre is a Poisson morphism; Theorem 3.10 (pp. 16–17): this holds when $\deg\phi(z_l)+\deg\phi(z_{n+l})<2p$. The pair $M_p$ has degrees $1$ and $3p-2$ (sum $3p-1\ge 2p$), so Theorem 3.10 does not apply to it; the paper says nothing about the differential order of a lift.
 
 ## Status and scope
 
-The lower bounds are hand proofs (valid for the prescribed reduction and all lifts, including simultaneous variation of both operators at every digit and any polynomial degree in the position variable); the upper bounds at $p=7$ and the stated primes are exact integer-coefficient certificates, recomputed by the scripts in `checks/` (pairs recorded in `order_jump_pairs.json`), so those bounds are computer-assisted, finite and specific to the displayed reduction. The uniform statements for all $p\ge7$ and $p\ge11$ are hand proofs that were not recomputed in this revision. Nothing is Lean-checked. The existence of lifts modulo $p^2$ is the subject of Lauritzen and Thomsen (arXiv:2601.23110), whose work this paper uses and does not repeat; historical priority for the cost bounds is open. The review so far is internal: AI research agents only; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.
+The lower bounds are hand proofs (valid for the prescribed reduction and all lifts, including simultaneous variation of both operators at every digit and any polynomial degree in the position variable). The upper bounds at $p=7$ are exact integer-coefficient certificates, and these are now Lean-checked (Section 6; membership of the pairs in the integral two-chart subalgebra and the position degrees in the table are exact Python checks, not Lean): for the two displayed pairs the commutator identity holds in every ring with $vu=uv+1$ and $7^e=0$, and the orders in the table are decided on the lists; the same certificates were also re-verified by an independent Python verifier, so the upper bounds are finite, specific to the displayed reduction, and machine-checked. Also Lean-checked: the reduction $M_p$ (Section 2 opening) for all primes and the arithmetic of the monomial chain in Appendix A for all primes. A bounded exact replay of the first lower-bound step modulo $p^2$ (`checks/check12_mod_p2_lower_bound.py`, $p=5,7,11$, exact linear algebra over $\mathbb F_p$ with a cap on the $u$-degree between 20 and 45) finds no lift with order cap $2p-2$ and a lift with cap $2p-1$, in agreement with Section 2; it is a bounded check of an all-degree hand proof, not a proof. The uniform statements for all $p\ge7$ (fourth digit) and $p\ge11$ (fifth digit) are hand proofs that have not been recomputed by machine for any prime (only the modulo $p^2$ step, for $p=5,7,11$, and the arithmetic constants are); in particular the bound $3p-3$ at $7^4$, hence the value 18 as a minimum modulo each of $7^4,7^5,7^6$, rests on an unrebuilt hand proof, while the upper bounds are exact certificates. Existence of lifts modulo $p^2$ is the subject of Lauritzen and Thomsen (arXiv:2601.23110), whose characterisation by the Poisson condition on the centre (Theorem 2.7) we have checked against the full text; this paper uses and does not repeat it; historical priority for the cost bounds is open. The review so far is internal: AI research agents only (a second agent re-verified the certificates and the Lean statements); a separate referee agent recompiled the Lean files, reconstructed the four certificates and their orders independently, and reproduced the modulo $p^2$ minimum order $2p-1$ for $p=3,5,7$; in a second pass the lower bound modulo $p^2$ (Section 2), the first-order consequences at the start of Appendix A, the three-coefficient Taylor identity (also checked symbolically, `checks/check12_pencil_taylor.py`) and the pole/degree argument "for every second digit" were rebuilt step by step by an agent that had not written them, and the two coefficient identities of Section 4 were checked on the stored pair (`checks/check12_stored_pair_identities.py`); the order-and-carry bookkeeping in the digit equations modulo $p^3,p^4,p^5$, Case 2 of Section 3 and the $p=7$ argument of Section 4 were not rebuilt by anyone other than their authors; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.

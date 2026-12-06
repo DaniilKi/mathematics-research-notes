@@ -1,0 +1,31 @@
+== check_degree2
+PASS roots [0, 1, -1] labels [1, 0, 0]: P irreducible=True, orders along L0,L1 = [4, 2], predicted 2n_i = (4, 2)
+PASS roots [0, 2] labels [0, 1]: P irreducible=True, orders along L0,L1 = [2, 2], predicted 2n_i = (2, 2)
+PASS roots [0, 1, 2] labels [0, 0, 1]: P irreducible=True, orders along L0,L1 = [4, 2], predicted 2n_i = (4, 2)
+PASS roots [1, 2, 3, 5] labels [0, 1, 1, 0]: P irreducible=True, orders along L0,L1 = [4, 4], predicted 2n_i = (4, 4)
+PASS roots [0, 1, 2, 3, 4] labels [1, 0, 0, 0, 1]: P irreducible=True, orders along L0,L1 = [6, 4], predicted 2n_i = (6, 4)
+PASS roots [0, 1] labels [0, 1]: P irreducible=True, orders along L0,L1 = [4, 2], predicted 2n_i = (4, 2)
+PASS roots [0, 3] labels [1, 0]: P irreducible=True, orders along L0,L1 = [4, 4], predicted 2n_i = (4, 4)
+PASS control curve lies on S
+PASS control curve: orders (4,2) = (2 n0, 2 n1), class -2(n0-n1) = -2
+PASS eps1=1 lam1=1 eps2=1 lam2=1: lands on S
+PASS eps1=1 lam1=1 eps2=1 lam2=1: kappa constant = 2 (etale)
+PASS eps1=1 lam1=1 eps2=1 lam2=1: (H) s | eta^*s
+PASS eps1=1 lam1=1 eps2=1 lam2=1: fibres over 4 points of theta(D_0) are empty
+PASS eps1=1 lam1=1 eps2=1 lam2=1: generic and special fibres off theta(D_0) have 2 points
+PASS eps1=1 lam1=1 eps2=1 lam2=1: lands on S
+PASS eps1=1 lam1=1 eps2=1 lam2=1: kappa constant = 2 (etale)
+PASS eps1=1 lam1=1 eps2=1 lam2=1: (H) s | eta^*s
+PASS eps1=1 lam1=1 eps2=1 lam2=1: fibres over 4 points of theta(D_0) are empty
+PASS eps1=1 lam1=1 eps2=1 lam2=1: generic and special fibres off theta(D_0) have 2 points
+PASS eps1=-1 lam1=2 eps2=1 lam2=1: lands on S
+PASS eps1=-1 lam1=2 eps2=1 lam2=1: kappa constant = -1 (etale)
+PASS eps1=-1 lam1=2 eps2=1 lam2=1: (H) s | eta^*s
+PASS eps1=-1 lam1=2 eps2=1 lam2=1: fibres over 4 points of theta(D_0) are empty
+PASS eps1=-1 lam1=2 eps2=1 lam2=1: generic and special fibres off theta(D_0) have 2 points
+PASS eps1=1 lam1=-1 eps2=-1 lam2=3: lands on S
+PASS eps1=1 lam1=-1 eps2=-1 lam2=3: kappa constant = 2/3 (etale)
+PASS eps1=1 lam1=-1 eps2=-1 lam2=3: (H) s | eta^*s
+PASS eps1=1 lam1=-1 eps2=-1 lam2=3: fibres over 4 points of theta(D_0) are empty
+PASS eps1=1 lam1=-1 eps2=-1 lam2=3: generic and special fibres off theta(D_0) have 2 points
+RESULT: PASS

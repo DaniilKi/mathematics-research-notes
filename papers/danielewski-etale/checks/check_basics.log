@@ -1,0 +1,22 @@
+== check_basics
+PASS chart 0 lies on S
+PASS chart 1 lies on S
+PASS gluing z0 = z1 + s^-2 : b agrees
+PASS gluing z0 = z1 + s^-2 : c agrees
+PASS ds^db = s^2 ds^dz
+PASS ds^db = s^2 ds^dz
+PASS {s^a P, s^e Q} = s^(a+e+1)(a P Q' - e P' Q) on 25 random cases
+PASS Jacobian in chart 0 = {f,g}; chart 1 agrees on overlap (10 random pairs in O(S))
+PASS no g in O(S) (window) with {s,g}=1: system inconsistent
+PASS weights a+e=-1, a in [-6,6], deg bounds (2,2),(3,3),(4,4): a P Q' - e P' Q = 1 has no solution (Groebner = [1])
+PASS p=2: remainder 0 and {s,(b-b^p)/s^2} = 1 in F_p
+PASS p=3: remainder 0 and {s,(b-b^p)/s^2} = 1 in F_p
+PASS p=5: remainder 0 and {s,(b-b^p)/s^2} = 1 in F_p
+PASS p=7: remainder 0 and {s,(b-b^p)/s^2} = 1 in F_p
+PASS p=11: remainder 0 and {s,(b-b^p)/s^2} = 1 in F_p
+PASS N=2 over Q: g=(b-b^N)/s^2 in O(S), {s,g} = 1 - N b^(N-1)
+PASS N=3 over Q: g=(b-b^N)/s^2 in O(S), {s,g} = 1 - N b^(N-1)
+PASS N=4 over Q: g=(b-b^N)/s^2 in O(S), {s,g} = 1 - N b^(N-1)
+PASS N=5 over Q: g=(b-b^N)/s^2 in O(S), {s,g} = 1 - N b^(N-1)
+PASS N=6 over Q: g=(b-b^N)/s^2 in O(S), {s,g} = 1 - N b^(N-1)
+RESULT: PASS

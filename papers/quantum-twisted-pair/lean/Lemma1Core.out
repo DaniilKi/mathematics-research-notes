@@ -1,0 +1,27 @@
+leanrun: slot slot1, free 13 GB, compiling lean/Lemma1Core.lean
+lean/Lemma1Core.lean:62:71: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, mul_smul_comm, mul_sub, mul_one, smul_sub, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Lemma1Core.lean:62:81: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, mul_smul_comm, mul_sub, mul_one, smul_sub, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Lemma1Core.lean:143:82: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/Lemma1Core.lean:143:82: warning: Unused tactic linter: `(linear_combination (theta q) * hqn)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Lemma1Core.relation_of_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lemma1Core.v_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lemma1Core.lemma1_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lemma1Core.cc_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lemma1Core.pi_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

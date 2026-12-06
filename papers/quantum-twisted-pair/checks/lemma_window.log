@@ -1,0 +1,19 @@
+  Part A  n=3 q=zeta: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=3: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=4 q=zeta: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=4: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=5 q=zeta: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=5: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=6 q=zeta: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=6: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=8 q=zeta: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=8: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=Q q=2: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=Q: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+  Part A  n=Q q=-3/7: images of u^i v^j span exactly G_k K[Y] at every level in [-4,3] (D=7); injective: True
+  Part B  n=Q: lowest level of R_q cap {Y-deg <= J}, J=0..6: J=0:0, J=1:0, J=2:0, J=3:-1, J=4:-1, J=5:-1, J=6:-2   Lemma 2 bound respected: True
+PASS
+
+real	0m34.618s
+user	0m0.015s
+sys	0m0.031s

@@ -1,0 +1,131 @@
+leanrun: slot slot1, free 16 GB, compiling lean/TwistedPair.lean
+lean/TwistedPair.lean:67:71: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, mul_smul_comm, mul_sub, mul_one, smul_sub, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:67:81: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_add, mul_smul_comm, mul_sub, mul_one, smul_sub, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:79:72: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [add_mul, smul_mul_assoc, sub_mul, one_mul, smul_sub, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:114:42: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc, mul_smul_comm,
+    mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyv', hyv, huv', huv, hvu', hvu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:4: warning: This simp argument is unused:
+  hyu'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu, hyui', hyui, hc, hc', hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:10: warning: This simp argument is unused:
+  hyu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyui', hyui, hc, hc', hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:22: warning: This simp argument is unused:
+  hyui
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hc, hc', hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:32: warning: This simp argument is unused:
+  hc'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:37: warning: This simp argument is unused:
+  hu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hc', hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:180:41: warning: This simp argument is unused:
+  hu'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hc', hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:203:4: warning: This simp argument is unused:
+  hyu'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu, hyui', hyui, hc, hc', hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:203:10: warning: This simp argument is unused:
+  hyu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyui', hyui, hc, hc', hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:203:32: warning: This simp argument is unused:
+  hc'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hu, hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:203:37: warning: This simp argument is unused:
+  hu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hc', hu']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:203:41: warning: This simp argument is unused:
+  hu'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_succ, pow_zero, one_mul, mul_one, mul_add, add_mul, sub_mul, mul_sub, smul_mul_assoc,
+    mul_smul_comm, mul_assoc, smul_add, smul_sub, smul_smul, hyu', hyu, hyui', hyui, hc, hc', hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedPair.lean:230:12: warning: Variable name `hq1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'TwistedPair.twisted_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedPair.Y_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedPair.v_Y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedPair.sigma_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedPair.sigma_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistedPair.sigma_pair_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

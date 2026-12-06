@@ -1,0 +1,11 @@
+leanrun: slot slot1, free 17 GB, compiling lean/ZArgument.lean
+lean/ZArgument.lean:100:47: warning: This simp argument is unused:
+  mul_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_assoc, mul_smul_comm, mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'ZArg.z_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZArg.pair_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

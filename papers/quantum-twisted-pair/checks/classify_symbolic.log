@@ -1,0 +1,6 @@
+== window 2 2
+unknowns 17 equations 37
+Groebner basis size 39
+solutions: 1
+   {c1: 0, c2: 0, p0_1: -q/q1_1, p0_2: 0, p1_1: q1_2/q1_1, p1_2: q**2/q1_1, p2_1: 0, p2_2: 0, q0_1: -(q*q1_2 - q - q1_2)/(q*(q - 1)), q0_2: -q - 1, q0_3: 0, q1_3: q**2, q2_1: 0, q2_2: 0, q2_3: 0}
+== window 3 3

@@ -1,0 +1,43 @@
+PASS n=1 m=2: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=1 m=2: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=1 m=2: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=1 m=2: Jacobians in two charts agree on the overlap for random f,g
+PASS n=1 m=3: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=1 m=3: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=1 m=3: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=1 m=3: Jacobians in two charts agree on the overlap for random f,g
+PASS n=1 m=4: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=1 m=4: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=1 m=4: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=1 m=4: Jacobians in two charts agree on the overlap for random f,g
+PASS n=2 m=2: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=2 m=2: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=2 m=2: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=2 m=2: Jacobians in two charts agree on the overlap for random f,g
+PASS n=2 m=3: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=2 m=3: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=2 m=3: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=2 m=3: Jacobians in two charts agree on the overlap for random f,g
+PASS n=2 m=4: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=2 m=4: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=2 m=4: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=2 m=4: Jacobians in two charts agree on the overlap for random f,g
+PASS n=3 m=2: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=3 m=2: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=3 m=2: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=3 m=2: Jacobians in two charts agree on the overlap for random f,g
+PASS n=3 m=3: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=3 m=3: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=3 m=3: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=3 m=3: Jacobians in two charts agree on the overlap for random f,g
+PASS n=3 m=4: chart lands on S, inverse w=(z-r_i)/x^n
+PASS n=3 m=4: omega = dx^dw_i = dx^dy/p'(z)
+PASS n=3 m=4: transition w_j = w_i + (r_i-r_j)/x^n has a pole at x=0
+PASS n=3 m=4: Jacobians in two charts agree on the overlap for random f,g
+PASS n=1 m=2: no g with {x,g}=1 in the window x^{-4..4} (system inconsistent)
+PASS n=1 m=3: no g with {x,g}=1 in the window x^{-4..4} (system inconsistent)
+PASS n=2 m=2: no g with {x,g}=1 in the window x^{-8..8} (system inconsistent)
+PASS n=2 m=3: no g with {x,g}=1 in the window x^{-8..8} (system inconsistent)
+PASS n=3 m=2: no g with {x,g}=1 in the window x^{-12..12} (system inconsistent)
+PASS n=3 m=3: no g with {x,g}=1 in the window x^{-12..12} (system inconsistent)
+RESULT: PASS

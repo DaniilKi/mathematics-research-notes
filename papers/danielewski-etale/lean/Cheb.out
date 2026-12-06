@@ -1,0 +1,13 @@
+leanrun: slot slot1, free 12 GB, compiling lean/Cheb.lean
+'DanEtale.surface_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.T_sq_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.chebMap_lands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.cheb_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.e2_lands' depends on axioms: [propext, Quot.sound]
+'DanEtale.T3_lands' depends on axioms: [propext, Quot.sound]
+'DanEtale.e2_omits_D0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.alpha_lands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.alpha_left_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.alpha_right_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.alpha_D_to_D0' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

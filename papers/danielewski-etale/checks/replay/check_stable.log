@@ -1,0 +1,12 @@
+== check_stable
+PASS p = 7W^6/6 + 4W^5 - 5W^4/3 - 28W^3/3 + W^2/2 + 10W/3
+PASS chart 1 and chart 2 formulas are polynomials in (x,y,z) resp. (x,y,z')
+PASS total degrees on chart 1 are [27, 26, 4] = (27,26,4)
+PASS det J on chart 1 is -2
+PASS det J on chart 2 is -2
+PASS gluing identity, component 1 (chart1 at z = z'+tau/x^2 equals chart2)
+PASS gluing identity, component 2 (chart1 at z = z'+tau/x^2 equals chart2)
+PASS gluing identity, component 3 (chart1 at z = z'+tau/x^2 equals chart2)
+PASS coordinates agree: x^2 (z'+tau/x^2)/tau = 1 + x^2 z'/tau
+PASS each chart is an affine 3-space and the two glue along x != 0 to S x A^1 (b = x^2 u, u = z/tau, and c = b(b-1)/x^2 polynomial in each chart)
+RESULT: PASS

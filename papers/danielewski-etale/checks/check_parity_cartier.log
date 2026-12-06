@@ -1,0 +1,13 @@
+x=t, B=t**4 - 3*t**2 | birational=True | n0=1 n1=0 | transition exponent k=-2, predicted -2 | ok
+x=t, B=t**3 + 1 | birational=True | n0=0 n1=1 | transition exponent k=2, predicted 2 | ok
+x=t**2 - t, B=t**6 - 2*t**5 - 2*t**4 + 4*t**3 | birational=True | n0=1 n1=1 | transition exponent k=0, predicted 0 | ok
+x=t**3 - t, B=t**7 - 2*t**5 + t**4 + t**3 - 2*t**2 + 1 | birational=True | n0=2 n1=1 | transition exponent k=-2, predicted -2 | ok
+x=t**2 - 2*t, B=t**6 - 4*t**5 + t**4 + 12*t**3 - 12*t**2 | birational=True | n0=2 n1=0 | transition exponent k=-4, predicted -4 | ok
+x=t**3 - 3*t**2 + 2*t, B=t**8 - 6*t**7 + 10*t**6 + 21*t**5/4 - 127*t**4/4 + 127*t**3/4 - 41*t**2/4 | birational=True | n0=2 n1=1 | transition exponent k=-2, predicted -2 | ok
+x=t**3 - t**2, B=t**8 - 2*t**7 - 2*t**6 + 2*t**5 + 2*t**4 | birational=True | n0=2 n1=1 | transition exponent k=-2, predicted -2 | ok
+x=t**3 - 3*t**2, B=t**8 - 6*t**7 + 6*t**6 + 4378*t**5/243 - 2192*t**4/81 + 1 | birational=True | n0=1 n1=2 | transition exponent k=2, predicted 2 | ok
+x=t**4 - 11*t**3 + 41*t**2 - 61*t + 30, B=t**8 - 4763*t**7/216 + 88157*t**6/432 - 111583*t**5/108 + 674953*t**4/216 - 1246373*t**3/216 + 2738549*t**2/432 - 136045*t/36 + 11225/12 | birational=True | n0=2 n1=2 | transition exponent k=0, predicted 0 | ok
+x=t**4 - t**3, B=t**9 - 2*t**8 + t**7 | birational=True | n0=4 n1=0 | transition exponent k=-8, predicted -8 | ok
+sanity: [L_0] = +ell, [L_1] = -ell from the same transition rule
+cases used: 10
+PASS

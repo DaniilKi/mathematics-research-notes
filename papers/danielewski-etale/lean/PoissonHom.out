@@ -1,0 +1,4 @@
+leanrun: slot slot1, free 20 GB, compiling lean/PoissonHom.lean
+'DanEtale.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.no_homogeneous_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

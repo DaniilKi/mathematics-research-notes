@@ -1,0 +1,19 @@
+leanrun: slot slot1, free 12 GB, compiling lean/Poisson.lean
+lean/Poisson.lean:60:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+lean/Poisson.lean:141:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'DanEtale.T_neg_two_not_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.no_g_with_s_bracket_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.charp_bracket_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

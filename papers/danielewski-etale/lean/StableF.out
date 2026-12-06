@@ -1,0 +1,6 @@
+leanrun: slot slot2, free 19 GB, compiling lean/StableF.lean
+'DanEtale.StableF.stable_chart_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.StableF.stable_chart_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.StableF.stable_glue_F2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DanEtale.StableF.stable_glue_F1' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

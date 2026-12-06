@@ -1,0 +1,6 @@
+PARAMETERS: n = 2..8, eps,delta in {+-1}, A in {1,4,9}; points of S from random rational data
+PASS N = n at every sampled point with c0 != 0 (generic points and points of L_0, L_1)
+PASS fibre sizes on the lines {c=0,Z=1}: 1 (n odd), 2 (n even); on {c=0,Z=-1}: 1 (n odd), 0 (n even: omitted divisor D_0)
+PASS integral (n - N) d chi = 2n - 2 for T_n, n = 2..8 (Remark 8.4), computed from the strata
+PASS T_n' = n U_{n-1}; the excess of multiplicities of T_n - (+-1) equals the number of roots shared with U_{n-1}
+RESULT: PASS

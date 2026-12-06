@@ -1,0 +1,11 @@
+leanrun: slot slot2, free 11 GB, compiling lean/Arith.lean
+'PSD.factorial_mul_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.L_succ_mul' depends on axioms: [propext, Quot.sound]
+'PSD.L_vandermonde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.deficit_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.m2_deficit_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.n6m12_N' does not depend on any axioms
+'PSD.n6m12_L' does not depend on any axioms
+'PSD.n6m12_residue_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.n6m12_retained_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

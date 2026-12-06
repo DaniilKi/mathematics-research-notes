@@ -1,0 +1,7 @@
+leanrun: slot slot2, free 10 GB, compiling lean/Prop9a.lean
+'PSD9.S_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD9.ncard_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD9.prop9a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD9.depth_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD9.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

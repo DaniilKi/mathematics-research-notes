@@ -1,0 +1,13 @@
+m = 5 L_2 = 15 charpolys at 39 points, 1.1s
+R = 343*u**15/2 - 125*u**14*z**3 - 1470*u**13*z + 1050*u**12*z**4 + 4620*u**11*z**2 - 3192*u**10*z**5 - 441*u**10/2 - 6755*u**9*z**3 + 8855*u**8*z**6/2 + 630*u**8*z + 75*u**7*z**9 + 9735*u**7*z**4/2 - 2940*u**6*z**7 - 630*u**6*z**2 - 168*u**5*z**10 - 1659*u**5*z**5 - 7*u**5/2 + 1785*u**4*z**8/2 + 280*u**4*z**3 + 105*u**3*z**11 + 210*u**3*z**6 - 105*u**2*z**9 - 105*u**2*z**4/2 - 35*u*z**12/2 + z**15 + 9*z**10/2 + 3*z**5 + 1/2
+deg_z R = 15  deg_u R = 15
+weighted symmetry u -> zeta u, z -> zeta^2 z: ok (a+2b mod m = 0 )
+gcd of the three resultants: content 14348907000000000000000 ; squarefree factors (poly in u, exponent): [('u^5 - 1', 15)]
+triple roots of R(u,.) can only occur at u^m = 1
+R(1,z): square-free decomposition (factor, multiplicity): [(2*z**10 + 10*z**9 + 30*z**8 + 35*z**7 + 175*z**6 + 450*z**5 + 650*z**4 + 2140*z**3 + 1980*z**2 + 2200*z + 104, 1), (z - 1, 5)]
+R(1,z): the only roots of multiplicity >= 3 are z = 1 (the depth-2 point), multiplicity [5]
+PASS n3_general_m (m=5): at most 2 depth-1 points over any y with p_m != 0; 38.7s
+
+real	0m39.821s
+user	0m0.015s
+sys	0m0.030s

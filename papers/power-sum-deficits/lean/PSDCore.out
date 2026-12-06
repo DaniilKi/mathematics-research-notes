@@ -1,0 +1,43 @@
+leanrun: slot slot1, free 18 GB, compiling lean/PSDCore.lean
+lean/PSDCore.lean:140:49: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+lean/PSDCore.lean:158:0: warning: automatically included section variable(s) unused in theorem `PSD.nzcard_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/PSDCore.lean:164:12: warning: This simp argument is unused:
+  Multiset.mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hx.1, hx.2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/PSDCore.lean:171:0: warning: automatically included section variable(s) unused in theorem `PSD.union_le`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/PSDCore.lean:234:0: warning: automatically included section variable(s) unused in theorem `PSD.witness_card`:
+  [CharZero K]
+  [DecidableEq K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] [DecidableEq K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/PSDCore.lean:240:0: warning: automatically included section variable(s) unused in theorem `PSD.nzcard_witness`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PSD.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.depth_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.depth_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.zero_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.witness_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

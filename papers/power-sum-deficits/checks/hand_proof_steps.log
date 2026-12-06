@@ -1,0 +1,8 @@
+parameters: Jacobian r<=4,d<=6; membership k<=3,m<=4,j=m+k..m+k+3; length k<=3,m<=5
+jacobian identity: True
+S_j in mJ and dim K[u]/J = L_k: True
+PASS hand_proof_steps
+
+real	0m2.644s
+user	0m0.030s
+sys	0m0.030s

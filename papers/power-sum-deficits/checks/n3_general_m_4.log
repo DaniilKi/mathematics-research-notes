@@ -1,0 +1,13 @@
+m = 4 L_2 = 10 charpolys at 29 points, 0.5s
+R = -4*u**12 + 60*u**10*z - 255*u**8*z**2 + 111*u**8/2 + 28*u**6*z**5 + 390*u**6*z**3 - 140*u**6*z - 60*u**4*z**6 - 225*u**4*z**4 + 105*u**4*z**2 + 3*u**4 + 30*u**2*z**7 + 42*u**2*z**5 - 30*u**2*z**3 + z**10 - 5*z**8/2 + 5*z**4/2 - 1/2
+deg_z R = 10  deg_u R = 12
+weighted symmetry u -> zeta u, z -> zeta^2 z: ok (a+2b mod m = 0 )
+gcd of the three resultants: content 2621440000000000 ; squarefree factors (poly in u, exponent): [('u^4 - 1', 8)]
+triple roots of R(u,.) can only occur at u^m = 1
+R(1,z): square-free decomposition (factor, multiplicity): [(2*z**6 + 8*z**5 + 15*z**4 + 80*z**3 + 140*z**2 + 272*z + 108, 1), (z - 1, 4)]
+R(1,z): the only roots of multiplicity >= 3 are z = 1 (the depth-2 point), multiplicity [4]
+PASS n3_general_m (m=4): at most 2 depth-1 points over any y with p_m != 0; 8.7s
+
+real	0m9.747s
+user	0m0.015s
+sys	0m0.015s

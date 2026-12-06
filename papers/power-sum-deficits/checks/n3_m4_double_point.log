@@ -1,0 +1,9 @@
+parameters: (n,m)=(3,4); p4 normalised to 1; unknowns s,q,S,Q; inequations q*Q*(q-Q) != 0 via t
+grevlex basis: 36 elements, not the unit ideal; zero-dimensional: True
+last lex generator (in Q only), factorisation over Q:
+   (1600*Q**20 - 12800*Q**18 + 44000*Q**16 - 80800*Q**14 + 75700*Q**12 - 13560*Q**10 - 41280*Q**8 + 33660*Q**6 + 225*Q**4 - 9720*Q**2 + 2916)^1
+squarefree: True
+numerical solution: s=(0.0 + 0.0903314404270609j) q=-0.715290090156894 S=(0.0 + 2.06429476247519j) Q=-1.16625330756969
+  residual 1.73e-57; p4,p5,p6 of both points: ['(1.0 + 0.0j)', '(0.0 + 0.2284557227j)', '(0.6946533556 + 0.0j)'] | ['(1.0 + 0.0j)', '(0.0 + 0.2284557227j)', '(0.6946533556 + 0.0j)']
+RESULT: for (n,m)=(3,4) there are two distinct depth-1 points over one target, hence b_1 = 2 occurs (exact: proper zero-dimensional saturated ideal)
+PASS

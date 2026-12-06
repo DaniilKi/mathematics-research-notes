@@ -1,0 +1,16 @@
+leanrun: slot slot2, free 14 GB, compiling lean/Hilbert.lean
+lean/Hilbert.lean:30:47: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/Hilbert.lean:30:67: warning: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'PSD.hilbert_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.hilbert_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

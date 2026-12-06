@@ -1,0 +1,7 @@
+m=3  ordered solutions (with multiplicity) over all e: 4, predicted by Prop 9(b): 4
+   target (0,2,0): ordered solutions 4, predicted m+1 = 4
+m=4  ordered solutions (with multiplicity) over all e: 8, predicted by Prop 9(b): 8
+m=5  ordered solutions (with multiplicity) over all e: 8, predicted by Prop 9(b): 8
+   target (0,2,0): ordered solutions 6, predicted m+1 = 6
+m=6  ordered solutions (with multiplicity) over all e: 8, predicted by Prop 9(b): 8
+PASS

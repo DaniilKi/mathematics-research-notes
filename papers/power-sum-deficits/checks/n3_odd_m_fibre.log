@@ -1,0 +1,9 @@
+parameters: n=3, m in (3,5,7), y = moments of {0,1,-1} = (0,2,0)
+m=3 N=10 c_0..c_3=[4, 2, 0, 0] expected c_1=2, b_0=4; ok (0.1s)
+m=5 N=35 c_0..c_3=[20, 3, 0, 0] expected c_1=3, b_0=20; ok (0.1s)
+m=7 N=84 c_0..c_3=[56, 4, 0, 0] expected c_1=4, b_0=56; ok (0.6s)
+PASS n3_odd_m_fibre
+
+real	0m1.898s
+user	0m0.062s
+sys	0m0.030s

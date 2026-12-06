@@ -1,0 +1,14 @@
+n=2 m=1 box=[-3,3] N=1 distinct targets=28 attained deficits=[0, 1]
+n=2 m=2 box=[-3,3] N=3 distinct targets=28 attained deficits=[0, 2, 3]
+n=2 m=5 box=[-3,3] N=15 distinct targets=28 attained deficits=[0, 5, 15]
+n=2 m=6 box=[-3,3] N=21 distinct targets=28 attained deficits=[0, 6, 21]
+n=3 m=1 box=[-2,2] N=1 distinct targets=35 attained deficits=[0, 1]
+n=3 m=2 box=[-2,2] N=4 distinct targets=35 attained deficits=[0, 2, 3, 4]
+n=3 m=3 box=[-2,2] N=10 distinct targets=35 attained deficits=[0, 3, 6, 10]
+n=3 m=4 box=[-2,2] N=20 distinct targets=35 attained deficits=[0, 4, 10, 20]
+n=3 m=5 box=[-1,1] N=35 distinct targets=10 attained deficits=[0, 5, 15, 35]
+n=4 m=2 box=[-1,1] N=5 distinct targets=15 attained deficits=[0, 2, 3, 4, 5]
+n=4 m=3 box=[-1,1] N=15 distinct targets=15 attained deficits=[0, 3, 6, 10, 15]
+n=5 m=2 box=[-1,1] N=6 distinct targets=21 attained deficits=[0, 2, 3, 4, 5, 6]
+PASS fibre_exact
+exit 0

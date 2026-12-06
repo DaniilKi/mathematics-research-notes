@@ -1,0 +1,5 @@
+leanrun: slot slot1, free 20 GB, compiling lean/Gcd2.lean
+'PSD.Gcd.lucas_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.Gcd.prime_pow_dvd_lcm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSD.Gcd.gcd_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

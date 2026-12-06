@@ -1,0 +1,13 @@
+m = 6 L_2 = 21 charpolys at 51 points, 2.2s
+R = -8*u**24 + 336*u**22*z - 4956*u**20*z**2 + 33236*u**18*z**3 - 2960*u**18 - 1551*u**16*z**7 - 237153*u**16*z**4/2 + 22176*u**16*z + 11088*u**14*z**8 + 244608*u**14*z**5 - 66276*u**14*z**2 - 31052*u**12*z**9 - 303310*u**12*z**6 + 102004*u**12*z**3 + 844*u**12 + 43680*u**10*z**10 + 228156*u**10*z**7 - 87276*u**10*z**4 - 2772*u**10*z + 186*u**8*z**14 - 33033*u**8*z**11 - 102438*u**8*z**8 + 41559*u**8*z**5 + 3465*u**8*z**2 - 448*u**6*z**15 + 13328*u**6*z**12 + 26292*u**6*z**9 - 10192*u**6*z**6 - 2100*u**6*z**3 + 4*u**6 + 336*u**4*z**16 - 2646*u**4*z**13 - 3612*u**4*z**10 + 990*u**4*z**7 + 630*u**4*z**4 - 84*u**2*z**17 + 204*u**2*z**14 + 252*u**2*z**11 - 84*u**2*z**5 + z**21 + 7*z**18/2 - 7*z**12 + 7*z**6/2 - 1/2
+deg_z R = 21  deg_u R = 24
+weighted symmetry u -> zeta u, z -> zeta^2 z: ok (a+2b mod m = 0 )
+gcd of the three resultants: content 98022344406257600133435742733991936 ; squarefree factors (poly in u, exponent): [('u^6 - 1', 24)]
+triple roots of R(u,.) can only occur at u^m = 1
+R(1,z): square-free decomposition (factor, multiplicity): [(2*z**15 + 12*z**14 + 42*z**13 + 119*z**12 + 126*z**11 + 315*z**10 + 924*z**9 + 2574*z**8 + 1374*z**7 + 10668*z**6 + 17220*z**5 + 17535*z**4 + 44660*z**3 + 12285*z**2 + 14034*z - 4241, 1), (z - 1, 6)]
+R(1,z): the only roots of multiplicity >= 3 are z = 1 (the depth-2 point), multiplicity [6]
+PASS n3_general_m (m=6): at most 2 depth-1 points over any y with p_m != 0; 131.9s
+
+real	2m13.016s
+user	0m0.030s
+sys	0m0.015s

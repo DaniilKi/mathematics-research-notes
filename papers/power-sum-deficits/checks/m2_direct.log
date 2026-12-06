@@ -1,0 +1,14 @@
+parameters: m=2, n in 2..9 (N=n+1): all partitions of N, lex Groebner basis of the fibre ideal in e-coordinates
+n=2: 3 partitions verified (0.2s)
+n=3: 5 partitions verified (0.1s)
+n=4: 7 partitions verified (0.4s)
+n=5: 11 partitions verified (0.7s)
+n=6: 15 partitions verified (1.6s)
+n=7: 22 partitions verified (3.1s)
+n=8: 30 partitions verified (6.2s)
+n=9: 42 partitions verified (11.0s)
+PASS m2_direct (135 partitions)
+
+real	0m24.643s
+user	0m0.000s
+sys	0m0.045s

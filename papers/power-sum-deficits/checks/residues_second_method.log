@@ -1,0 +1,8 @@
+parameters: gcd check m<=300, s<=60; residue check 3<=n<=8, 2<=m<=20
+gcd via p-adic valuations of L_k: ok
+residue sets by depth-first enumeration of admissible families: ok
+PASS residues_second_method
+
+real	1m4.953s
+user	0m0.015s
+sys	0m0.015s

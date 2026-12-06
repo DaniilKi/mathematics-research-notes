@@ -102,3 +102,7 @@ Finally a genuine unit commutator with $f$ would force a first-order mate with p
 [1] J. Dixmier, “Sur les algèbres de Weyl,” *Bulletin de la Société Mathématique de France* 96 (1968), 209–242. [Original article](https://doi.org/10.24033/bsmf.1667).
 
 [2] G. Pinczon and R. Ushirobira, “Supertrace and superquadratic Lie structure on the Weyl algebra, with applications to formal inverse Weyl transform,” Proposition 1.9. [Preprint](https://arxiv.org/abs/math/0507092).
+
+## Status and scope
+
+The statements are hand proofs in the first polynomial Weyl algebra over a field of characteristic zero, for the two classes of positions named in the abstract; the sharp-order and width statements hold for the displayed positions only. The exact computations in `checks/` (the displayed examples, the coupled band and the diagonal current) replay specific cases in exact arithmetic and support the arguments; they do not prove the general statements. Nothing is Lean-checked. Related work cited here is Dixmier's presentation of the Weyl algebra and the Pinczon and Ushirobira supertrace; we have not made a systematic search of the literature on finite projections of commutators, so historical priority is open. The review so far is internal: AI research agents only; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.

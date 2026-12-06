@@ -173,3 +173,7 @@ Finally $f'= -2u^{2p-3}$ and $f''=6u^{2p-4}$ in characteristic $p$. Thus $h=\tfr
 ## Reference
 
 [1] N. Lauritzen and J. F. Thomsen, *Lifts of endomorphisms of Weyl algebras modulo* $p^2$, arXiv:2601.23110 (2026). [Preprint](https://arxiv.org/abs/2601.23110).
+
+## Status and scope
+
+The lower bounds are hand proofs (valid for the prescribed reduction and all lifts, including simultaneous variation of both operators at every digit and any polynomial degree in the position variable); the upper bounds at $p=7$ and the stated primes are exact integer-coefficient certificates, recomputed by the scripts in `checks/` (pairs recorded in `order_jump_pairs.json`), so those bounds are computer-assisted, finite and specific to the displayed reduction. The uniform statements for all $p\ge7$ and $p\ge11$ are hand proofs that were not recomputed in this revision. Nothing is Lean-checked. The existence of lifts modulo $p^2$ is the subject of Lauritzen and Thomsen (arXiv:2601.23110), whose work this paper uses and does not repeat; historical priority for the cost bounds is open. The review so far is internal: AI research agents only; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.

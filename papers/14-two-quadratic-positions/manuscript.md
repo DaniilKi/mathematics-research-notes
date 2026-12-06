@@ -28,3 +28,7 @@ For an exact control take U=x+p², W=y+q², A=p+4U³W², B=q+2U⁴W with {p,x}={
 ## Related work and scope
 
 Classical injectivity arguments treat quadratic polynomial maps; see [de Bondt and collaborators](https://arxiv.org/abs/1203.3609). Here the degree restriction concerns only the commuting positions. The research proof also records a conditional application to index-three Weyl frames. The symplectic theorem stands independently of that transfer.
+
+## Status and scope
+
+The theorem is a hand proof over $\mathbb C$ using a midpoint identity for the position map and two commuting locally nilpotent Hamiltonian derivations. The symbolic expansion of the example with degrees $(2,2,10,10)$ is an exact computation that illustrates but is not used in the proof. Nothing is Lean-checked. Injectivity and invertibility questions for polynomial maps of low degree have a large literature, which we have not surveyed (the paper cites de Bondt and collaborators for quadratic maps); a specialist may recognise the statement as known or as a consequence of known results, so historical priority is open. The review so far is internal: AI research agents only; no outside specialist has reviewed this paper. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author.

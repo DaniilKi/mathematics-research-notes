@@ -2,6 +2,8 @@
 
 Daniil Kiselev · Working manuscripts for specialist review. Historical priority and external review are open where indicated in the manuscripts.
 
+**Status of every paper here.** Each manuscript ends with a "Status and scope" section saying which statements are hand proofs, which are exact finite computations, and what overlaps prior work. The review so far is internal (AI research agents); no outside specialist has reviewed any of these papers, and historical priority is open except where a paper itself credits earlier work. The work was produced with AI research agents (OpenAI Codex and Anthropic Claude) directed by the author. Revised 6 December 2026: the rational Weyl leading forms paper now records its overlap with Joseph (1975); the stable doubling paper states and proves its criterion t^3 = u^3 in a dedicated section; the Cartesian grid paper has an addendum on the Weyl Euler-row grid (axis refinement and ratio two).
+
 - [Hiding mixed polynomial moments with coefficient degree N+2](papers/candidate-weighted-moment-delay/candidate-weighted-moment-delay.pdf) · [Text and supporting files](papers/candidate-weighted-moment-delay/)
 - [The first invisible interaction on a Cartesian grid](papers/candidate-cartesian-grid-kernel/candidate-cartesian-grid-kernel.pdf) · [Text and supporting files](papers/candidate-cartesian-grid-kernel/)
 - [Two quadratic positions](papers/14-two-quadratic-positions/14-two-quadratic-positions.pdf) · [Text and supporting files](papers/14-two-quadratic-positions/)
@@ -14,6 +16,6 @@ Daniil Kiselev · Working manuscripts for specialist review. Historical priority
 
 ## Reproduce the two lead results
 
-Use Python with python-flint, NumPy and SymPy. In the weighted moment paper’s checks directory, run `python weighted_moment_control.py 8 --prime 71` and `python weighted_moment_control.py 8 --prime 101`. Replay caps 3 through 7 with the same command and prime 101. The cap-nine argument is in the paper. The minimum N+2 is established inside the displayed family for N from 1 through 8. In the grid paper’s checks directory run `python check_grid_kernel.py`.
+Use Python with python-flint, NumPy and SymPy. In the weighted moment paper’s checks directory, run `python weighted_moment_control.py 8 --prime 71` and `python weighted_moment_control.py 8 --prime 101`. Replay caps 3 through 7 with the same command and prime 101. The cap-nine argument is in the paper. The minimum N+2 is established inside the displayed family for N from 1 through 8. In the grid paper’s checks directory run `python check_grid_kernel.py`. Other checks: `python check_axis_refinement.py 6 400` in the grid paper (the addendum; allow some minutes), `python check_t3_criterion.py` in the stable doubling paper, and `python check_leading_forms.py` in the rational Weyl leading forms paper. Each prints `PASS` on success.
 
 The [formal Weyl manuscripts](https://github.com/DaniilKi/formal-weyl-pairs), [rank-two embedding](https://github.com/DaniilKi/a2-weyl-self-embedding) and [Curveball research](https://github.com/DaniilKi/curveball-error-budget) have dedicated repositories.

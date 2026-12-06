@@ -1,0 +1,16 @@
+nodes (-1, 1), aligned (both pure): D=1
+nodes (-1, 1), swapped (both pure): D=1
+nodes (-1, 1), l mixed, m pure: D=1
+nodes (-1, 1), l pure, m mixed: D=1
+nodes (-1, 1), both mixed: D=1
+nodes (1, -2), aligned (both pure): D=5
+nodes (1, -2), swapped (both pure): D=5
+nodes (1, -2), l mixed, m pure: D=4
+nodes (1, -2), l pure, m mixed: D=4
+nodes (1, -2), both mixed: D=4
+nodes (-1, -2), aligned (both pure): D=5
+nodes (-1, -2), swapped (both pure): D=5
+nodes (-1, -2), l mixed, m pure: D=4
+nodes (-1, -2), l pure, m mixed: D=4
+nodes (-1, -2), both mixed: D=4
+PASS

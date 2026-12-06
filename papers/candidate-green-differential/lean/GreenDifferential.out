@@ -1,0 +1,64 @@
+leanrun: slot slot2, free 17 GB, compiling lean/GreenDifferential.lean
+lean/GreenDifferential.lean:41:0: warning: automatically included section variable(s) unused in theorem `GreenDifferential.D_two`:
+  [CharZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/GreenDifferential.lean:42:0: warning: automatically included section variable(s) unused in theorem `GreenDifferential.D_four`:
+  [CharZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/GreenDifferential.lean:67:79: warning: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, hs', add_zero, Derivation.leibniz, D_two, smul_eq_mul, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/GreenDifferential.lean:94:0: warning: automatically included section variable(s) unused in theorem `GreenDifferential.rho_eq`:
+  [CharZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/GreenDifferential.lean:132:0: warning: automatically included section variable(s) unused in theorem `GreenDifferential.connection_diagonalised`:
+  [CharZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/GreenDifferential.lean:137:28: warning: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Matrix.diagonal, pow_two]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/GreenDifferential.lean:137:63: warning: This simp argument is unused:
+  pow_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.diagonal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/GreenDifferential.lean:138:82: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/GreenDifferential.lean:138:82: warning: Unused tactic linter: `skip` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'GreenDifferential.disc_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.first_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.riccati' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.w_log_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.w_wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.rho_eq' depends on axioms: [propext, Quot.sound]
+'GreenDifferential.w_rho_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.w_rho_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.h_plus_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.h_minus_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenDifferential.connection_diagonalised' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

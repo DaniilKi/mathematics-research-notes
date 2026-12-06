@@ -1,0 +1,17 @@
+leanrun: slot slot1, free 11 GB, compiling lean/GridSmall.lean
+lean/GridSmall.lean:2:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+'GridSmall.g22_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.g22_dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit22_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit22_nonadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.g33_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.g33_dim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit33a_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit33b_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit33a_nonadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit33b_nonadditive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSmall.wit33_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

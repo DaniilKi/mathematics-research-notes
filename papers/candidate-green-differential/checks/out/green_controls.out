@@ -1,0 +1,23 @@
+ok   1a. H(sqrt a) = 0 for arbitrary a
+ok   1b. Delta = 4 z for G = sqrt a
+ok   2. [-xD, P_x] = P_x
+ok   3. a=x^2-1, branch y~+x: residue of dx/y at infinity = -1 (nonzero)
+ok   3. a=x^2-1, branch y~-x: residue of dx/y at infinity = 1 (nonzero)
+ok   4a. a=x^3-x: a'(e) != 0 at every finite branch point e in [-1, 0, 1]
+ok   4b. y^2 = x^3 - x under x=t^-2, y = t^-3 sqrt(1-t^4)
+ok   4c. a=x^3-x at infinity: dx/y = -2 dt/sqrt(1-t^4), order 0 (nonvanishing)
+ok   5a. Darboux: H(G) = 0
+ok   5b. Darboux: Delta = 4*k**2 is x-constant
+ok   5c. sqrt(Delta) = 2k
+ok   5d. w = (1 - 1/(k^2 x^2))/(2k)
+ok   5e. J' = w/a with a = 1
+ok   5f. Riccati r_+' + r_+^2 = V
+ok   5g. Riccati r_-' + r_-^2 = V
+ok   5h. h_+' = rho_+
+ok   5i. h_-' = rho_-
+ok   5j. B' = [A_0, B] + d_z A_0
+ok   5k. B is invariant under k -> -k (rational in x, z)
+   B = Matrix([[-1/(4*k**2), x/(2*k**2)], [(k**2*x**2 + 2)/(2*k**2*x), 1/(4*k**2)]])
+ok   6a. P S = S D^2
+ok   6b. [-(x D^-1)/2, D^2] = 1 (from [x, D^2] = -2 D)
+PASS

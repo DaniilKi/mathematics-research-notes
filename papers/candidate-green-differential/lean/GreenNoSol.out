@@ -1,0 +1,4 @@
+leanrun: slot slot2, free 15 GB, compiling lean/GreenNoSol.lean
+'GreenNoSol.no_rational_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GreenNoSol.cubic_no_rational_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

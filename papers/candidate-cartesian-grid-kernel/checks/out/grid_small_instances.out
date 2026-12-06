@@ -1,0 +1,7 @@
+grid 2 x 2 T = 4
+  d=3: kernel dim 4, interaction dim (rank of mixed projection) 0
+  d=4: kernel dim 7, interaction dim (rank of mixed projection) 1
+grid 3 x 3 T = 6
+  d=5: kernel dim 6, interaction dim (rank of mixed projection) 0
+  d=6: kernel dim 10, interaction dim (rank of mixed projection) 2
+PASS

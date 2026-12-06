@@ -1,0 +1,10 @@
+W=b - 1/2: first nonzero mu index 2, first nonzero mixed order 2
+W=b**3 + b + 1: first nonzero mu index 1, first nonzero mixed order 1
+W=2 - 3*b**2: first nonzero mu index 1, first nonzero mixed order 1
+W=(2 - b)**2*(b + 1): first nonzero mu index 1, first nonzero mixed order 1
+W=-b**3 + 2*b**2 - b + 1: first nonzero mu index 1, first nonzero mixed order 1
+W=2*b**3 + 3*b**2 + 2*b + 3: first nonzero mu index 1, first nonzero mixed order 1
+mu_1(W) = 0 ; mu_2(W) mod (20c^2+63) = 0  (mu_2 itself: 2*c**2/189 + 1/30 )
+mu_3(W) mod (20c^2+63) = 4*c/2475 (must be nonzero)
+PASS
+exit 0

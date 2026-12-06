@@ -1,0 +1,33 @@
+leanrun: slot slot2, free 12 GB, compiling lean/GridRoots.lean
+lean/GridRoots.lean:4:0: warning: 
+'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+lean/GridRoots.lean:59:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/GridRoots.lean:62:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/GridRoots.lean:77:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+lean/GridRoots.lean:77:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+lean/GridRoots.lean:112:18: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pderiv_X]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GridKernel.witness_totalDegree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.witness_totalDegree_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.witness_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.witness_eval_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.witness_mixed_eval_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.witness_not_additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

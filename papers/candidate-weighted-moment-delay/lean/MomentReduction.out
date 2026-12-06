@@ -1,0 +1,233 @@
+leanrun: slot slot1, free 12 GB, compiling lean/MomentReduction.lean
+lean/MomentReduction.lean:42:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.integ_monomial`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:56:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.coefm_C_mul_T`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:73:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.tauHom_apply`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:81:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.term_eq`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:178:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.lin_mem`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:206:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.one_mem`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:304:22: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W1, map_mul, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:304:31: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W1, map_add, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:304:40: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W1, map_add, map_mul, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:304:58: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W1, map_add, map_mul, map_sub, map_neg, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:327:67: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W2, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:345:67: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, W2, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:23: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_mul, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:32: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:41: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:50: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_sub, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:59: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_sub, map_neg, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:68: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:383:77: warning: This simp argument is unused:
+  map_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_sub, map_neg, map_pow, map_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:395:41: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:395:68: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc3, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:23: warning: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_mul, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:32: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_sub, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:41: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_neg, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:50: warning: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_pow, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:59: warning: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_neg, map_one, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:68: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:419:77: warning: This simp argument is unused:
+  map_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_neg, map_pow, map_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:431:68: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:443:68: warning: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [K, Wc4, map_add, map_mul, map_sub, map_neg, map_pow, map_ofNat]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/MomentReduction.lean:463:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.eq_Wc3`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/MomentReduction.lean:470:0: warning: automatically included section variable(s) unused in theorem `MomentReduction.eq_Wc4`:
+  [CharZero F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'MomentReduction.mu_W1_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.mu_W1_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.mu_W2_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.mu_W2_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.mu_W2_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.mu_W2_three_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.tau_EF_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.cap3_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.cap4_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.cap3_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.cap4_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.no_hiding_cap3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.no_hiding_cap4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.tau_E_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentReduction.hide_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

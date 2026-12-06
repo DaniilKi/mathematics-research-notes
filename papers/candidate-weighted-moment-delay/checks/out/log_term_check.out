@@ -1,0 +1,8 @@
+W=1: a=1, c=1: H(t)+(1/a+1/c)log|t| at t=-1e-4..-1e-9: -0.0032831712, -0.0004205046, -5.126189e-5, -6.0472365e-6, -6.9682721e-7, -7.8893063e-8 successive-difference ratio 0.1155 vs predicted rate 0.1 converges
+W=b: a=2, c=1: H(t)+(1/a+1/c)log|t| at t=-1e-4..-1e-9: -0.027019603, -0.0079011748, -0.0024116037, -0.00075167193, -0.00023638087, -7.4595916e-5 successive-difference ratio 0.314 vs predicted rate 0.3162 converges
+W=b(1-b): a=2, c=2: H(t)+(1/a+1/c)log|t| at t=-1e-4..-1e-9: -0.06689064, -0.020417903, -0.0063520148, -0.0019951865, -0.00062928371, -0.0001988021 successive-difference ratio 0.3152 vs predicted rate 0.3162 converges
+W=1+b^2: a=1, c=1: H(t)+(1/a+1/c)log|t| at t=-1e-4..-1e-9: 0.69018752, 0.69277057, 0.69310146, 0.6931418, 0.69314656, 0.69314711 successive-difference ratio 0.1152 vs predicted rate 0.1 converges
+W=b^2: a=3, c=1: H(t)+(1/a+1/c)log|t| at t=-1e-4..-1e-9: -0.084509943, -0.036496644, -0.016455184, -0.0075489827, -0.0034868789, -0.0016150539 successive-difference ratio 0.4608 vs predicted rate 0.4642 converges
+W=1: H(200) = -0.00500417083780259, -sum mu_j t^-j (39 terms) = -0.00500417083780259 ok
+W=1+b^2: H(200) = -0.00667393806341766, -sum mu_j t^-j (39 terms) = -0.00667393806341766 ok
+PASS

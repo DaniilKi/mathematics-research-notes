@@ -1,0 +1,9 @@
+leanrun: slot slot2, free 15 GB, compiling lean/GridPivot.lean
+lean/GridPivot.lean:1:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+'GridKernel.lagrange_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.rem_degree_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridKernel.pivot_antiminor_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

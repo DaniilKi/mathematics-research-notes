@@ -1,0 +1,8 @@
+cap 8 mod 71, graded degree 20: 101 border terms, quotient dimension 6
+cap 8 mod 71, graded degree 21: 31 border terms, quotient dimension 1
+cap 8 mod 71, graded degree 22: 6 border terms, quotient dimension 0
+[1, 6, 20, 49, 98, 169, 259, 359, 455, 531, 573, 573, 531, 455, 359, 259, 169, 98, 49, 20, 6, 1, 0]
+
+real	0m20.799s
+user	0m0.030s
+sys	0m0.015s

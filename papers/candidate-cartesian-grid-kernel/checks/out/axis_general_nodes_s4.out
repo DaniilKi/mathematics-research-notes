@@ -1,0 +1,62 @@
+(A) common positive nodes ['4/5', '3/2'], aligned (both pure): D=5, claim 5 ok
+(A) common positive nodes ['4/5', '3/2'], swapped (both pure): D=5, claim 5 ok
+(A) common positive nodes ['4/5', '3/2'], l mixed, m pure: D=4, claim 4 ok
+(A) common positive nodes ['4/5', '3/2'], l pure, m mixed: D=4, claim 4 ok
+(A) common positive nodes ['4/5', '3/2'], both mixed: D=4, claim 4 ok
+(A) common positive nodes ['4/5', '5/2'], aligned (both pure): D=5, claim 5 ok
+(A) common positive nodes ['4/5', '5/2'], swapped (both pure): D=5, claim 5 ok
+(A) common positive nodes ['4/5', '5/2'], l mixed, m pure: D=4, claim 4 ok
+(A) common positive nodes ['4/5', '5/2'], l pure, m mixed: D=4, claim 4 ok
+(A) common positive nodes ['4/5', '5/2'], both mixed: D=4, claim 4 ok
+(B) nodes ['1', '7/2'] x ['12', '13'], aligned (both pure): D=4 (2s=4, 2s+1=5)
+(B) nodes ['1', '7/2'] x ['12', '13'], swapped (both pure): D=4 (2s=4, 2s+1=5)
+(B) nodes ['1', '7/2'] x ['12', '13'], l mixed, m pure: D=4 (2s=4, 2s+1=5)
+(B) nodes ['1', '7/2'] x ['12', '13'], l pure, m mixed: D=4 (2s=4, 2s+1=5)
+(B) nodes ['1', '7/2'] x ['12', '13'], both mixed: D=4 (2s=4, 2s+1=5)
+(C) mixed-sign nodes ['-1', '1'], aligned (both pure): D=1 (2s=4, 2s+1=5)
+(C) mixed-sign nodes ['-1', '1'], swapped (both pure): D=1 (2s=4, 2s+1=5)
+(C) mixed-sign nodes ['-1', '1'], l mixed, m pure: D=1 (2s=4, 2s+1=5)
+(C) mixed-sign nodes ['-1', '1'], l pure, m mixed: D=1 (2s=4, 2s+1=5)
+(C) mixed-sign nodes ['-1', '1'], both mixed: D=1 (2s=4, 2s+1=5)
+(A) common positive nodes ['1', '7/5', '5/3'], aligned (both pure): D=7, claim 7 ok
+(A) common positive nodes ['1', '7/5', '5/3'], swapped (both pure): D=7, claim 7 ok
+(A) common positive nodes ['1', '7/5', '5/3'], l mixed, m pure: D=6, claim 6 ok
+(A) common positive nodes ['1', '7/5', '5/3'], l pure, m mixed: D=6, claim 6 ok
+(A) common positive nodes ['1', '7/5', '5/3'], both mixed: D=6, claim 6 ok
+(A) common positive nodes ['7/4', '7', '12'], aligned (both pure): D=7, claim 7 ok
+(A) common positive nodes ['7/4', '7', '12'], swapped (both pure): D=7, claim 7 ok
+(A) common positive nodes ['7/4', '7', '12'], l mixed, m pure: D=6, claim 6 ok
+(A) common positive nodes ['7/4', '7', '12'], l pure, m mixed: D=6, claim 6 ok
+(A) common positive nodes ['7/4', '7', '12'], both mixed: D=6, claim 6 ok
+(B) nodes ['1/2', '4/5', '10'] x ['7/5', '2', '6'], aligned (both pure): D=6 (2s=6, 2s+1=7)
+(B) nodes ['1/2', '4/5', '10'] x ['7/5', '2', '6'], swapped (both pure): D=6 (2s=6, 2s+1=7)
+(B) nodes ['1/2', '4/5', '10'] x ['7/5', '2', '6'], l mixed, m pure: D=6 (2s=6, 2s+1=7)
+(B) nodes ['1/2', '4/5', '10'] x ['7/5', '2', '6'], l pure, m mixed: D=6 (2s=6, 2s+1=7)
+(B) nodes ['1/2', '4/5', '10'] x ['7/5', '2', '6'], both mixed: D=6 (2s=6, 2s+1=7)
+(C) mixed-sign nodes ['-1', '1', '2'], aligned (both pure): D=7 (2s=6, 2s+1=7)
+(C) mixed-sign nodes ['-1', '1', '2'], swapped (both pure): D=7 (2s=6, 2s+1=7)
+(C) mixed-sign nodes ['-1', '1', '2'], l mixed, m pure: D=6 (2s=6, 2s+1=7)
+(C) mixed-sign nodes ['-1', '1', '2'], l pure, m mixed: D=6 (2s=6, 2s+1=7)
+(C) mixed-sign nodes ['-1', '1', '2'], both mixed: D=6 (2s=6, 2s+1=7)
+(A) common positive nodes ['4/5', '2', '7/3', '3'], aligned (both pure): D=9, claim 9 ok
+(A) common positive nodes ['4/5', '2', '7/3', '3'], swapped (both pure): D=9, claim 9 ok
+(A) common positive nodes ['4/5', '2', '7/3', '3'], l mixed, m pure: D=8, claim 8 ok
+(A) common positive nodes ['4/5', '2', '7/3', '3'], l pure, m mixed: D=8, claim 8 ok
+(A) common positive nodes ['4/5', '2', '7/3', '3'], both mixed: D=8, claim 8 ok
+(A) common positive nodes ['1', '7/4', '3', '11'], aligned (both pure): D=9, claim 9 ok
+(A) common positive nodes ['1', '7/4', '3', '11'], swapped (both pure): D=9, claim 9 ok
+(A) common positive nodes ['1', '7/4', '3', '11'], l mixed, m pure: D=8, claim 8 ok
+(A) common positive nodes ['1', '7/4', '3', '11'], l pure, m mixed: D=8, claim 8 ok
+(A) common positive nodes ['1', '7/4', '3', '11'], both mixed: D=8, claim 8 ok
+(B) nodes ['3', '4', '5', '13'] x ['1/4', '2', '7/3', '5/2'], aligned (both pure): D=8 (2s=8, 2s+1=9)
+(B) nodes ['3', '4', '5', '13'] x ['1/4', '2', '7/3', '5/2'], swapped (both pure): D=8 (2s=8, 2s+1=9)
+(B) nodes ['3', '4', '5', '13'] x ['1/4', '2', '7/3', '5/2'], l mixed, m pure: D=8 (2s=8, 2s+1=9)
+(B) nodes ['3', '4', '5', '13'] x ['1/4', '2', '7/3', '5/2'], l pure, m mixed: D=8 (2s=8, 2s+1=9)
+(B) nodes ['3', '4', '5', '13'] x ['1/4', '2', '7/3', '5/2'], both mixed: D=8 (2s=8, 2s+1=9)
+(C) mixed-sign nodes ['-1', '1', '2'], aligned (both pure): D=7 (2s=8, 2s+1=9)
+(C) mixed-sign nodes ['-1', '1', '2'], swapped (both pure): D=7 (2s=8, 2s+1=9)
+(C) mixed-sign nodes ['-1', '1', '2'], l mixed, m pure: D=6 (2s=8, 2s+1=9)
+(C) mixed-sign nodes ['-1', '1', '2'], l pure, m mixed: D=6 (2s=8, 2s+1=9)
+(C) mixed-sign nodes ['-1', '1', '2'], both mixed: D=6 (2s=8, 2s+1=9)
+PASS
+exit 0

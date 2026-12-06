@@ -1,0 +1,17 @@
+n=3, p=10009: mu_n x mu_n: dims at n+1, n+2 = 0, 1; affine images: 0, 1  ok
+   random nodes mod p: dims at 2n-1, 2n = 0, 2; generic claim 0, 2  ok
+   mu_n x random: dim at n+2 = 0 (expected 0: both axes must be polygons)
+n=4, p=10009: mu_n x mu_n: dims at n+1, n+2 = 0, 1; affine images: 0, 1  ok
+   random nodes mod p: dims at 2n-1, 2n = 0, 3; generic claim 0, 3  ok
+   mu_n x random: dim at n+2 = 0 (expected 0: both axes must be polygons)
+n=5, p=10061: mu_n x mu_n: dims at n+1, n+2 = 0, 1; affine images: 0, 1  ok
+   random nodes mod p: dims at 2n-1, 2n = 0, 4; generic claim 0, 4  ok
+   mu_n x random: dim at n+2 = 0 (expected 0: both axes must be polygons)
+n=6, p=10009: mu_n x mu_n: dims at n+1, n+2 = 0, 1; affine images: 0, 1  ok
+   random nodes mod p: dims at 2n-1, 2n = 0, 5; generic claim 0, 5  ok
+   mu_n x random: dim at n+2 = 0 (expected 0: both axes must be polygons)
+n=7, p=10039: mu_n x mu_n: dims at n+1, n+2 = 0, 1; affine images: 0, 1  ok
+   random nodes mod p: dims at 2n-1, 2n = 0, 6; generic claim 0, 6  ok
+   mu_n x random: dim at n+2 = 0 (expected 0: both axes must be polygons)
+PASS
+exit 0

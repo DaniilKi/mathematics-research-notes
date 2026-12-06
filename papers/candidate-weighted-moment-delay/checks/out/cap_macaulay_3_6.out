@@ -1,0 +1,4 @@
+degrees 2..2, Macaulay degree D = 2 Macaulay matrix: 1 x 1 rank mod 101 = 1, columns = 1 PASS 
+degrees 2..3, Macaulay degree D = 4 Macaulay matrix: 5 x 5 rank mod 101 = 5, columns = 5 PASS 
+degrees 2..4, Macaulay degree D = 7 Macaulay matrix: 46 x 36 rank mod 101 = 36, columns = 36 PASS 
+degrees 2..5, Macaulay degree D = 11 Macaulay matrix: 589 x 364 rank mod 101 = 364, columns = 364 PASS 

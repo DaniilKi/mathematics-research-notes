@@ -1,0 +1,13 @@
+mu_1 = 0
+mu_2 = 2*(63*w1**2 + 54*w1*w3 + 20*w2**2 + 15*w3**2)/945
+mu_3 = 64*w2*(117*w1*w3 - 52*w2**2 + 45*w3**2)/405405
+case A: mu_2 mod q = 0 ; mu_3 mod q = 0 ; mu_4 mod q = 38912*w3/31906875 + 152576/55111875 (constant multiple of w3 + const)
+  root -9/5 - 2*sqrt(6)*I/5 : mu_4 = 1737728/3031153125 - 77824*sqrt(6)*I/159534375
+  root -9/5 + 2*sqrt(6)*I/5 : mu_4 = 1737728/3031153125 + 77824*sqrt(6)*I/159534375
+  case B solution 1: |mu_2|=1.36E-166, |mu_3|=1.06E-168, |mu_4|=0.00144
+  case B solution 2: |mu_2|=1.36E-166, |mu_3|=1.06E-168, |mu_4|=0.00144
+  case B solution 3: |mu_2|=6.78E-167, |mu_3|=1.70E-167, |mu_4|=0.000423
+  case B solution 4: |mu_2|=6.78E-167, |mu_3|=1.70E-167, |mu_4|=0.000423
+w1 = 0: Groebner basis of (mu_2, mu_3): [w3**4, w2*w3**2, w2**2 + 3*w3**2/4] (zero-dimensional radical at origin => only W = 0)
+w1 = 0 solutions: [{w2: 0, w3: 0}]
+PASS

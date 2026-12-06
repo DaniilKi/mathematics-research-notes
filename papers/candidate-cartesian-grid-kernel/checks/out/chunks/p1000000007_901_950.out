@@ -1,0 +1,4 @@
+ratio two rank certificate, s in [901,950], prime p=1000000007
+  s=950: ok so far=True
+checksum sha256 over (s, rankA, rankB): d0bc9e05b7eaba80bb0f4a2b0cf2c68cafb254004b88395df91f5d22cf3adb5d
+PASS

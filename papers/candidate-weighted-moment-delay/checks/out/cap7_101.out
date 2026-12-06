@@ -1,0 +1,5 @@
+cap m=7, variables n=5, prime p=101
+degrees 2..6, Macaulay degree D = 16
+Macaulay matrix: 9626 x 4845
+rank mod 101 = 4845, columns = 4845
+PASS

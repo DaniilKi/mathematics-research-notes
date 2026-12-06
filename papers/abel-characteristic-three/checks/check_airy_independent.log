@@ -1,0 +1,19 @@
+PARAMETERS: p in {2,3,5,7,11}; r in 1..5; n in 1..8; pure Python arithmetic mod p
+cases with p not dividing r+n: 150 ; cases with p | r+n: 50
+examples with p | r+n and extra monomials (coefficients mod p):
+  p=2 r=1 n=1 : 1 a^0 W^1 + 1 a^2 W^0 + 1 a^0 W^0
+  p=2 r=1 n=3 : 1 a^0 W^1 + 1 a^6 W^0 + 1 a^2 W^0
+  p=2 r=1 n=5 : 1 a^0 W^1 + 1 a^10 W^0 + 1 a^4 W^0
+  p=2 r=1 n=7 : 1 a^0 W^1 + 1 a^14 W^0 + 1 a^6 W^0
+  p=2 r=3 n=1 : 1 a^0 W^3 + 1 a^0 W^1 + 1 a^2 W^0
+  p=2 r=3 n=3 : 1 a^0 W^3 + 1 a^2 W^1 + 1 a^6 W^0
+  p=2 r=3 n=5 : 1 a^0 W^3 + 1 a^4 W^1 + 1 a^10 W^0
+  p=2 r=3 n=7 : 1 a^0 W^3 + 1 a^6 W^1 + 1 a^14 W^0
+  p=2 r=5 n=1 : 1 a^0 W^5 + 1 a^0 W^2 + 1 a^2 W^0
+  p=2 r=5 n=3 : 1 a^0 W^5 + 1 a^2 W^2 + 1 a^6 W^0
+failures: []
+PASS
+
+real	0m0.244s
+user	0m0.015s
+sys	0m0.015s

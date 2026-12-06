@@ -1,0 +1,9 @@
+PARAMETERS: residual family R, (f,d,b) = (2,6,2), k in {1,2}; coordinates in GF(3^e), e = 1..3; evidence only
+GF(3): admissible G: 4; tuples (G, tau, K) with D monic and K^2 | M (control, mark dropped): 0; points of R: 0  (0.0 s)
+GF(9): admissible G: 400; tuples (G, tau, K) with D monic and K^2 | M (control, mark dropped): 560; points of R: 0  (11.8 s)
+GF(27): admissible G: 16276; tuples (G, tau, K) with D monic and K^2 | M (control, mark dropped): not computed; points of R: 0  (75.7 s)
+PASS
+
+real	1m27.741s
+user	0m0.030s
+sys	0m0.000s

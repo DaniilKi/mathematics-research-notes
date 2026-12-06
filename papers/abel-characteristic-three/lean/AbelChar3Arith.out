@@ -1,0 +1,39 @@
+compiling lean/AbelChar3Arith.lean
+AbelChar3Arith.lean:83:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+AbelChar3Arith.lean:89:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+AbelChar3Arith.lean:97:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+AbelChar3Arith.lean:102:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'AbelChar3.derivative_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelChar3.deriv_M' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelChar3.slack_identity' depends on axioms: [propext, Quot.sound]
+'AbelChar3.no_slack_beyond_boundary' depends on axioms: [propext, Quot.sound]
+'AbelChar3.boundary_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelChar3.thmB_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelChar3.thmB_step2_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AbelChar3.thmD_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
+exit 0

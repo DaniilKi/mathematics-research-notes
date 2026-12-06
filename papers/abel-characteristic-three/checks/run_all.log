@@ -1,0 +1,108 @@
+=== check_chain_identities.py ===
+ok   l + omega + 1 = 7f + 10 - 3d - sigma
+ok   dominance: 3b + (d - p) - (p + l - 1) = 4d - 7f - 10 + sigma
+ok   deg(E Y) - deg(z V) = 3 (k + u - b) - 2
+ok   third Laurent term minus first: 2 (k+u-b) - 1
+ok   third Laurent term minus second (omega = 2u-b-2): 2 (k+u-b) - 1
+ok   boundary: u = f - 2v + 2, omega = f - 3v + 2, p = 2f - 3v + 2
+ok   boundary: nu = 3 (k - f - v + 1)
+ok   boundary: l = 3v + 1 - sigma
+ok   boundary: deg R = (omega - l)/3 = (f - 6v + 1 + sigma)/3 with l = 3v+1-sigma
+ok   boundary: deg J1 = p + l - 1 = 2f + 2 - sigma; deg A1 = d + l - 1 = 2f + 2 + 3v - sigma
+ok   audit of strict inequalities on all profiles with f <= 60 (A0 != 0, top cancellation, dominance, J0 != 0): 0 violations
+exceptional profiles (f, d, b, u, omega, l, v) with J0 = 0 possible: [(1, 4, 0, 1, 0, 0, 1), (1, 4, 1, 3, 3, 0, 0), (2, 6, 1, 2, 1, 1, 1), (2, 6, 2, 4, 4, 1, 0), (4, 10, 3, 4, 3, 3, 1), (5, 12, 4, 5, 4, 4, 1)]
+ok   exceptional profiles are exactly f in {1,2,4,5} with (v, l) = (1, f-1), plus v = 0 for f in {1,2}
+PASS
+=== check_thmBC_numeric.py ===
+PARAMETERS: field GF(3); 4000 random instances of the ordinary normal form (seed 20261206); deg j in 1..5
+instances checked: 4000 ; failed identities: []
+PASS
+=== check_exceptional_general_root.py ===
+ok   (Sigma^4 H1)'(rho) = H1(rho)^4 (2 H1'(rho) + r rho)
+ok   2 H1'(rho) + r rho = 0 at r = (2 rho + beta)/rho
+ok   Sigma = (beta/rho) z^2 + rho z + delta at that r
+ok   C0 = delta^2, C1 = delta (rho + beta), C2 = delta beta / rho + beta rho + delta
+ok   eliminant: rho C0 C2 - C1 (C0 + rho C1) = - rho delta^2 (beta - rho)^2
+ok   beta = rho gives r = 0
+ok   mark: elimination of kappa, y gives rho c0 c2 = c1 (c0 + rho c1)
+ok   (2,6): k2 - y k1 = s1 + y^2 rho s0
+ok   (2,6): k1 at s1 = -y^2 rho s0 equals s0 (1 - rho y + rho^2 y^2) = s0 (rho y + 1)^2 in char 3
+ok   (2,6): y = -1/rho gives s1 = -s0/rho, i.e. S1 = -(s0/rho)(z - rho)
+PASS
+=== small_boundary.py f0d2 ===
+PARAMETERS: field GF(3) (unit ideal over GF(3) = no solution over its algebraic closure); profile f0d2
+f0d2 k=0 s=1                       equations   9 unknowns  7  basis size   1  unit ideal: True  (0.1 s)
+f0d2 k=0 s=2                       equations   9 unknowns  7  basis size   1  unit ideal: True  (0.1 s)
+f0d2 k=1 s=1                       equations  11 unknowns  8  basis size   1  unit ideal: True  (0.1 s)
+f0d2 k=1 s=2                       equations  11 unknowns  8  basis size   1  unit ideal: True  (0.1 s)
+PASS
+=== small_boundary.py f1d4 ===
+PARAMETERS: field GF(3) (unit ideal over GF(3) = no solution over its algebraic closure); profile f1d4
+f1d4 k=0 s=1                       equations  16 unknowns  9  basis size   1  unit ideal: True  (0.1 s)
+f1d4 k=0 s=2                       equations  16 unknowns  9  basis size   1  unit ideal: True  (0.1 s)
+f1d4 k=1 s=1                       equations  19 unknowns 10  basis size   1  unit ideal: True  (0.4 s)
+f1d4 k=1 s=2                       equations  19 unknowns 10  basis size   1  unit ideal: True  (0.4 s)
+f1d4 k=2 s=1                       equations  21 unknowns 11  basis size   1  unit ideal: True  (1.1 s)
+f1d4 k=2 s=2                       equations  21 unknowns 11  basis size   1  unit ideal: True  (1.1 s)
+f1d4 k=3 s=1                       equations  23 unknowns 12  basis size   1  unit ideal: True  (1.9 s)
+f1d4 k=3 s=2                       equations  23 unknowns 12  basis size   1  unit ideal: True  (1.9 s)
+PASS
+=== small_boundary_f1d4_alt.py ===
+PARAMETERS: field GF(3); (f,d,b) = (1,4,1), k = 0 (all k in 0..3 with --all), s in {1,2}; encoding through T (no V, E); full system
+f1d4-alt k=0 s=1  equations 20 unknowns 13  basis size   1  unit ideal: True  (4.8 s)
+f1d4-alt k=0 s=2  equations 20 unknowns 13  basis size   1  unit ideal: True  (4.9 s)
+PASS
+=== check_airy_independent.py ===
+cases with p not dividing r+n: 150 ; cases with p | r+n: 50
+examples with p | r+n and extra monomials (coefficients mod p):
+  p=2 r=1 n=1 : 1 a^0 W^1 + 1 a^2 W^0 + 1 a^0 W^0
+  p=2 r=1 n=3 : 1 a^0 W^1 + 1 a^6 W^0 + 1 a^2 W^0
+  p=2 r=1 n=5 : 1 a^0 W^1 + 1 a^10 W^0 + 1 a^4 W^0
+  p=2 r=1 n=7 : 1 a^0 W^1 + 1 a^14 W^0 + 1 a^6 W^0
+  p=2 r=3 n=1 : 1 a^0 W^3 + 1 a^0 W^1 + 1 a^2 W^0
+  p=2 r=3 n=3 : 1 a^0 W^3 + 1 a^2 W^1 + 1 a^6 W^0
+  p=2 r=3 n=5 : 1 a^0 W^3 + 1 a^4 W^1 + 1 a^10 W^0
+  p=2 r=3 n=7 : 1 a^0 W^3 + 1 a^6 W^1 + 1 a^14 W^0
+  p=2 r=5 n=1 : 1 a^0 W^5 + 1 a^0 W^2 + 1 a^2 W^0
+  p=2 r=5 n=3 : 1 a^0 W^5 + 1 a^2 W^2 + 1 a^6 W^0
+failures: []
+PASS
+=== check_boundary_identities.py ===
+ok   class-zero part of K^3 D (BE) is (K a t)^3
+ok   class-zero part of z B^3 (Q0^3+zQ1^3+z^2Q2^3) is (z B Q2)^3
+ok   deg G - 2m + r = 0  (deg G = l + b)
+ok   3(1+r) - (1 + 3m - (l+b)) = 2 + sg - 4v
+ok   3(2+2m+v) - top = 2k - 2f - 2v + sg + 4
+ok   u = f - 2v + 2 at d = 2f+2
+ok   Laurent bound 3k+4u >= 5b+d+3 is k >= f+v-1 at d = 2f+2
+ok   (m+v) - (l+r) = (f-2+sg)/3
+ok   integrality of m,r; k-range f+v-1 <= k <= 2+sg-4v is empty except (f,v,sg,k)=(4,0,1,3)
+ok   deg(pi(BK)) <= floor(7/3) = 2 < 3 = deg K, 3 < deg(zB) = 5
+ok   exceptional chart: C0 C2 - C1 (C0 + C1) = -c^2 (b-1)^2 when r = b + 2
+ok   exceptional chart: 2 H'(1) + r = 0 iff r = b + 2 (H = z^2 + b z + c)
+ok   exceptional chart: S = (b+3) z^2 + (b - r) z + c = b z^2 + z + c at r = b + 2
+PASS
+=== check_410_enumeration.py ===
+PARAMETERS: field F_3, B monic squarefree quartic with B(0)!=0 and deg j = 3; number of such B: 24
+tuples with K^3 D BE = s B K mod z B^2: 968 ; mod z B^3: 0 ; full congruence K^2 D E = s mod z B^2: 0
+PASS
+=== check_airy_pcurvature.py ===
+cases with p | r+n (not covered by the theorem), characteristic polynomial found:
+  p=3 r=1 n=2 : W - a**6 + 1
+  p=3 r=1 n=5 : W - a**15 + a**3
+  p=3 r=2 n=1 : W**2 - a**3 - 1
+  p=3 r=2 n=4 : W**2 - a**12 - a**6
+  p=3 r=3 n=3 : W**3 - a**9
+  p=3 r=3 n=6 : W**3 - a**18
+  p=3 r=4 n=2 : W**4 + W**2 - a**6
+  p=3 r=4 n=5 : W**4 + W**2*a**3 - a**15
+  p=5 r=1 n=4 : W - a**20 + 1
+  p=5 r=2 n=3 : W**2 - a**15 + 2*a**5 - 1
+  p=5 r=3 n=2 : W**3 - 2*W - a**10 + 1
+  p=5 r=4 n=1 : W**4 - a**5 - 1
+PASS
+ALL PASS
+
+real	0m31.598s
+user	0m0.212s
+sys	0m0.243s

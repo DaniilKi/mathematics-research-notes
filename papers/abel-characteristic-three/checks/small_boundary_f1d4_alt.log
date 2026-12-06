@@ -1,0 +1,8 @@
+PARAMETERS: field GF(3); (f,d,b) = (1,4,1), k = 0 (all k in 0..3 with --all), s in {1,2}; encoding through T (no V, E); full system
+f1d4-alt k=0 s=1  equations 20 unknowns 13  basis size   1  unit ideal: True  (4.2 s)
+f1d4-alt k=0 s=2  equations 20 unknowns 13  basis size   1  unit ideal: True  (4.4 s)
+PASS
+
+real	0m9.694s
+user	0m0.000s
+sys	0m0.015s

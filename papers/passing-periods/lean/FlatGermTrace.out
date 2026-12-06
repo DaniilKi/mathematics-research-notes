@@ -1,0 +1,28 @@
+leanrun: slot slot1, free 6 GB, compiling lean/FlatGermTrace.lean
+lean/FlatGermTrace.lean:38:20: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.J]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/FlatGermTrace.lean:157:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/FlatGermTrace.lean:168:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PassingPeriods.T_wt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.T_monmon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.T_flat_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.prop7_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.prop7_no_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

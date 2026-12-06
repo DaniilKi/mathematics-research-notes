@@ -1,0 +1,28 @@
+leanrun: slot slot2, free 6 GB, compiling lean/TwistedTrace.lean
+lean/TwistedTrace.lean:41:20: warning: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.J]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedTrace.lean:160:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/TwistedTrace.lean:171:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PassingPeriods.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.trace_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.trace_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.no_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PassingPeriods.no_partner_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

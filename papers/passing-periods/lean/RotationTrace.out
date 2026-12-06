@@ -1,0 +1,34 @@
+leanrun: slot slot2, free 6 GB, compiling lean/RotationTrace.lean
+lean/RotationTrace.lean:189:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/RotationTrace.lean:207:18: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [t, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/RotationTrace.lean:248:0: warning: automatically included section variable(s) unused in theorem `RotationTrace.twist_mul`:
+  h1
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h1 in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/RotationTrace.lean:257:0: warning: automatically included section variable(s) unused in theorem `RotationTrace.twist_add`:
+  h1
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit h1 in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'RotationTrace.trace_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationTrace.trace_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationTrace.trace_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationTrace.no_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationTrace.no_partner_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RotationTrace.no_partner_root_of_unity' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

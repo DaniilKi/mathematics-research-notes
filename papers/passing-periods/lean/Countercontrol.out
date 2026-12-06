@@ -1,0 +1,12 @@
+leanrun: slot slot1, free 6 GB, compiling lean/Countercontrol.lean
+lean/Countercontrol.lean:76:0: warning: automatically included section variable(s) unused in theorem `partner_times_twelve`:
+  [Algebra ℚ K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Algebra ℚ K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'commutator_E_P' depends on axioms: [propext, Quot.sound]
+'partner_times_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'division_ring_partner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'homogeneous_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

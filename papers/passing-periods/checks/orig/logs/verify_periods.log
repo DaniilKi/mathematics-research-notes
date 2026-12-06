@@ -1,6 +1,6 @@
 P*: order 15, polynomial coefficients, orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] max degree 50
 reflection invariance (u,D)->(-u,-D): PASS
-root tower computed to deficit 17 in 7.5s
+root tower computed to deficit 17 in 4.3s
 W^15 = P (all deficits 0..17): PASS
 k= 1 S_k: denominator u^2 L^3, numerator degree 6  ->  exact: R = rational, pole orders (0:1, +-1:2), poly deg 0; identity R'+k*ell*R=S_k checked
 k= 2 S_k: denominator u^1 L^4, numerator degree 14  ->  exact: R = rational, pole orders (0:0, +-1:3), poly deg 6; identity R'+k*ell*R=S_k checked
@@ -20,4 +20,4 @@ k=15 S_k: denominator u^0 L^0, numerator degree -1  ->  exact: R = rational, pol
 k=16 S_k: denominator u^15 L^25, numerator degree 88  ->  NOT exact (no rational primitive in the ansatz)
 k=17 S_k: denominator u^18 L^27, numerator degree 102  ->  NOT exact (no rational primitive in the ansatz)
 PASS: all periods k=1..14 exact (k=15 residue zero as expected)
-k=16 exact? False  k=17 exact? False
+exact periods among 1..17: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]

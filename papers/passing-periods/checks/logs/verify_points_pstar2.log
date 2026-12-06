@@ -1,0 +1,17 @@
+file orig/pstar2.json KMAX 22 points 135 prime 67108859 jet length 40
+main code S_k computed (19.4s); degrees: {1: 6, 2: 14, 3: 20, 4: 20, 5: 34, 6: 34, 7: 40, 8: 48, 9: 54, 10: 54, 11: 68, 12: 68, 13: 74, 14: 82, 15: -1, 16: 88, 17: 102, 18: 102, 19: 78, 20: 116, 21: 122, 22: 122}
+  points done 10 bad 0 time 41s
+  points done 20 bad 0 time 63s
+  points done 30 bad 0 time 82s
+  points done 40 bad 0 time 97s
+  points done 50 bad 0 time 113s
+  points done 60 bad 0 time 129s
+  points done 70 bad 0 time 143s
+  points done 80 bad 0 time 158s
+  points done 90 bad 0 time 180s
+  points done 100 bad 0 time 199s
+  points done 110 bad 0 time 214s
+  points done 120 bad 0 time 228s
+  points done 130 bad 0 time 246s
+max numerator degree 122 points used 135 mismatches 0
+PASS

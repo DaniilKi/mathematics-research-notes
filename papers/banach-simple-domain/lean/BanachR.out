@@ -1,0 +1,57 @@
+leanrun: slot slot1, free 12 GB, compiling lean/BanachR.lean
+lean/BanachR.lean:31:0: warning: automatically included section variable(s) unused in theorem `BanachSimpleR.adR_apply`:
+  [NormedAlgebra ℝ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/BanachR.lean:33:0: warning: automatically included section variable(s) unused in theorem `BanachSimpleR.adR_leib`:
+  [NormedAlgebra ℝ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/BanachR.lean:85:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+lean/BanachR.lean:72:0: warning: automatically included section variable(s) unused in theorem `BanachSimpleR.isUnit_of_factorial_boundR`:
+  [NormedAlgebra ℝ B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/BanachR.lean:72:50: warning: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/BanachR.lean:96:0: warning: automatically included section variable(s) unused in theorem `BanachSimpleR.comm_pow`:
+  [NormedAlgebra ℝ B]
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAlgebra ℝ B] [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/BanachR.lean:108:0: warning: automatically included section variable(s) unused in theorem `BanachSimpleR.aeval_commute`:
+  [CompleteSpace B]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace B] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/BanachR.lean:119:24: warning: This simp argument is unused:
+  derivative_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, mul_add, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BanachSimpleR.ks_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimpleR.isUnit_of_factorial_boundR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimpleR.banach_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimpleR.banach_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

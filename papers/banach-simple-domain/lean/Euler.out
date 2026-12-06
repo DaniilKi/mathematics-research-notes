@@ -1,0 +1,10 @@
+leanrun: slot slot1, free 11 GB, compiling lean/Euler.lean
+lean/Euler.lean:53:53: warning: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+'BanachSimple.euler_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.no_banach_image_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

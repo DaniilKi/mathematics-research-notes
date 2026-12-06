@@ -1,0 +1,6 @@
+leanrun: slot slot1, free 13 GB, compiling lean/Small.lean
+'BanachSimple.rep2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rep2_T_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rep2_T_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.character' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

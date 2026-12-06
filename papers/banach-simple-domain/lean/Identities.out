@@ -1,0 +1,29 @@
+leanrun: slot slot1, free 14 GB, compiling lean/Identities.lean
+lean/Identities.lean:81:4: warning: This simp argument is unused:
+  Polynomial.derivative_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, C, u_pow_apply, Polynomial.derivative_mul, nsmul_eq_mul, sub_mul, mul_sub, add_mul, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'BanachSimple.rel_AB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.comm_C_upow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.dl_dl_dl_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.key'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.comm_C_upow'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.upow_C_u2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.sq2B'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.dl_dl_T'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rel_AC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rel_BC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rel_BB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.rel_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.Xo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.G_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.sq2B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.comm_C_u1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.T_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.dl_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanachSimple.dl_dl_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

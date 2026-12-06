@@ -24,7 +24,7 @@ run indep_pe     300 python -X utf8 indep_pe.py
 run indep_local  300 python -X utf8 indep_local.py
 if [ -z "$mode" ]; then run indep_windows 800 python -X utf8 indep_windows.py
 else run indep_windows_quick 400 python -X utf8 indep_windows.py quick; fi
-orig="$here/../../../orders-4-6/checks"
+orig="$here"
 if [ -f "$orig/check_orders46.py" ]; then
   echo "== rerun_original (the paper's script)"
   ( cd "$orig" && timeout 600 python -X utf8 check_orders46.py ) > "$here/rerun_original.log" 2>&1 || fail=1

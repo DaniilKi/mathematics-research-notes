@@ -1,0 +1,17 @@
+leanrun: slot slot1, free 17 GB, compiling lean/Example.lean
+lean/Example.lean:26:0: warning: automatically included section variable(s) unused in theorem `WeylLeading.exists_X_pow_mul`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/Example.lean:121:0: warning: automatically included section variable(s) unused in theorem `WeylLeading.antiderivative_x4`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'WeylLeading.no_rational_antiderivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.no_antiderivative_x4_plus_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.antiderivative_x4' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

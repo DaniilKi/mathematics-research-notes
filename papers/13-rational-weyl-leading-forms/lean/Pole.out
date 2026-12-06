@@ -1,0 +1,12 @@
+leanrun: slot slot1, free 15 GB, compiling lean/Pole.lean
+lean/Pole.lean:70:14: warning: This simp argument is unused:
+  eval_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, eval_sub, eval_mul, eval_add, eval_C, eval_X, eval_pow, sub_self, zero_mul, mul_zero,
+    zero_pow (Nat.succ_ne_zero k), eval_natCast, eval_ofNat, eval_zero, add_zero, sub_zero] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'WeylLeading.no_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.denominator_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

@@ -1,0 +1,6 @@
+leanrun: slot slot2, free 16 GB, compiling lean/Euler.lean
+'WeylLeading.euler_commutator' depends on axioms: [propext, Quot.sound]
+'WeylLeading.mate_of_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.realization_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.derivative_mul_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

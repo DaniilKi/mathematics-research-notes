@@ -9,7 +9,7 @@ Daniil Kiselev · Working manuscripts for specialist review. Historical priority
 - [Quadratic positions in a polynomial symplectic map](papers/14-two-quadratic-positions/14-two-quadratic-positions.pdf) · [Text and supporting files](papers/14-two-quadratic-positions/)
 - [Stable doubling inclusions](papers/15-stable-doubling-inclusions/15-stable-doubling-inclusions.pdf) · [Text and supporting files](papers/15-stable-doubling-inclusions/)
 - [A Green differential criterion for rational partners of second-order operators](papers/candidate-green-differential/candidate-green-differential.pdf) · [Text and supporting files](papers/candidate-green-differential/)
-- [Rational Weyl leading forms](papers/13-rational-weyl-leading-forms/13-rational-weyl-leading-forms.pdf) · [Text and supporting files](papers/13-rational-weyl-leading-forms/)
+- [Leading forms of polynomial Weyl operators with rational partners](papers/13-rational-weyl-leading-forms/13-rational-weyl-leading-forms.pdf) · [Text and supporting files](papers/13-rational-weyl-leading-forms/)
 - [Finite projections of commutators in the first Weyl algebra](papers/10-finite-projections/10-finite-projections.pdf) · [Text and supporting files](papers/10-finite-projections/)
 - [Sharp order and width bounds for reflected commutator approximations](papers/11-reflected-order-width/11-reflected-order-width.pdf) · [Text and supporting files](papers/11-reflected-order-width/)
 - [Sharp order jumps in prime-power lifts of a Weyl pair](papers/12-prime-power-order/12-prime-power-order.pdf) · [Text and supporting files](papers/12-prime-power-order/)

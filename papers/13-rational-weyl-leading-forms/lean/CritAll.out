@@ -1,0 +1,40 @@
+leanrun: slot slot1, free 16 GB, compiling lean/CritAll.lean
+lean/CritAll.lean:21:28: warning: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/CritAll.lean:68:83: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [eval_sub, eval_mul, eval_C, eval_add, eval_X, hw, sub_self, zero_mul, eval_ofNat, eval_zero,
+    add_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/CritAll.lean:149:0: warning: automatically included section variable(s) unused in theorem `WeylLeading.sum_counts_eq`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/CritAll.lean:238:0: warning: automatically included section variable(s) unused in theorem `WeylLeading.crit_one_root`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/CritAll.lean:297:0: warning: automatically included section variable(s) unused in theorem `WeylLeading.crit_scale`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'WeylLeading.local_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.natDegree_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.solvable_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.crit_one_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.crit_two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeylLeading.crit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

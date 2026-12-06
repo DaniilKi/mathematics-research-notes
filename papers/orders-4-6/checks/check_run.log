@@ -1,0 +1,53 @@
+Part G: global algebra
+  ok   [v,u] = 1
+  ok   B = t K^2 in normal order
+  ok   C = t^2 K^2 + 2 t K + t in normal order
+  ok   [A,B] = A^2
+  ok   sigma(A) = A, sigma(B) = B - 1
+  ok   sigma(C) = u^2 v^2 + (2u+1) v
+  ok   sigma preserves [v,u] = 1
+  ok   [Phi v, Phi u] = 1 (Lemma 1)
+  ok   Phi multiplicative on 25 random pairs of A_loc
+  ok   Lemma 3: ord Phi(T) = l(T), leading coefficient = face (25 random elements of A_loc)
+  ok   Lemma 2: Phi o sigma = tau o Phi (25 random elements of A_loc)
+  ok   R subset R_sigma: sigma T in A for 40 random elements of <A,B,C>
+  ok   Lemma 4(b): l(sigma T) = l(T) and face(sigma T)(b) = face(T)(b+1)
+  ok   (1.2): (b (b-1))^ceil(l/2) divides the face when l >= 1
+  ok   Lemma 5 (*): [Q,P] has weights >= -l-m+1 and the part of that weight is m F'G - l F G' (40 random pairs in R)
+Part PE: primitive equation  g h R' - h' R = g h
+  ok   g = 2: h = x^a (x-1)^b (a, b <= 7) has a polynomial R iff a, b both odd and max(a,b) >= 3 (a,b = 1,1 has none); deg R = (a+b)/2, residue sum 0
+  ok   g = 2: h = x (x-1)^3 with R = 2x - 2x^2
+  ok   g = 2: h = x (x-1) (x-1/2)^4 with R = 2x(x-1)(2x-1)  (multiplicities 1,1,4)
+  ok   g = 1, 2: for every polynomial solution found, s != g at every zero, sum of (g - s) = 0 and a root of multiplicity >= g+1 exists
+Part S: symbol engine
+  ok   [xi,t] = 1
+  ok   associativity of the star product (random symbols, negative xi-powers)
+  ok   Lemma 8.1(c): the part of [G,F] of weight w(F)+w(G)-(s-1) is {G_L, F_L} (30 random cases, s = 11/10, 3/2, 3)
+Part N2: n = 2, no tie slope (all monomials i >= j): grade i - j = 0 part of the bracket vanishes
+  ok   grade-0 part of [Q,P] and of {Q,P} is zero for 40 random P, Q supported on i >= j
+Part W: windows at a root of multiplicity n = 2, 3, 4, leading shape (h^2, h^3), orders (4,6); star and Poisson
+  ok   control (n,m)=(2,2), n1=0, Poisson: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 26+28 unknowns, 25 equations, violated 0
+  ok   control (n,m)=(2,2), n1=0, star: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 26+28 unknowns, 25 equations, violated 0
+  ok   control (n,m)=(3,2), n1=1, Poisson: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 5+4 unknowns, 6 equations, violated 0
+  ok   control (n,m)=(3,2), n1=1, star: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 5+4 unknowns, 6 equations, violated 0
+  ok   control (n,m)=(3,3), n1=0, Poisson: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 23+23 unknowns, 19 equations, violated 0
+  ok   control (n,m)=(3,3), n1=0, star: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 23+23 unknowns, 19 equations, violated 0
+  ok   control (n,m)=(4,3), n1=1, Poisson: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 7+9 unknowns, 8 equations, violated 0
+  ok   control (n,m)=(4,3), n1=1, star: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 7+9 unknowns, 8 equations, violated 0
+  ok   control (n,m)=(4,4), n1=0, Poisson: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 21+21 unknowns, 17 equations, violated 0
+  ok   control (n,m)=(4,4), n1=0, star: planted commuting (N^2,N^3), hypotheses hold, bracket 0; window 21+21 unknowns, 17 equations, violated 0
+  ok   n = 3, stratum (n,m) = (3,2), n1 = 1, Poisson bracket, slope s0 = 11/10: unit ideal over Q (9 unknowns, 6 equations + c*zz = 1, e0*a*yy = 1; 0 s)
+  ok   n = 3, stratum (n,m) = (3,2), n1 = 1, star bracket, slope s0 = 11/10: unit ideal over Q (9 unknowns, 6 equations + c*zz = 1, e0*a*yy = 1; 0 s)
+  ok   n = 4, stratum (n,m) = (4,3), n1 = 1, Poisson bracket, slope s0 = 11/10: unit ideal over Q (16 unknowns, 8 equations + c*zz = 1, e0*a*yy = 1; 35 s)
+  ok   n = 4, stratum (n,m) = (4,3), n1 = 1, star bracket, slope s0 = 11/10: unit ideal over Q (16 unknowns, 8 equations + c*zz = 1, e0*a*yy = 1; 37 s)
+Part E: the mate equation (E)  kappa phi' M - delta phi M' = c''  (M polynomial), phi = z (e0 z + a), kappa = n1 - 1, delta = 2m - n
+  ok   (E) at (n,m) = (2,2), kappa = -1, delta = 2: every polynomial solution (deg M <= 12) has c'' = 0
+  ok   (E) at (n,m) = (3,2), kappa = 0, delta = 1: every polynomial solution (deg M <= 12) has c'' = 0
+  ok   (E) at (n,m) = (3,3), kappa = -1, delta = 3: every polynomial solution (deg M <= 12) has c'' = 0
+  ok   (E) at (n,m) = (4,3), kappa = 0, delta = 2: every polynomial solution (deg M <= 12) has c'' = 0
+  ok   (E) at (n,m) = (4,4), kappa = -1, delta = 4: every polynomial solution (deg M <= 12) has c'' = 0
+  ok   control: (E) at (n,m) = (6,4) (kappa = 1, delta = 2) has a solution with c'' != 0
+  ok   (5.2): {t^-D g(z), t^-D' g~(z)} = t^(m-1-D-D') (D g g~' - D' g' g~)
+  ok   d_xi and d_t commute on t^-d g(z)
+  ok   (M): (m-1) phi' N - delta phi N' = phi^p (D* g phi' - delta g' phi), N = g phi^p, D* = m-1-p delta (p = 1..6)
+PASS check_orders46

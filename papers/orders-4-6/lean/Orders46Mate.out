@@ -1,0 +1,18 @@
+compiling lean/Orders46Mate.lean
+lean/Orders46Mate.lean:75:82: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [derivative_mul, derivative_add, derivative_X, derivative_C, mul_one, add_zero, one_mul, zero_mul,
+    zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Orders46.mate_identity' depends on axioms: [propext, Quot.sound]
+'Orders46.mate_reduce' depends on axioms: [propext, Quot.sound]
+'Orders46.mateE_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orders46.mateE_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orders46.pe_example_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orders46.pe_example_114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orders46.pe_example_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
+exit 0

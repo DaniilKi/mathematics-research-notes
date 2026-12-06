@@ -1,0 +1,130 @@
+compiling lean/Orders46Weyl.lean
+lean/Orders46Weyl.lean:44:49: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, h, h', mul_add, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:44:67: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, h, h', mul_add, add_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:96:36: warning: This simp argument is unused:
+  hw1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, h, hw2, a1, mul_add, add_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:96:77: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, h, hw1, hw2, a1, mul_add, add_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:103:51: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, hw1, a1, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:113:33: warning: This simp argument is unused:
+  hw1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, hw2, a1, a2, a3, a4, mul_add, add_mul, mul_sub, sub_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:113:38: warning: This simp argument is unused:
+  hw2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, hw1, a1, a2, a3, a4, mul_add, add_mul, mul_sub, sub_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:113:47: warning: This simp argument is unused:
+  a2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, hw1, hw2, a1, a3, a4, mul_add, add_mul, mul_sub, sub_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:114:4: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, mul_assoc, hw1, hw2, a1, a2, a3, a4, mul_add, add_mul, mul_sub, sub_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:130:45: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, e3, pow_two, mul_assoc, h1, a1, a2, a3, a4, a5, hf, mul_add, add_mul, mul_sub, sub_mul,
+    mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:131:4: warning: This simp argument is unused:
+  sub_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, e3, pow_two, mul_assoc, h1, h2, a1, a2, a3, a4, a5, hf, mul_add, add_mul, mul_sub, mul_one,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:131:13: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, e3, pow_two, mul_assoc, h1, h2, a1, a2, a3, a4, a5, hf, mul_add, add_mul, mul_sub, sub_mul,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:131:22: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [e2, e3, pow_two, mul_assoc, h1, h2, a1, a2, a3, a4, a5, hf, mul_add, add_mul, mul_sub, sub_mul,
+    mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:153:42: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, two_mul, mul_assoc, h', mul_add, add_mul, mul_one, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:153:68: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, two_mul, mul_assoc, hx, h', mul_add, add_mul, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Orders46Weyl.lean:153:77: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pow_two, two_mul, mul_assoc, hx, h', mul_add, add_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Orders46.vu2' depends on axioms: [propext]
+'Orders46.v2u2' depends on axioms: [propext]
+'Orders46.B_normal' depends on axioms: [propext]
+'Orders46.C_normal' depends on axioms: [propext]
+'Orders46.sigma_rel' depends on axioms: [propext]
+'Orders46.sigma_B' depends on axioms: [propext]
+'Orders46.sigma_C' depends on axioms: [propext]
+'Orders46.K_y_comm' depends on axioms: [propext]
+'Orders46.phi_rel' depends on axioms: [propext]
+'Orders46.euler_D' depends on axioms: [propext]
+'Orders46.simple_root_pair' depends on axioms: [propext]
+leanrun: exit 0
+exit 0

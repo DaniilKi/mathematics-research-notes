@@ -1,0 +1,173 @@
+ok   S1 injective iff no nonzero root of H, H=2*U**4 + 3*U**3 - U**2 + 2*U - 1
+ok   S1 injective iff no nonzero root of H, H=-2*U**4 + 3*U**3 + 3*U - 3
+ok   S1 injective iff no nonzero root of H, H=-2
+ok   S1 injective iff no nonzero root of H, H=-1
+ok   S1 injective iff no nonzero root of H, H=U**3 - 2*U + 3
+ok   S1 injective iff no nonzero root of H, H=1
+ok   S1 injective iff no nonzero root of H, H=2*U - 3
+ok   S1 injective iff no nonzero root of H, H=-U
+ok   S1 injective iff no nonzero root of H, H=3*U + 3
+ok   S1 injective iff no nonzero root of H, H=-3*U**3 + 3*U**2 + 3*U - 2
+ok   S1 injective iff no nonzero root of H, H=U + 1
+ok   S1 injective iff no nonzero root of H, H=3*U**3 - 3*U**2 - 2*U - 2
+ok   S1 injective iff no nonzero root of H, H=-2
+ok   S1 injective iff no nonzero root of H, H=3*U - 2
+ok   S1 injective iff no nonzero root of H, H=-U - 1
+ok   S1 injective iff no nonzero root of H, H=2*U + 1
+ok   S1 injective iff no nonzero root of H, H=2*U - 2
+ok   S1 injective iff no nonzero root of H, H=-U
+ok   S1 injective iff no nonzero root of H, H=-1
+ok   S1 injective iff no nonzero root of H, H=-3*U**3 - U**2 - 2*U - 2
+ok   S1 injective iff no nonzero root of H, H=U**2 + 3*U - 1
+ok   S1 injective iff no nonzero root of H, H=-U**4 + 2*U**3 + 2*U**2 + U - 3
+ok   S1 injective iff no nonzero root of H, H=-1
+ok   S1 injective iff no nonzero root of H, H=3 - U
+ok   S1 injective iff no nonzero root of H, H=-2
+ok   S1 injective iff no nonzero root of H, H=-U - 3
+ok   S1 injective iff no nonzero root of H, H=2
+ok   S1 injective iff no nonzero root of H, H=3 - 3*U**2
+ok   S1 injective iff no nonzero root of H, H=U**4 - U**2 + 3
+ok   S2 only (g,r)=(0,3) survives two singleton lines among r>=3 | [(0, 3)]
+ok   S3 orbit points of (1,3,2) with 4b^3=27ac^2 reduce to (1,3,2) with s=2b/(3c)
+ok   S3 consistency s^2=3a/b with s=2b/(3c) iff 4b^3=27ac^2
+ok   S4 implicit equation
+ok   S4 discriminant = -27 u^2 (A^3 - u B^3)^2
+ok   S4 implicit equation
+ok   S4 discriminant = -27 u^2 (A^3 - u B^3)^2
+ok   S5 v=t**5 noncyclic=True
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 noncyclic=True
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 + t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 - 2*t**2 noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 + t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 + 3*t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 + 3*t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=t**5 - t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+ok   S5 v=2*t**5 - t**4 - 2*t**2 + t noncyclic=False
+ok   S5 exponent sum of local braids = deg discriminant | (10, 10)
+S5 time 40s
+S5 info: alpha=0,b=0,a!=0 (two singleton lines) noncyclic flags: [(1, 1, False), (1, 2, False), (-2, 1, False), (-2, 2, False)]
+S6 skip (0, 2, 1/2) no base point
+S6 skip (0, -2, 1/2) no base point
+S6 skip (0, 3, 1/2) no base point
+S6 local exponent sums (1, 1, 2, 2, 2) non-cyclic image in S_<=5: False count 41 e.g. [(1, 0, 0), (1, 0, 1)]
+S6 local exponent sums (1, 1, 6) non-cyclic image in S_<=5: False count 7 e.g. [(1, 1, 0), (1, 1, 1)]
+S6 local exponent sums (1, 1, 6) non-cyclic image in S_<=5: True count 2 e.g. [(1, 2, 0), (1, 2, 0)]
+S6 local exponent sums (2, 2, 2, 2) non-cyclic image in S_<=5: False count 31 e.g. [(0, 1, 1), (0, 1, -1)]
+S6 local exponent sums (2, 2, 4) non-cyclic image in S_<=5: False count 8 e.g. [(0, 1, 0), (0, -1, 0)]
+S6 local exponent sums (2, 3, 3) non-cyclic image in S_<=5: True count 1 e.g. [(1, 2/3, 0)]
+S6 local exponent sums (2, 6) non-cyclic image in S_<=5: False count 6 e.g. [(0, 0, 1), (0, 0, -1)]
+S6 local exponent sums (8,) non-cyclic image in S_<=5: True count 1 e.g. [(0, 0, 0)]
+S6 non-cyclic signatures: [(1, 1, 6), (2, 3, 3), (8,)]
+S6 time 69s
+ok   S7 squarefree J, v=t**10 + t**8 (r,q)=(8,10): cyclic
+ok   S7 squarefree J, v=t**11 + t**10 - t**8 - 2*t**7 (r,q)=(7,11): cyclic
+ok   S7 squarefree J, v=3*t**11 + 2*t**10 + t**8 - 2*t**7 - t**5 - 3*t (r,q)=(1,11): cyclic
+ok   S7 squarefree J, v=2*t**5 + 2*t**4 + 2*t**2 + t (r,q)=(1,5): cyclic
+ok   S7 squarefree J, v=-3*t**7 - 2*t**5 - 2*t**4 + 2*t**2 (r,q)=(2,7): cyclic
+ok   S7 squarefree J, v=-t**7 - 2*t**4 + 2*t**2 (r,q)=(2,7): cyclic
+ok   S7 squarefree J, v=2*t**10 - 2*t**8 (r,q)=(8,10): cyclic
+ok   S7 squarefree J, v=-3*t**7 + t**5 (r,q)=(5,7): cyclic
+ok   S7 squarefree J, v=2*t**5 + 3*t (r,q)=(1,5): cyclic
+ok   S7 squarefree J, v=-t**5 + t**4 - t**2 - t (r,q)=(1,5): cyclic
+S7 tested 10 curves, time 8s
+ok   S7 at least 5 curves tested
+ok   S8 d=3 multiplicities (2, 3): #hom to S_4, delta^mi vs delta^1 | (24, 24)
+ok   S8 d=3 multiplicities (2, 4): #hom to S_4, delta^mi vs delta^2 | (96, 96)
+ok   S8 d=4 multiplicities (2, 3): #hom to S_3, delta^mi vs delta^1 | (6, 6)
+ok   S8 d=3 multiplicities (4, 6): #hom to S_4, delta^mi vs delta^2 | (96, 96)
+ok   S8 d=3 multiplicities (1, 2): #hom to S_4, delta^mi vs delta^1 | (24, 24)
+ok   S9 J = (u-1)(u+1)^3 exactly
+ok   S9 not squarefree and 2S <= n (S=1, n=q-r=4)
+ok   S9 no common nonzero root of A,B0
+ok   S9 (3,8) survivor: complement group has non-cyclic image in S_3 (right convention), exps [2, 6, 8]
+ok   S9 (3,8) survivor: complement group has non-cyclic image in S_3 (left convention), exps [2, 6, 8]
+ok   S10 bicuspidal quartic: #(transposition triples in S_4 satisfying relations) equals B_4 count | (54, 54)
+
+PASS all checks
+exit=0

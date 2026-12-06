@@ -1,0 +1,62 @@
+parameters: sympy 1.14.0 | exact arithmetic | Part B covers: d=2 n<=6, d=3 n<=5, d=4 n<=4
+ok   A1 the curve (t^3, tA+t^2B) satisfies v^3 - 3uABv - uA^3 - u^2B^3 = 0 (symbolic A, B of degree 2)
+ok   A1 disc_v = -27 u^2 (A^3 - u B^3)^2
+ok   A1 the cubic has no v^2 term
+ok   A2 cubic(lambda w) = lambda^3 (w^3 - 3w) - (uA^3 + u^2B^3) modulo lambda^2 = uAB
+ok   A2 1/c = u^2 B^3/lambda^3 (uses lambda^6 = u^3 A^3 B^3)
+ok   A2 c^2 = A^3/(u B^3)
+ok   A3 w = z + 1/z gives w^3 - 3w = z^3 + z^-3
+ok   A3 disc_w(w^3 - 3w - s) = 27 (4 - s^2): three distinct real roots for -2 < s < 2
+ok   A3 s = 2: roots 2, -1, -1 (the two SMALLER roots collide)
+ok   A3 s = -2: roots -2, 1, 1 (the two LARGER roots collide)
+ok   A4 J = (A^3 - uB^3)/u = b^3 u^2 - (a + c u)^3 for A = bu, B = a + cu
+ok   A4 disc_u(J) = const * a^3 b^6 c^? (4b^3 - 27 a c^2): multiple root iff 4b^3 = 27ac^2 (abc != 0) | -a**3*b**6*(27*a*c**2 - 4*b**3)
+ok   A4 the only factors of disc_u(J) are a, b and 4b^3 - 27ac^2 | [(a, 3), (b, 6), (27*a*c**2 - 4*b**3, 1)]
+ok   A4 on 4b^3 = 27ac^2: J(2a/c) = J'(2a/c) = 0 and J''(2a/c) = -(9/2) a c^2 != 0
+ok   A4 normal form: (b s^2/a)^3 = 4 b^3/(a c^2) = 27 on the tangent locus when s^3 = 2a/c
+ok   A5 tangent curve: J = 27u^2 - (1+2u)^3 = -(u-1)^2 (8u+1)
+ok   A5 at u = -1/8 the fibre is (v - 3/8)(v + 3/16)^2: a real pair collides, the third point is apart
+ok   A5 t = -1/2 is the real cube root at u = -1/8 and v(-1/2) = 3/8
+ok   A5 1 + 3t^2 + 2t^3 has no real root on [-1/2, 0] and is positive there, so v(t0) > 0 | roots in [-1/2,0]: 0
+ok   A5 disc_v = -27 u^4 J^2 <= 0 for real u, zero only at u in {0, 1, -1/8}
+ok   A5 1 - 3 rho^2 - 2 rho^3 > 0 on [0, 1/2) (equals 0 at rho = 1/2): the three points stay distinct on |u| < 1/8
+ok   A5 |1 - omega| = |1 - omega^2| = sqrt 3 and omega^4 = omega, omega^5 = omega^2
+ok   A6 (t^3, t^7 + t^5): J = u^2 - 1 squarefree, n = 2, S = 2, 2S > n
+ok   A6 binomials t^(3k+l) + t^(3k-l), k <= 5: J squarefree (S = n = 2l)
+ok   A6 degree four, v = a t^2 + b t^4: J = b^3 u^2 - a^3 squarefree (sample a=5, b=7)
+ok   A6 degree five, r = 4: n = S = 1
+ok   A6 tangent curve: n = 3, S = 1 (arc count does not apply)
+ok   A6 open (3,8) curve: A = -u + 2u^2, B = 2u - u^2, J = (u-1)(u+1)^3, n = 4, S = 1, no common nonzero root | (4, 1, [])
+ok   A6 open (3,8) curve: fibre over u = -1 is (v+6)(v-3)^2, over u = 1 is (v-2)(v+1)^2
+ok   B0 abelianisation of <x | x = delta^g x> has rank gcd(d, g) (d = 2,3,4; g = 1..6)
+ok   B0 delta^3 on 2 strands, delta^2 on 3 strands and <a,b | aba = bab> have equal hom counts to S_3, S_4 | [(12, 12, 12), (96, 96, 96)]
+ok   B0 g = 1 (the unknot): all generators are equal in every finite quotient tested
+ok   B0 delta^2 on 3 strands: x1 -> x1 x2 x3 x2^-1 x1^-1, x2 -> x1 x2 x1 x2^-1 x1^-1, x3 -> x1 x2 x1^-1 | {1: (1, 2, 3, -2, -1), 2: (1, 2, 1, -2, -1), 3: (1, 2, -1)}
+     closed braid delta^1 on 2 strands:      5 transitive actions on 2..6 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^2 on 2 strands:    202 transitive actions on 2..6 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^3 on 2 strands:     54 transitive actions on 2..6 points (x_1 up to conjugacy),    14 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^4 on 2 strands:    681 transitive actions on 2..6 points (x_1 up to conjugacy),    50 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^5 on 2 strands:    109 transitive actions on 2..6 points (x_1 up to conjugacy),    47 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^6 on 2 strands:    948 transitive actions on 2..6 points (x_1 up to conjugacy),   129 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^7 on 2 strands:      5 transitive actions on 2..6 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^8 on 2 strands:   2147 transitive actions on 2..6 points (x_1 up to conjugacy),   372 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^1 on 3 strands:      4 transitive actions on 2..5 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^2 on 3 strands:     18 transitive actions on 2..5 points (x_1 up to conjugacy),     5 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^3 on 3 strands:    883 transitive actions on 2..5 points (x_1 up to conjugacy),    49 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^4 on 3 strands:     42 transitive actions on 2..5 points (x_1 up to conjugacy),    13 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^5 on 3 strands:     28 transitive actions on 2..5 points (x_1 up to conjugacy),    14 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^6 on 3 strands:  19619 transitive actions on 2..5 points (x_1 up to conjugacy),  3616 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^1 on 4 strands:      3 transitive actions on 2..4 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^2 on 4 strands:     53 transitive actions on 2..4 points (x_1 up to conjugacy),     3 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^3 on 4 strands:     20 transitive actions on 2..4 points (x_1 up to conjugacy),     9 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^4 on 4 strands:   3335 transitive actions on 2..4 points (x_1 up to conjugacy),   212 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^5 on 4 strands:      3 transitive actions on 2..4 points (x_1 up to conjugacy),     0 with every meridian fixing a sheet, min filled b_1 = 1
+     closed braid delta^6 on 4 strands:    417 transitive actions on 2..4 points (x_1 up to conjugacy),   109 with every meridian fixing a sheet, min filled b_1 = 1
+ok   B1 every transitive action on n >= 2 points has filled b_1 >= 1; n = 1 has filled b_1 = 0 | actions tested: 28576, of which 4642 pass the fixed-sheet test; min b_1 = 1; violations: []
+ok   B1 the test is not vacuous: some actions have a fixed sheet for every meridian | 4642
+FAIL B2 control: the braid group B_4 (bicuspidal quartic) has a transitive action on 4 points with filled b_1 = 0, so homology of the filling cannot exclude that curve | passing actions: 0, first: []
+ok   C1 with r >= 4 punctures (chi <= -2) two singleton lines violate Suzuki's formula (g < 40, r < 80)
+FAIL C1 the pairs (g, r) compatible with two singleton lines are exactly (0,1), (0,2), (0,3) | [(0, 1), (0, 2), (0, 3), (1, 1)]
+checks: 38, failures: 2, time 12.9 s
+FAIL ['B2 control: the braid group B_4 (bicuspidal quartic) has a transitive action on 4 points with filled b_1 = 0, so homology of the filling cannot exclude that curve', 'C1 the pairs (g, r) compatible with two singleton lines are exactly (0,1), (0,2), (0,3)']
+exit=1

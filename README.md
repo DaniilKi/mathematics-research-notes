@@ -14,6 +14,7 @@ Daniil Kiselev · Working manuscripts for specialist review. Historical priority
 - [Reflected order and width](papers/11-reflected-order-width/11-reflected-order-width.pdf) · [Text and supporting files](papers/11-reflected-order-width/)
 - [Prime-power order jumps](papers/12-prime-power-order/12-prime-power-order.pdf) · [Text and supporting files](papers/12-prime-power-order/)
 - [Étale endomorphisms and étale maps to the plane of the Danielewski surface s²c = b(b−1)](papers/danielewski-etale/danielewski-etale.pdf) · [Text and supporting files](papers/danielewski-etale/)
+- [Three boundary values: constraints on the non-properness set of a non-invertible plane Keller map](papers/boundary-values/boundary-values.pdf) · [Text and supporting files](papers/boundary-values/)
 - [A simple Noetherian domain of Gelfand–Kirillov dimension two with no Banach algebra images](papers/banach-simple-domain/banach-simple-domain.pdf) · [Text and supporting files](papers/banach-simple-domain/)
 - [Deficits of consecutive power-sum fibres](papers/power-sum-deficits/power-sum-deficits.pdf) · [Text and supporting files](papers/power-sum-deficits/)
 - [A twisted unit pair of Y-degrees (2,3) in the two-chart quantum Weyl ring, and the sharp degree three](papers/quantum-twisted-pair/quantum-twisted-pair.pdf) · [Text and supporting files](papers/quantum-twisted-pair/)

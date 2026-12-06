@@ -1,0 +1,6 @@
+n = 1 distribution of (filled b_1, filled lifts): [((0, 3), 1)]
+n = 2 distribution of (filled b_1, filled lifts): [((1, 0), 1)]
+n = 3 distribution of (filled b_1, filled lifts): [((1, 0), 1), ((1, 3), 2)]
+n = 4 distribution of (filled b_1, filled lifts): [((1, 0), 9), ((1, 3), 3), ((1, 6), 4)]
+n = 5 distribution of (filled b_1, filled lifts): [((1, 0), 6)]
+RESULT: exploration only

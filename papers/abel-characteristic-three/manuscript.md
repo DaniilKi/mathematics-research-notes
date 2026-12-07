@@ -317,7 +317,7 @@ Together with $D$ monic and (7.1) these are $4+3k$ scalar equations for the $5+k
 
 *Remark 8.2 (attainment).* Theorem A is an upper bound. The next possible separable boundary is $d=2f+1$, and nothing in this paper or in the project files decides whether any marked solution exists at all. In particular we do not know whether the bound is attained, or whether the set of marked solutions is empty.
 
-*Remark 8.3 (the Wronskian condition is essential).* Over $\mathbb F_3$ the quintuple $A=z^5+1$, $H=1$, $B=z^2$, $N=2z^5+1$, $U=2z^{15}+z^{10}+1$ satisfies (M0)–(M3): with $y=z^5$, $U=2(y+1)(y^2+y+2)$, $U-1=y^2(2y+1)$ and $NU=y^4+y^3+y^2+2y+1=(y+1)^4+y(y+1)$. Its ratio $1/(z^5+1)$ is separable with $(f,d)=(0,5)$, so $d>2f+2$. It is not a marked solution, because $AH'-A'H=z^4$ is not divisible by $B^3=z^6$. So Theorem A fails without (M4). *Provenance.* This example was found by a referee agent by exhaustive search over $\mathbb F_3$ and checked by hand by that agent only.
+*Remark 8.3 (the Wronskian condition is essential).* Over $\mathbb F_3$ the quintuple $A=z^5+1$, $H=1$, $B=z^2$, $N=2z^5+1$, $U=2z^{15}+z^{10}+1$ satisfies (M0)–(M3): with $y=z^5$, $U=2(y+1)(y^2+y+2)$, $U-1=y^2(2y+1)$ and $NU=y^4+y^3+y^2+2y+1=(y+1)^4+y(y+1)$. Its ratio $1/(z^5+1)$ is separable with $(f,d)=(0,5)$, so $d>2f+2$. It is not a marked solution, because $AH'-A'H=z^4$ is not divisible by $B^3=z^6$. So Theorem A fails without (M4). *Provenance.* This example was found by a referee agent by exhaustive search over $\mathbb F_3$ and checked by hand by that agent; on 7 December 2026 a second agent checked it again, by hand and with its own exact computation over $\mathbb F_3$.
 
 ## 9. Characteristic zero: status remarks (not theorems)
 

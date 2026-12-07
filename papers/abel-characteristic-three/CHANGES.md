@@ -73,3 +73,9 @@ are applied to `SOURCE.md` as follows. No outside specialist has reviewed the pa
 
 Not rechecked by this referee: Statement Q and Fact IV themselves, Sections 3, 4 and 7, the SymPy Groebner runs of
 Propositions 7.1 and 7.2, the CoCoA certificates, Lean compilation, the bibliography.
+
+## Provenance update, 7 December 2026 (`claude/reviews/sweep2-abel-char3/REPORT.md`, F5 and R-b; register draft B, R2-55)
+
+| No. | Change applied | Where |
+|---|---|---|
+| F5 | Remark 8.3, provenance: "checked by hand by that agent only" now reads "checked by hand by that agent; on 7 December 2026 a second agent checked it again, by hand and with its own exact computation over F_3." The mathematics of the remark is unchanged. | Section 8 |

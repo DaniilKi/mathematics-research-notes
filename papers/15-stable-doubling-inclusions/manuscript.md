@@ -285,7 +285,7 @@ All divisor orders of $h/R$ are therefore divisible by five, while a Möbius map
 
 ## Lean-checked statements
 
-The five files named in the table (`Doubling1.lean` to `Doubling4.lean`, `Extension15.lean`) and their compiler outputs are to be shipped with this note in the publication repository and the Zenodo record (location to be inserted at posting: [path or DOI]). They compile with Lean 4.35.0-rc3 and the September 2026 Mathlib revision; `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound` (or a subset), and the shipped files contain no `sorry`, `native_decide` or new axiom.
+The five files named in the table (`Doubling1.lean` to `Doubling4.lean`, `Extension15.lean`) and their compiler outputs are shipped with this note in the publication repository and the Zenodo record (folder `lean/` of this paper in the publication repository, and the source archive of the Zenodo record). They compile with Lean 4.35.0-rc3 and the September 2026 Mathlib revision; `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound` (or a subset), and the shipped files contain no `sorry`, `native_decide` or new axiom.
 
 | Lean declaration | File | Statement |
 |---|---|---|

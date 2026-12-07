@@ -1,0 +1,39 @@
+compiling lean/Doubling4.lean
+lean/Doubling4.lean:109:31: warning: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bw, hZ, hK, hH, smul_smul, smul_add, mul_smul_comm, smul_mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling4.lean:126:17: warning: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sw, smul_mul_assoc, smul_smul, mul_sub, mul_smul_comm, smul_sub, mul_one, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling4.lean:127:23: warning: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sw, smul_mul_smul_comm, smul_mul_assoc, smul_smul, mul_sub, mul_smul_comm, smul_sub, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling4.lean:139:19: warning: This simp argument is unused:
+  smul_mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Tw, smul_mul_assoc, smul_smul, mul_smul_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling4.lean:140:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Doubling.jac_vandermonde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.weyl_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.S_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.T_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.weyl_converse_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.primitive_ninth_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

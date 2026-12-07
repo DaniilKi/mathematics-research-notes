@@ -1,0 +1,28 @@
+compiling lean/Doubling2.lean
+lean/Doubling2.lean:36:45: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [coeff_one, coeff_X_pow, coeff_C_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling2.lean:75:38: warning: This simp argument is unused:
+  lam_comp_eq_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ht, hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Doubling2.lean:105:38: warning: This simp argument is unused:
+  lam_comp_eq_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ht, hu]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Doubling.lam_comp_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.criterion_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.criterion_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.cube_of_twelve_nine' depends on axioms: [propext, Quot.sound]
+leanrun: exit 0

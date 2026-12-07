@@ -1,0 +1,35 @@
+compiling lean/Extension15.lean
+lean/Extension15.lean:51:15: warning: This simp argument is unused:
+  h0n
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h5n, h5n.symm, h0n.symm] at e5 en
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/Extension15.lean:80:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+lean/Extension15.lean:80:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+lean/Extension15.lean:83:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+lean/Extension15.lean:83:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+lean/Extension15.lean:88:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+lean/Extension15.lean:109:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'Doubling.lamn_comp_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.criterion_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

@@ -1,0 +1,39 @@
+compiling lean/Doubling1.lean
+lean/Doubling1.lean:58:0: warning: automatically included section variable(s) unused in theorem `Doubling.e2_e4_factor`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/Doubling1.lean:76:0: warning: automatically included section variable(s) unused in theorem `Doubling.quartic_scaling`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/Doubling1.lean:83:0: warning: automatically included section variable(s) unused in theorem `Doubling.scaling_jacobian`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/Doubling1.lean:94:0: warning: automatically included section variable(s) unused in theorem `Doubling.neg_i_jacobian`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/Doubling1.lean:97:0: warning: automatically included section variable(s) unused in theorem `Doubling.neg_i_is_scaling`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Doubling.quartic_from_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.e2_e4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.e2_e4_factor' depends on axioms: [propext, Quot.sound]
+'Doubling.discriminant_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.quartic_scaling' depends on axioms: [propext, Quot.sound]
+'Doubling.G_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.neg_i_is_scaling' depends on axioms: [propext, Quot.sound]
+leanrun: exit 0

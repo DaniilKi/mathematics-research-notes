@@ -1,0 +1,15 @@
+compiling lean/Doubling3.lean
+lean/Doubling3.lean:6:0: warning: 
+'Mathlib.Data.Complex.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Complex.Basic
+lean/Doubling3.lean:60:35: warning: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, map_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Doubling.square_iff_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doubling.square_iff_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

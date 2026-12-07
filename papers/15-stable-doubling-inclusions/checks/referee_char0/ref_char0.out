@@ -1,0 +1,51 @@
+PASS C.2(a) [A_t,B_t] = 3/8 r^3 t^3 (interp=False)
+PASS [H,y] = r^3 (interp=False)
+PASS C.2(b) t r^3 dLam A = -2[Z,A] (interp=False)
+PASS C.2(b) t r^3 dLam B = -2[Z,B] (interp=False)
+PASS C.2(a) [A_t,B_t] = 3/8 r^3 t^3 (interp=True)
+PASS [H,y] = r^3 (interp=True)
+PASS C.2(b) t r^3 dLam A = -2[Z,A] (interp=True)
+PASS C.2(b) t r^3 dLam B = -2[Z,B] (interp=True)
+C.2 time 0.5 s
+PASS C.3 [D,r]=1 (interp=False)
+PASS C.3 [S,T]=1 (interp=False)
+PASS C.3 [D,S]=0 (interp=False)
+PASS C.3 [D,T]=0 (interp=False)
+PASS C.3 [r,S]=[r,T]=0 (interp=False)
+PASS C.3 D = d_r + G, G free of d_r, d_y-order 10 (interp=False)
+PASS control: without lambda'Z/(12r^3) [D,S] != 0 (interp=False)
+PASS C.3 [D,r]=1 (interp=True)
+PASS C.3 [S,T]=1 (interp=True)
+PASS C.3 [D,S]=0 (interp=True)
+PASS C.3 [D,T]=0 (interp=True)
+PASS C.3 [r,S]=[r,T]=0 (interp=True)
+PASS C.3 D = d_r + G, G free of d_r, d_y-order 10 (interp=True)
+PASS control: without lambda'Z/(12r^3) [D,S] != 0 (interp=True)
+C.3 time 13.7 s
+   lambda = 1 + r^5 f (universal): {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': True}
+PASS C.4 universal lambda in 1 + r^5 k[r]: H,K,Z,S,T, D-D0 polynomial
+   lambda = 1: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': True}
+PASS C.4 lambda=1 all polynomial
+   lambda = 1 + r^1: {'H': True, 'K': True, 'Z': True, 'S': False, 'T': False, 'D-D0': False}
+PASS control lambda=1+r: S not polynomial
+   lambda = 1 + r^2: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': False}
+PASS control lambda=1+r^2: S,T polynomial, D not
+   lambda = 1 + r^3: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': True}
+PASS reviews-5 obs: lambda=1+r^3 all polynomial
+   lambda = 1 + r^4: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': True}
+PASS reviews-5 obs: lambda=1+r^4 all polynomial
+   lambda = 1 + r^3 F (universal): {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': True}
+PASS extension: universal lambda in 1 + r^3 k[r] all polynomial
+   lambda = u + r^3 F (u free): {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+INFO lambda = u + r^3 F generic u: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+   lambda = 0: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+INFO lambda = 0: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+   lambda = 2: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+INFO lambda = 2: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+   lambda = -1: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+INFO lambda = -1: {'H': True, 'K': True, 'Z': False, 'S': False, 'T': False, 'D-D0': False}
+   lambda = {0: 1, 2: 2}: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': False}
+   lambda = {0: 1, 2: -1}: {'H': True, 'K': True, 'Z': True, 'S': True, 'T': True, 'D-D0': False}
+   lambda = {0: 1, 1: 1, 2: Fraction(-1, 2)}: {'H': True, 'K': True, 'Z': True, 'S': False, 'T': False, 'D-D0': False}
+time 62.8 s
+PASS

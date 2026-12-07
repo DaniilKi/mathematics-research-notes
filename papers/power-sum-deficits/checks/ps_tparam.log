@@ -1,0 +1,32 @@
+m = 4  deg_z R_mine = 10  deg_u = 32  L2 = 10  (0.1s)
+factor_list of R_mine (factor, exp) degrees: [(1, 20), (12, 1)]
+author R / core(R_mine) = 1/2  remainder zero: True
+gcd of three resultants, sqf: [('u**4 - 1', 8)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 4)]
+PASS ps_tparam m=4 (0.2s)
+exit 0
+m = 5  deg_z R_mine = 15  deg_u = 45  L2 = 15  (0.2s)
+factor_list of R_mine (factor, exp) degrees: [(1, 30), (17, 1)]
+author R / core(R_mine) = 1/2  remainder zero: True
+gcd of three resultants, sqf: [('u**5 - 1', 15)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 5)]
+PASS ps_tparam m=5 (0.3s)
+exit 0
+m = 6  deg_z R_mine = 21  deg_u = 66  L2 = 21  (0.4s)
+factor_list of R_mine (factor, exp) degrees: [(1, 42), (24, 1)]
+author R / core(R_mine) = 1/2  remainder zero: True
+gcd of three resultants, sqf: [('u**6 - 1', 24)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 6)]
+PASS ps_tparam m=6 (0.5s)
+exit 0
+m = 7  deg_z R_mine = 28  deg_u = 84  L2 = 28  (0.6s)
+factor_list of R_mine (factor, exp) degrees: [(1, 56), (31, 1)]
+author R / core(R_mine) = 1/2  remainder zero: True
+gcd of three resultants, sqf: [('u**7 - 1', 35)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 7)]
+PASS ps_tparam m=7 (1.4s)
+exit 0

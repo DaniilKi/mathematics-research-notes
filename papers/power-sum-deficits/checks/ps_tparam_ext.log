@@ -1,0 +1,22 @@
+m = 8  deg_z R_mine = 36  deg_u = 112  L2 = 36  (0.9s)
+factor_list of R_mine (factor, exp) degrees: [(1, 72), (40, 1)]
+gcd of three resultants, sqf: [('u**8 - 1', 48)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 8)]
+PASS ps_tparam m=8 (5.9s)
+exit 0
+m = 9  deg_z R_mine = 45  deg_u = 135  L2 = 45  (1.6s)
+factor_list of R_mine (factor, exp) degrees: [(1, 90), (49, 1)]
+gcd of three resultants, sqf: [('u**9 - 1', 63)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 9)]
+PASS ps_tparam m=9 (30.6s)
+exit 0
+m = 10  deg_z R_mine = 55  deg_u = 170  L2 = 55  (2.7s)
+factor_list of R_mine (factor, exp) degrees: [(1, 110), (60, 1)]
+gcd of three resultants, sqf: [('u**10 - 1', 80)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 10)]
+PASS ps_tparam m=10 (148.7s)
+exit 0
+(m=11 stopped by me at the m=11 step; m<=10 complete)

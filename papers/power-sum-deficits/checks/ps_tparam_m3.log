@@ -1,0 +1,7 @@
+m = 3  deg_z R_mine = 6  deg_u = 18  L2 = 6  (0.1s)
+factor_list of R_mine (factor, exp) degrees: [(1, 12), (7, 1)]
+author R / core(R_mine) = 1/2  remainder zero: True
+gcd of three resultants, sqf: [('u**3 - 1', 3)]
+radical == u^m - 1 : True
+R(1,z) factors of multiplicity >=3: [('z - 1', 3)]
+PASS ps_tparam m=3 (0.2s)

@@ -1,0 +1,9 @@
+m=8: deg_z Rfull=36, deg disc_z=6440, deg disc_w(At)=304, remaining factor degrees [(432, 2)] (5.1s)
+  m=8: b_1 = 2 over some target with p_m != 0: ATTAINED (certificate)
+m=9: deg_z Rfull=45, deg disc_z=10080, deg disc_w(At)=432, remaining factor degrees [(720, 2)] (22.0s)
+  m=9: b_1 = 2 over some target with p_m != 0: ATTAINED (certificate)
+m=10: deg_z Rfull=55, deg disc_z=15120, deg disc_w(At)=580, remaining factor degrees [(1100, 2)] (104.5s)
+  m=10: b_1 = 2 over some target with p_m != 0: ATTAINED (certificate)
+RESULT: {8: True, 9: True, 10: True}
+PASS
+exit=0

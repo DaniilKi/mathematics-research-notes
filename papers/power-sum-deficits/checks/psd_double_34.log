@@ -1,0 +1,6 @@
+m=3: deg_z Rfull=6, deg disc_z=156, deg disc_w(At)=18, remaining factor degrees [(6, 2)] (0.3s)
+  m=3: b_1 = 2 over some target with p_m != 0: ATTAINED (certificate)
+m=4: deg_z Rfull=10, deg disc_z=468, deg disc_w(At)=40, remaining factor degrees [(20, 2)] (0.3s)
+  m=4: b_1 = 2 over some target with p_m != 0: ATTAINED (certificate)
+RESULT: {3: True, 4: True}
+PASS
